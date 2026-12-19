@@ -1,0 +1,294 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T17:01:25Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1854164120,
+  "lat": 42.3026826,
+  "lon": 27.7279335,
+  "tags": {
+    "name": "Ropotamo boats",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 11056809579,
+  "lat": 42.4389710,
+  "lon": 27.5295009,
+  "tags": {
+    "name": "Културно-туристически комплекс Ченгене Скеле",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 11165411764,
+  "lat": 42.6608244,
+  "lon": 27.7243607,
+  "tags": {
+    "name": "Лунапарк",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 12075088571,
+  "lat": 42.6504797,
+  "lon": 27.6909739,
+  "tags": {
+    "addr:housenumber": "25",
+    "addr:postcode": "8238",
+    "addr:street": "Несебър",
+    "contact:facebook": "flamingoWaterparkAlbena",
+    "contact:instagram": "flamingo_waterpark",
+    "leisure": "water_park",
+    "name": "Flamingo Waterpark",
+    "opening_hours": "Mo-Su 09:00-19:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13052386301,
+  "lat": 42.6470952,
+  "lon": 27.6823904,
+  "tags": {
+    "name": "Гондола \"Пират\"",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 40214837,
+  "center": {
+    "lat": 42.2676251,
+    "lon": 27.7483242
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Аква Планет Приморско",
+    "name:en": "Aqua Planet Primorsko"
+  }
+},
+{
+  "type": "way",
+  "id": 121807620,
+  "center": {
+    "lat": 42.7053588,
+    "lon": 27.8105673
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Atlantida"
+  }
+},
+{
+  "type": "way",
+  "id": 170771324,
+  "center": {
+    "lat": 42.7015214,
+    "lon": 27.7059552
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/actionaquapark",
+    "contact:instagram": "https://www.instagram.com/action_aquapark",
+    "email": "office@aquapark.bg",
+    "leisure": "water_park",
+    "name": "Action Aquapark",
+    "phone": "+359 88 999 1666",
+    "tourism": "attraction",
+    "website": "https://aquapark.bg/"
+  }
+},
+{
+  "type": "way",
+  "id": 178701949,
+  "center": {
+    "lat": 42.6929584,
+    "lon": 27.7132353
+  },
+  "tags": {
+    "name": "Luna park",
+    "operator": "Lotoland",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 178701972,
+  "center": {
+    "lat": 42.6940771,
+    "lon": 27.7110297
+  },
+  "tags": {
+    "leisure": "water_park",
+    "operator": "Kuban"
+  }
+},
+{
+  "type": "way",
+  "id": 228206010,
+  "center": {
+    "lat": 42.7054014,
+    "lon": 27.8108098
+  },
+  "tags": {
+    "leisure": "water_park",
+    "man_made": "pipeline"
+  }
+},
+{
+  "type": "way",
+  "id": 228206015,
+  "center": {
+    "lat": 42.7058659,
+    "lon": 27.8106348
+  },
+  "tags": {
+    "leisure": "water_park",
+    "man_made": "pipeline"
+  }
+},
+{
+  "type": "way",
+  "id": 337154995,
+  "center": {
+    "lat": 42.6659346,
+    "lon": 27.7075554
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Mini-Aquapark Pirates of the Caribbean",
+    "name:bg": "Мини Аквапарк Котва",
+    "name:en": "Pirates of the Caribbean"
+  }
+},
+{
+  "type": "way",
+  "id": 432532192,
+  "center": {
+    "lat": 42.5648171,
+    "lon": 27.5995740
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/aquaparkpomorie",
+    "contact:instagram": "https://www.instagram.com/aquaparkpomorie",
+    "leisure": "water_park",
+    "name": "Сънсет Аквапарк",
+    "name:en": "Sunset Aquapark",
+    "name:ru": "Аквапарк Поморье",
+    "phone": "+359 89 302 7407",
+    "website": "https://www.sunsetaquapark.bg/"
+  }
+},
+{
+  "type": "way",
+  "id": 521907189,
+  "center": {
+    "lat": 42.3908614,
+    "lon": 27.6744456
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Аквапарк Нептун",
+    "opening_hours": "Mo-Su 10:00-18:30"
+  }
+},
+{
+  "type": "way",
+  "id": 1186571149,
+  "center": {
+    "lat": 42.2693815,
+    "lon": 27.7556801
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1297326769,
+  "center": {
+    "lat": 42.7049483,
+    "lon": 27.7208073
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1297662275,
+  "center": {
+    "lat": 42.6812740,
+    "lon": 27.7006298
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1482014112,
+  "center": {
+    "lat": 42.5001061,
+    "lon": 27.4811229
+  },
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1538460295,
+  "center": {
+    "lat": 42.7050771,
+    "lon": 27.7181117
+  },
+  "tags": {
+    "name": "Jump park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "relation",
+  "id": 9640216,
+  "center": {
+    "lat": 42.7027164,
+    "lon": 27.7191786
+  },
+  "tags": {
+    "name": "Fun park",
+    "name:en": "Fun park",
+    "tourism": "theme_park",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 16197631,
+  "center": {
+    "lat": 42.6566184,
+    "lon": 27.6848237
+  },
+  "tags": {
+    "barrier": "wall",
+    "email": "office@aquaparknessebar.bg",
+    "leisure": "water_park",
+    "name": "Аквапарк Несебър",
+    "name:en": "Aquapark Nessebar",
+    "phone": "+359 885 208 055",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://aquaparknessebar.bg/"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:57:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4552815412,
+  "lat": 38.0433547,
+  "lon": 23.8237125,
+  "tags": {
+    "addr:city": "Μαρούσι",
+    "addr:country": "GR",
+    "addr:housenumber": "29",
+    "addr:postcode": "15129",
+    "addr:street": "Παπαδιαμάντη, Μαρούσι",
+    "name": "Paintballers",
+    "opening_hours": "08:30-15:30,16:00-23:00",
+    "phone": "+30 21 0617 9912",
+    "tourism": "theme_park",
+    "website": "http://www.paintballers.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4552911868,
+  "lat": 37.9141916,
+  "lon": 23.9127337,
+  "tags": {
+    "addr:street": "Σπύρου Δαβάκη,Κορωπί",
+    "name": "Athens Paintball Village",
+    "opening_hours": "10:00-21:30",
+    "phone": "+30 694 515 0273",
+    "tourism": "theme_park",
+    "website": "https://www.pbvillage.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4552937671,
+  "lat": 37.9896902,
+  "lon": 23.9389538,
+  "tags": {
+    "addr:street": "Θέση Πετρέζα οδός Κοιμήσεως Θεοτόκου",
+    "name": "Magic Paintball Arena",
+    "phone": "+306943555300; +30210 5718180",
+    "tourism": "theme_park",
+    "website": "http://www.playpaintball.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4552946172,
+  "lat": 37.9998289,
+  "lon": 23.8984187,
+  "tags": {
+    "addr:street": "Κορίνθου, Παλλήνη",
+    "name": "Sniperclub paintball Pallinis",
+    "opening_hours": "08:00-16:00",
+    "phone": "+30 21 0666 9663",
+    "tourism": "theme_park",
+    "website": "https://www.paintballclub.gr/newsite/"
+  }
+},
+{
+  "type": "node",
+  "id": 4552956574,
+  "lat": 38.2338023,
+  "lon": 23.8081761,
+  "tags": {
+    "addr:street": "35oχλμ. Εθνικής Οδού Αθηνών-Λαμίας Μαλακάσα",
+    "name": "Invader Paintball Park",
+    "opening_hours": "09:00-21:00",
+    "phone": "+30 694 922 9299",
+    "tourism": "theme_park",
+    "website": "http://www.paintball-malakasa.gr/index.php/el/"
+  }
+},
+{
+  "type": "node",
+  "id": 4676997430,
+  "lat": 38.0566343,
+  "lon": 23.8015853,
+  "tags": {
+    "addr:city": "Μαρούσι",
+    "addr:country": "GR",
+    "addr:housenumber": "44",
+    "addr:postcode": "15124",
+    "addr:street": "Θεμιστοκλέους",
+    "name": "Σπύρος Λούης",
+    "name:el": "Spyros Louis",
+    "opening_hours": "24/7",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 4853206927,
+  "lat": 37.9853054,
+  "lon": 24.0121892,
+  "tags": {
+    "addr:city": "Αρτέμιδος",
+    "name": "Fantasy Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 4874874908,
+  "lat": 38.2338690,
+  "lon": 23.8094478,
+  "tags": {
+    "addr:city": "Μαλακάσα",
+    "name": "Adventure Park",
+    "tourism": "theme_park",
+    "website": "https://www.adventure-park.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 5350051404,
+  "lat": 37.9237867,
+  "lon": 23.8320929,
+  "tags": {
+    "name": "MABRIDA Πολυχώρος Τέχνης οικογένειας Σοφιανού",
+    "tourism": "theme_park",
+    "website": "https://www.mabrida.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11020526947,
+  "lat": 38.1906596,
+  "lon": 24.0638049,
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "node",
+  "id": 14023850901,
+  "lat": 38.0769597,
+  "lon": 23.6780222,
+  "tags": {
+    "addr:postcode": "13344",
+    "addr:street": "Αγίας Παρασκευής",
+    "contact:facebook": "WaterfunWaterpark",
+    "contact:instagram": "waterfun_park",
+    "email": "info@waterfun.gr",
+    "internet_access": "wlan",
+    "leisure": "water_park",
+    "name": "Waterfun",
+    "opening_hours": "Mo-Su 10:30-20:00",
+    "phone": "+302177000056",
+    "website": "https://waterfun.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 14085839215,
+  "lat": 38.3907821,
+  "lon": 23.7979327,
+  "tags": {
+    "check_date": "2026-08-10",
+    "name": "Eretria Fun Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 101926654,
+  "center": {
+    "lat": 38.0334100,
+    "lon": 23.7300930
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Πάρκο Κυκλοφοριακής Αγωγής",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 215475716,
+  "center": {
+    "lat": 38.0131463,
+    "lon": 23.6078409
+  },
+  "tags": {
+    "landuse": "commercial",
+    "leisure": "water_park",
+    "name": "Copa Copana water park",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 368536758,
+  "center": {
+    "lat": 37.9853942,
+    "lon": 23.9106930
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 466208133,
+  "center": {
+    "lat": 38.0086230,
+    "lon": 23.6794606
+  },
+  "tags": {
+    "description": "Κολυμβητήριο",
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 472756426,
+  "center": {
+    "lat": 37.9841481,
+    "lon": 23.9127996
+  },
+  "tags": {
+    "addr:city": "Σπάτα Λούτσα",
+    "addr:postcode": "19004",
+    "name": "Smart Playland",
+    "opening_hours": "Mo-Su 09:30-22:00",
+    "phone": "+30 21 0602 5885",
+    "tourism": "theme_park",
+    "website": "smartplayland.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 539715004,
+  "center": {
+    "lat": 37.9073507,
+    "lon": 23.7143497
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Νεροτσουλήθρες"
+  }
+},
+{
+  "type": "way",
+  "id": 539715107,
+  "center": {
+    "lat": 37.9032558,
+    "lon": 23.7181348
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Wet Park"
+  }
+},
+{
+  "type": "way",
+  "id": 561695431,
+  "center": {
+    "lat": 37.9397223,
+    "lon": 23.7547863
+  },
+  "tags": {
+    "name": "Ilioupolis Fun Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 586547681,
+  "center": {
+    "lat": 37.7314157,
+    "lon": 23.4347911
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 601920742,
+  "center": {
+    "lat": 37.9079524,
+    "lon": 23.7218104
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Acqua e sole",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 666664074,
+  "center": {
+    "lat": 37.9338371,
+    "lon": 23.7385745
+  },
+  "tags": {
+    "leisure": "park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1190350245,
+  "center": {
+    "lat": 37.9786134,
+    "lon": 23.9114549
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Attica Park Aquapolis",
+    "website": "https://aquapolis.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1284360599,
+  "center": {
+    "lat": 37.9853563,
+    "lon": 24.0118555
+  },
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1356307464,
+  "center": {
+    "lat": 37.9241260,
+    "lon": 23.8321564
+  },
+  "tags": {
+    "tourism": "theme_park",
+    "website": "https://www.mabrida.com/"
+  }
+}
+
+  ]
+}

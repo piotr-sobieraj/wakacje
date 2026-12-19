@@ -1,0 +1,104 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T17:00:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 144167195,
+  "center": {
+    "lat": 34.8482338,
+    "lon": 33.5576668
+  },
+  "tags": {
+    "description": "Playing park for kids",
+    "name": "Dreamland",
+    "source": "survey",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 202966709,
+  "center": {
+    "lat": 35.1520552,
+    "lon": 33.3169311
+  },
+  "tags": {
+    "barrier": "fence",
+    "disused": "yes",
+    "name": "Tivoli Luna Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 242686120,
+  "center": {
+    "lat": 35.3312519,
+    "lon": 33.4190870
+  },
+  "tags": {
+    "name": "Luna Park",
+    "opening_hours": "Mo-Su 20:00-23:00",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 487962231,
+  "center": {
+    "lat": 35.3337787,
+    "lon": 33.4463937
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Aquapark"
+  }
+},
+{
+  "type": "way",
+  "id": 505774882,
+  "center": {
+    "lat": 35.3312478,
+    "lon": 33.4182480
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Aquapark",
+    "opening_hours": "Mo-Su 10:00-12:00, 14:00-17:00"
+  }
+},
+{
+  "type": "way",
+  "id": 779185267,
+  "center": {
+    "lat": 35.1330750,
+    "lon": 32.8227095
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1208102863,
+  "center": {
+    "lat": 34.9208677,
+    "lon": 33.5737272
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Lucky Star",
+    "opening_hours": "Mo-Su 16:00-00:00",
+    "tourism": "theme_park",
+    "website": "https://www.luckystarpark.com.cy/homeeng"
+  }
+}
+
+  ]
+}

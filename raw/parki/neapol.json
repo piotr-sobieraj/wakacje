@@ -1,0 +1,479 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:50:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2089834928,
+  "lat": 40.8402450,
+  "lon": 14.3687431,
+  "tags": {
+    "name": "Vesuvioland",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 2479103112,
+  "lat": 40.5437710,
+  "lon": 14.2508203,
+  "tags": {
+    "leisure": "water_park",
+    "name": "La Fontelina",
+    "website": "https://www.fontelina-capri.com/en/index"
+  }
+},
+{
+  "type": "node",
+  "id": 2484966356,
+  "lat": 40.8148332,
+  "lon": 14.1636922,
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 2838161657,
+  "lat": 40.7362342,
+  "lon": 13.8578882,
+  "tags": {
+    "addr:city": "Forio",
+    "name": "Parco Sprint",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 4851088193,
+  "lat": 41.1749441,
+  "lon": 14.6021572,
+  "tags": {
+    "name": "Parco sospeso",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 13072882501,
+  "lat": 40.8322030,
+  "lon": 14.5920853,
+  "tags": {
+    "name": "Area giochi da tavolo bambini e adulti",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 143818516,
+  "center": {
+    "lat": 41.2659330,
+    "lon": 14.3282484
+  },
+  "tags": {
+    "addr:city": "Dragoni",
+    "addr:street": "Via San Ferdinando",
+    "leisure": "water_park",
+    "name": "Jolly Park",
+    "phone": "+39 0823 869184",
+    "website": "https://jollypark.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 216879826,
+  "center": {
+    "lat": 40.7471595,
+    "lon": 13.9268764
+  },
+  "tags": {
+    "name": "Terme Castiglione",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 227393890,
+  "center": {
+    "lat": 40.8215931,
+    "lon": 14.1826073
+  },
+  "tags": {
+    "email": "segreteria@edenlandia.it",
+    "name": "Edenlandia",
+    "opening_hours": "Mo-Fr 17:30-00:00; Sa,Su 10:30-25:00; easter 10:30-25:00; PH 10:30-25:00",
+    "phone": "+39 081 593 9106",
+    "tourism": "theme_park",
+    "website": "https://www.edenlandia.it/",
+    "wikidata": "Q3719016",
+    "wikimedia_commons": "Category:Edenlandia",
+    "wikipedia": "it:Edenlandia"
+  }
+},
+{
+  "type": "way",
+  "id": 238993371,
+  "center": {
+    "lat": 40.5371837,
+    "lon": 14.1988203
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Lido del Faro",
+    "website": "https://www.lidofaro.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 311093375,
+  "center": {
+    "lat": 40.9089451,
+    "lon": 14.4032553
+  },
+  "tags": {
+    "name": "Babylandia",
+    "phone": "+39 081 8036512",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 315006954,
+  "center": {
+    "lat": 40.7780660,
+    "lon": 14.4086331
+  },
+  "tags": {
+    "addr:city": "Torre del Greco",
+    "addr:housenumber": "54",
+    "addr:postcode": "80059",
+    "addr:street": "Via Giovanni XXIII",
+    "leisure": "water_park",
+    "name": "Valle dell'Orso",
+    "note": "Acqua Fun",
+    "opening_hours": "09:00-18:00",
+    "phone": "+39 081 847 3942",
+    "website": "https://www.valleorso.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 409326560,
+  "center": {
+    "lat": 40.7550550,
+    "lon": 14.4377636
+  },
+  "tags": {
+    "addr:city": "Torre Annunziata",
+    "addr:housenumber": "36",
+    "addr:postcode": "80058",
+    "addr:street": "Viale Guglielmo Marconi",
+    "leisure": "water_park",
+    "name": "Terme Vesuviane",
+    "source": "survey",
+    "survey:date": "2016-05-17",
+    "website": "https://www.termevesuviane.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 418092675,
+  "center": {
+    "lat": 41.0635157,
+    "lon": 14.2498220
+  },
+  "tags": {
+    "addr:street": "Via Murata",
+    "leisure": "water_park",
+    "name": "Acquapark Poseidon"
+  }
+},
+{
+  "type": "way",
+  "id": 432870856,
+  "center": {
+    "lat": 40.6229733,
+    "lon": 14.3691743
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 443103988,
+  "center": {
+    "lat": 40.9839671,
+    "lon": 14.2598405
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Acqua Dream 2.0",
+    "old_name": "TUKHA Pool & Events"
+  }
+},
+{
+  "type": "way",
+  "id": 444804362,
+  "center": {
+    "lat": 40.7519027,
+    "lon": 14.4247987
+  },
+  "tags": {
+    "addr:city": "Torre del Greco",
+    "addr:housenumber": "49a",
+    "addr:postcode": "80059",
+    "addr:street": "Via Prota",
+    "leisure": "water_park",
+    "name": "Club Cypraea",
+    "phone": "+39 081 883 2132",
+    "source": "survey",
+    "website": "https://www.clubcypraea.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 444954459,
+  "center": {
+    "lat": 40.7519847,
+    "lon": 14.4185516
+  },
+  "tags": {
+    "addr:city": "Torre del Greco",
+    "addr:housenumber": "11",
+    "addr:postcode": "80059",
+    "addr:street": "Viale Campanariello",
+    "leisure": "water_park",
+    "name": "Villa Inglese Piscine",
+    "phone": "+39 081 847 2199"
+  }
+},
+{
+  "type": "way",
+  "id": 449688129,
+  "center": {
+    "lat": 40.7587340,
+    "lon": 14.3979376
+  },
+  "tags": {
+    "addr:city": "Torre del Greco",
+    "addr:housenumber": "162",
+    "addr:postcode": "80059",
+    "addr:street": "Via Litoranea",
+    "name": "Adventure Land di F.lli Manna",
+    "source": "survey",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 547952219,
+  "center": {
+    "lat": 40.9518683,
+    "lon": 14.2211819
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Gloria Village",
+    "opening_hours": "off",
+    "website": "http://www.gloriavillage.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 555939041,
+  "center": {
+    "lat": 40.5411798,
+    "lon": 14.2105437
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Da Gelosmina"
+  }
+},
+{
+  "type": "way",
+  "id": 557482639,
+  "center": {
+    "lat": 41.1358703,
+    "lon": 14.2545650
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 571254441,
+  "center": {
+    "lat": 41.0183460,
+    "lon": 14.4575702
+  },
+  "tags": {
+    "addr:city": "Santa Maria a Vico",
+    "addr:housenumber": "12",
+    "addr:street": "Prolungamento Viale Libertà",
+    "leisure": "water_park",
+    "name": "Acquapark Happy Days",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "phone": "+390823758357",
+    "website": "https://www.happydayspark.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 733108447,
+  "center": {
+    "lat": 40.9089027,
+    "lon": 14.4032593
+  },
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 770735215,
+  "center": {
+    "lat": 41.0546027,
+    "lon": 13.9345853
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Ditellandia Acqua Park",
+    "website": "https://ditellandia.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 785704208,
+  "center": {
+    "lat": 40.8948607,
+    "lon": 14.2555767
+  },
+  "tags": {
+    "name": "Gioylandia",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 835261997,
+  "center": {
+    "lat": 41.2000354,
+    "lon": 14.4919653
+  },
+  "tags": {
+    "club": "sport",
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 837525287,
+  "center": {
+    "lat": 40.9311577,
+    "lon": 14.0981413
+  },
+  "tags": {
+    "amenity": "events_venue",
+    "contact:facebook": "https://www.facebook.com/complessoatlantis/",
+    "leisure": "water_park",
+    "name": "Atlantis Eventi",
+    "old_name": "Torre Carinati",
+    "phone": "+39 333 599 51 86"
+  }
+},
+{
+  "type": "way",
+  "id": 980648636,
+  "center": {
+    "lat": 40.8957482,
+    "lon": 14.0768565
+  },
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1087747285,
+  "center": {
+    "lat": 40.9649582,
+    "lon": 14.1331632
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1193425973,
+  "center": {
+    "lat": 40.8349918,
+    "lon": 14.2507967
+  },
+  "tags": {
+    "disused:website": "http://www.litoraneapark.it/",
+    "name": "Litoranea Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1364471096,
+  "center": {
+    "lat": 40.7363963,
+    "lon": 13.9430260
+  },
+  "tags": {
+    "name": "Luna Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1381434395,
+  "center": {
+    "lat": 40.7497705,
+    "lon": 14.4972178
+  },
+  "tags": {
+    "access": "customers",
+    "fee": "yes",
+    "indoor": "yes",
+    "name": "Eden Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1414435098,
+  "center": {
+    "lat": 40.9297722,
+    "lon": 14.1504859
+  },
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1419480515,
+  "center": {
+    "lat": 40.9596958,
+    "lon": 14.1990420
+  },
+  "tags": {
+    "name": "Wonderland",
+    "tourism": "theme_park"
+  }
+}
+
+  ]
+}

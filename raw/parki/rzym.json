@@ -1,0 +1,679 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:54:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 5044675102,
+  "lat": 41.8244050,
+  "lon": 12.4637434,
+  "tags": {
+    "addr:city": "Roma",
+    "addr:postcode": "00144",
+    "addr:street": "Piazza Pakistan",
+    "email": "info@eurpark.it",
+    "name": "Eurpark Adventure",
+    "nohousenumber": "yes",
+    "opening_hours": "Mo-Su 10:00-18:30",
+    "operator": "ELLEEMME S.r.l.",
+    "phone": "+39 06 8377 9167",
+    "ref:vatin": "IT16438411007",
+    "tourism": "theme_park",
+    "website": "https://www.eurpark.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 5048054620,
+  "lat": 42.1818282,
+  "lon": 12.3783631,
+  "tags": {
+    "name": "Treja Adventure",
+    "opening_hours": "Mo-Su 09:30-19:00",
+    "phone": "+39 340 315 3287",
+    "tourism": "theme_park",
+    "website": "https://www.trejaadventure.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 5467125665,
+  "lat": 41.8140860,
+  "lon": 12.5885186,
+  "tags": {
+    "name": "PalaCavicchi Games",
+    "operator": "PalaCavicchi",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 7666781535,
+  "lat": 41.8395176,
+  "lon": 12.2172000,
+  "tags": {
+    "name": "Parco Avventura Fregene",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 13086264101,
+  "lat": 41.8479991,
+  "lon": 12.6070299,
+  "tags": {
+    "addr:housenumber": "120",
+    "addr:postcode": "00173",
+    "addr:street": "Via Vittorio Ragusa",
+    "email": "roma@zero-gravity.it",
+    "name": "Zero-Gravity Roma Tor Vergata",
+    "opening_hours": "Mo-Fr 15:00-21:00; Sa-Su 10:00-21:00",
+    "phone": "+39 06 3937 8210",
+    "tourism": "theme_park",
+    "website": "https://www.zero-gravity.it/it/page/roma-tor-vergata/pm-2-5"
+  }
+},
+{
+  "type": "node",
+  "id": 13740180802,
+  "lat": 41.8835997,
+  "lon": 12.4248930,
+  "tags": {
+    "name": "Family Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 30311878,
+  "center": {
+    "lat": 41.9215868,
+    "lon": 12.5226353
+  },
+  "tags": {
+    "building": "no",
+    "leisure": "park",
+    "name": "Parco Dario Rubinaccio",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 31860141,
+  "center": {
+    "lat": 41.9361240,
+    "lon": 12.5247799
+  },
+  "tags": {
+    "name": "Lunapark Città di Roma",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 41215624,
+  "center": {
+    "lat": 41.8636341,
+    "lon": 12.3705031
+  },
+  "tags": {
+    "addr:housenumber": "200",
+    "addr:street": "Vicolo del Casale Lumbroso",
+    "alt_name": "Parco Acquatico Hydromania",
+    "leisure": "water_park",
+    "name": "Hydromania",
+    "phone": "+39 06 66183183",
+    "ref:vatin": "IT14767361000",
+    "website": "https://www.hydromania.it"
+  }
+},
+{
+  "type": "way",
+  "id": 65584351,
+  "center": {
+    "lat": 41.7649635,
+    "lon": 12.9614494
+  },
+  "tags": {
+    "addr:city": "Valmontone",
+    "addr:postcode": "00038",
+    "addr:street": "Via della Pace",
+    "contact:facebook": "https://www.facebook.com/MagicLand.it",
+    "contact:instagram": "https://www.instagram.com/magicland_ufficiale/",
+    "contact:twitter": "https://twitter.com/MagiclandParco",
+    "contact:youtube": "https://www.youtube.com/user/RainbowMagicLand",
+    "email": "info@magicland.it",
+    "name": "MagicLand",
+    "old_name": "Rainbow MagicLand",
+    "phone": "+39 06 95318700",
+    "ref:vatin": "IT03566320176",
+    "start_date": "2011-05-26",
+    "tourism": "theme_park",
+    "website": "https://magicland.it/",
+    "wheelchair": "yes",
+    "wikidata": "Q509529",
+    "wikimedia_commons": "Category:Rainbow Magicland",
+    "wikipedia": "it:MagicLand"
+  }
+},
+{
+  "type": "way",
+  "id": 76022022,
+  "center": {
+    "lat": 41.6339495,
+    "lon": 12.4565697
+  },
+  "tags": {
+    "addr:city": "Pomezia",
+    "addr:postcode": "00071",
+    "addr:street": "Va dei Romagnoli",
+    "contact:email": "info@zoomarine.it",
+    "contact:facebook": "https://www.facebook.com/zoomarine",
+    "contact:instagram": "https://www.instagram.com/zoomarineroma/",
+    "contact:tiktok": "https://www.tiktok.com/@zoomarineroma",
+    "contact:youtube": "https://www.youtube.com/user/parcozoomarine",
+    "leisure": "water_park",
+    "name": "Zoomarine",
+    "operator": "Zoomarine Italia S.p.a.",
+    "phone": "+39 06 91534",
+    "ref:vatin": "IT06157981009",
+    "start_date": "2005",
+    "tourism": "zoo",
+    "website": "https://zoomarine.it",
+    "wikidata": "Q3576051",
+    "wikimedia_commons": "Category:Zoomarine Roma",
+    "wikipedia": "it:Zoomarine"
+  }
+},
+{
+  "type": "way",
+  "id": 108210986,
+  "center": {
+    "lat": 41.9169464,
+    "lon": 12.4077943
+  },
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 149364227,
+  "center": {
+    "lat": 41.8143558,
+    "lon": 12.5883639
+  },
+  "tags": {
+    "building": "yes",
+    "name": "New Looney",
+    "tourism": "theme_park",
+    "website": "newlooney.it"
+  }
+},
+{
+  "type": "way",
+  "id": 174886451,
+  "center": {
+    "lat": 41.9952742,
+    "lon": 12.7439111
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Aquapiper",
+    "wikidata": "Q83551468",
+    "wikipedia": "it:Aquapiper"
+  }
+},
+{
+  "type": "way",
+  "id": 206888765,
+  "center": {
+    "lat": 41.6823517,
+    "lon": 12.7879449
+  },
+  "tags": {
+    "name": "Happy Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 206888767,
+  "center": {
+    "lat": 41.6830138,
+    "lon": 12.7874369
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Piscina Barracuda"
+  }
+},
+{
+  "type": "way",
+  "id": 222427571,
+  "center": {
+    "lat": 41.9130448,
+    "lon": 12.5443203
+  },
+  "tags": {
+    "addr:city": "Roma",
+    "addr:country": "IT",
+    "addr:postcode": "00157",
+    "addr:street": "via Filippo Meda",
+    "barrier": "fence",
+    "name": "Pavolandia",
+    "tourism": "theme_park",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 245316144,
+  "center": {
+    "lat": 41.8147365,
+    "lon": 12.4123149
+  },
+  "tags": {
+    "building": "yes",
+    "name": "JoyVillage Roma",
+    "tourism": "theme_park",
+    "website": "https://joyvillage.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 301096416,
+  "center": {
+    "lat": 41.7833512,
+    "lon": 12.7487769
+  },
+  "tags": {
+    "name": "Baby Village",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 312573940,
+  "center": {
+    "lat": 41.7128591,
+    "lon": 12.4496873
+  },
+  "tags": {
+    "addr:housenumber": "200",
+    "addr:street": "Via di Castel Romano",
+    "area": "yes",
+    "contact:email": "info@cinecittaworld.it",
+    "contact:phone": "+39 06 40411541",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Cinecittà World",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "operator": "Cinecittà Parchi S.p.A.",
+    "ref:vatin": "IT13164451000",
+    "tourism": "theme_park",
+    "website": "https://cinecittaworld.it/",
+    "wikidata": "Q3677153",
+    "wikipedia": "it:Cinecittà World"
+  }
+},
+{
+  "type": "way",
+  "id": 459853310,
+  "center": {
+    "lat": 41.7749388,
+    "lon": 12.3459211
+  },
+  "tags": {
+    "name": "Il Paradiso dei Bimbi",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 485406836,
+  "center": {
+    "lat": 41.7583719,
+    "lon": 12.6527911
+  },
+  "tags": {
+    "name": "Lagolandia",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 489655069,
+  "center": {
+    "lat": 41.7635313,
+    "lon": 12.9636315
+  },
+  "tags": {
+    "addr:city": "Valmontone",
+    "addr:postcode": "00038",
+    "addr:street": "Via della Pace",
+    "contact:facebook": "https://www.facebook.com/MagicSplash.ufficiale/",
+    "contact:instagram": "https://www.instagram.com/magicsplash_ufficiale/",
+    "contact:youtube": "https://www.youtube.com/@MagicSplash/videos",
+    "email": "info@magicland.it",
+    "leisure": "water_park",
+    "name": "MagicSplash",
+    "phone": "+39 06 95318700",
+    "ref:vatin": "IT03566320176",
+    "start_date": "2023-07-15",
+    "website": "https://magicsplash.magicland.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 492363677,
+  "center": {
+    "lat": 41.7990963,
+    "lon": 12.6709200
+  },
+  "tags": {
+    "access": "yes",
+    "construction": "service",
+    "description": "Parco Avventura di Grottaferrata",
+    "name": "Parco Avventura – Vivi Avventura",
+    "surface": "ground",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 561758298,
+  "center": {
+    "lat": 41.8362288,
+    "lon": 12.5103169
+  },
+  "tags": {
+    "addr:housenumber": "555",
+    "addr:postcode": "00142",
+    "addr:street": "Via di Grotta Perfetta",
+    "fee": "yes",
+    "indoor": "yes",
+    "leisure": "playground",
+    "name": "Baby Luna Park",
+    "opening_hours": "Mo-Fr 15:00-20:00; Sa-Su 10:00-20:00",
+    "phone": "+39 06 51956293",
+    "phone:mobile": "+39 347 1332685",
+    "tourism": "theme_park",
+    "website": "https://www.babylunapark.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 574548273,
+  "center": {
+    "lat": 41.9078622,
+    "lon": 12.5637205
+  },
+  "tags": {
+    "name": "Parco Giochi \"Peter Pan\"",
+    "opening_hours": "Mo-Su 10:00-13:00, 15:00-20:00",
+    "phone": "+39 388 345 1966",
+    "tourism": "theme_park",
+    "website": "https://www.peterpanparcogiochi.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 670043108,
+  "center": {
+    "lat": 41.8373498,
+    "lon": 12.4762006
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Acquaria",
+    "opening_hours": "PH,Mo-Su 10:00-17:00"
+  }
+},
+{
+  "type": "way",
+  "id": 720102893,
+  "center": {
+    "lat": 42.0052978,
+    "lon": 12.6592888
+  },
+  "tags": {
+    "addr:city": "Fonte Nuova",
+    "addr:housenumber": "78",
+    "addr:postcode": "00012",
+    "addr:street": "Via Monte Bianco",
+    "leisure": "water_park",
+    "name": "Acquazzurra"
+  }
+},
+{
+  "type": "way",
+  "id": 910529065,
+  "center": {
+    "lat": 42.1752230,
+    "lon": 12.6217135
+  },
+  "tags": {
+    "addr:city": "Fiano Romano",
+    "leisure": "water_park",
+    "name": "Piscine Tevere"
+  }
+},
+{
+  "type": "way",
+  "id": 992505399,
+  "center": {
+    "lat": 41.8875998,
+    "lon": 12.5345412
+  },
+  "tags": {
+    "addr:city": "Roma",
+    "addr:postcode": "00176",
+    "addr:street": "Piazza dei Condottieri",
+    "fee": "yes",
+    "name": "Dumbopark",
+    "opening_hours": "Mo-Su 09:00-13:00, 15:30-19:30",
+    "tourism": "theme_park",
+    "website": "http://www.dumbopark.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 1170885901,
+  "center": {
+    "lat": 42.2534163,
+    "lon": 12.2458742
+  },
+  "tags": {
+    "addr:housenumber": "82",
+    "addr:street": "Strada Provinciale Ponte Rotto",
+    "contact:facebook": "acquapark.fontevivola",
+    "contact:phone": "+39 320 929 6414",
+    "contact:website": "https://www.acquaparkfontevivola.it/",
+    "leisure": "water_park",
+    "name": "Acquapark Fontevivola"
+  }
+},
+{
+  "type": "way",
+  "id": 1188612630,
+  "center": {
+    "lat": 41.8609484,
+    "lon": 12.5634012
+  },
+  "tags": {
+    "name": "Oasi Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1252801477,
+  "center": {
+    "lat": 41.7087657,
+    "lon": 12.4512875
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/romaworldpark",
+    "contact:instagram": "https://www.instagram.com/romaworldpark/",
+    "contact:tripadvisor": "https://www.tripadvisor.it/Attraction_Review-g187791-d20607646-Reviews-Roma_World-Rome_Lazio.html",
+    "contact:website": "https://www.romaworld.com/",
+    "contact:youtube": "https://youtube.com/@RomaWorld?si=_iSrSCiNwuwrqDWp",
+    "name": "Roma World",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1264817102,
+  "center": {
+    "lat": 41.9470565,
+    "lon": 12.5530348
+  },
+  "tags": {
+    "name": "Fantasy Garden",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1338471541,
+  "center": {
+    "lat": 41.9428066,
+    "lon": 12.7400127
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1387289653,
+  "center": {
+    "lat": 41.9090464,
+    "lon": 12.4480323
+  },
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1488447790,
+  "center": {
+    "lat": 41.7366790,
+    "lon": 12.2523645
+  },
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1582341682,
+  "center": {
+    "lat": 41.8202553,
+    "lon": 12.4796164
+  },
+  "tags": {
+    "addr:city": "Roma",
+    "addr:housenumber": "6",
+    "addr:postcode": "00144",
+    "addr:street": "Viale Cesare Pavese",
+    "name": "Gommolandia",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "relation",
+  "id": 2917935,
+  "center": {
+    "lat": 41.8557905,
+    "lon": 12.4825183
+  },
+  "tags": {
+    "alt_name": "Minilunapark",
+    "name": "Giocomania",
+    "tourism": "theme_park",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 3545457,
+  "center": {
+    "lat": 41.8364774,
+    "lon": 12.4761474
+  },
+  "tags": {
+    "addr:city": "Roma",
+    "addr:housenumber": "100",
+    "addr:postcode": "00144",
+    "addr:street": "Via delle Tre Fontane",
+    "alt_name": "Il Giardino delle Meraviglie",
+    "description:it": "Luna Park dell'EUR, 1953 - 20 aprile 2008, ha riaperto il 27 ottobre 2016.",
+    "email": "info@luneurpark.com",
+    "fee": "yes",
+    "loc_name": "Luna Park",
+    "name": "LunEur Park",
+    "opening_hours": "We-Fr 12:00-18:00; Sa 10:00-20:00; Su 10:00-18:00",
+    "start_date": "1953",
+    "tourism": "theme_park",
+    "type": "multipolygon",
+    "website": "https://www.luneurpark.it/",
+    "wheelchair": "limited",
+    "wikidata": "Q3840616",
+    "wikipedia": "it:LunEur"
+  }
+},
+{
+  "type": "relation",
+  "id": 3890622,
+  "center": {
+    "lat": 41.9065193,
+    "lon": 12.4120535
+  },
+  "tags": {
+    "addr:housenumber": "55",
+    "addr:street": "Via Mattia Battistini",
+    "name": "Eden Park",
+    "phone": "+39 06 8351 1300",
+    "tourism": "theme_park",
+    "type": "multipolygon",
+    "website": "http://www.edenparkroma.it/"
+  }
+},
+{
+  "type": "relation",
+  "id": 13293402,
+  "center": {
+    "lat": 41.8895844,
+    "lon": 12.5412627
+  },
+  "tags": {
+    "leisure": "water_park",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 20152597,
+  "center": {
+    "lat": 41.7321644,
+    "lon": 12.2798319
+  },
+  "tags": {
+    "name": "Luna Park Lido",
+    "tourism": "theme_park",
+    "type": "multipolygon",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

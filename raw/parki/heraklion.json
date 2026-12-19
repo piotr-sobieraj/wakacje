@@ -1,0 +1,349 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:56:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1432445390,
+  "lat": 35.4095057,
+  "lon": 25.0173104,
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 5872980700,
+  "lat": 35.2474066,
+  "lon": 25.1695677,
+  "tags": {
+    "email": "info@cretanthematicpark.com",
+    "name": "Cretan Thematic Park",
+    "note": "not really a theme park, but hard to describe",
+    "opening_hours": "Mo,Tu,We,Fr 12:00-13:30",
+    "phone": "+30 2810 224644",
+    "tourism": "theme_park",
+    "website": "http://www.cretanthematicpark.com"
+  }
+},
+{
+  "type": "node",
+  "id": 6787477585,
+  "lat": 35.3320788,
+  "lon": 25.3711539,
+  "tags": {
+    "leisure": "water_park",
+    "opening_hours": "10:00-12:30;15:00-18:00",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11056117782,
+  "lat": 35.2894405,
+  "lon": 25.4391197,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Cactus"
+  }
+},
+{
+  "type": "node",
+  "id": 12707957599,
+  "lat": 35.4177035,
+  "lon": 25.0193277,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Sea Cave Spa"
+  }
+},
+{
+  "type": "way",
+  "id": 25778374,
+  "center": {
+    "lat": 35.3108497,
+    "lon": 25.2506440
+  },
+  "tags": {
+    "email": "info@watercity.gr",
+    "fax": "+30 2810 781593",
+    "int_name": "Watercity Waterpark",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Watercity Waterpark",
+    "name:en": "Watercity Waterpark",
+    "name:ru": "Аквапарк Watercity",
+    "opening_hours": "10:00-18:30",
+    "pets": "no",
+    "phone": "+30 2810 781317",
+    "supervised": "yes",
+    "website": "https://www.watercity.gr/",
+    "website:de": "http://www.watercity.gr/de/",
+    "website:en": "http://www.watercity.gr/en",
+    "wikidata": "Q7973924"
+  }
+},
+{
+  "type": "way",
+  "id": 104232293,
+  "center": {
+    "lat": 35.2883238,
+    "lon": 25.3651712
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Acqua Plus",
+    "name:de": "Aqua Plus",
+    "name:el": "Υδάτινο Πάρκο",
+    "name:en": "Acqua Plus",
+    "name:ru": "Аквапарк Acqua Plus",
+    "source": "Bing",
+    "tourism": "attraction",
+    "website": "https://www.acquaplus.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 150615791,
+  "center": {
+    "lat": 35.3078174,
+    "lon": 25.4059559
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Star Beach",
+    "website": "https://www.starbeach.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 353916261,
+  "center": {
+    "lat": 35.3010365,
+    "lon": 25.4202481
+  },
+  "tags": {
+    "access": "customers",
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 354516915,
+  "center": {
+    "lat": 35.4165805,
+    "lon": 24.6847154
+  },
+  "tags": {
+    "access": "customers",
+    "contact:website": "https://www.grecotel.com/marine-palace/",
+    "leisure": "water_park",
+    "opening_hours": "10:30-17:30",
+    "operator": "Grecotel"
+  }
+},
+{
+  "type": "way",
+  "id": 363038688,
+  "center": {
+    "lat": 35.4107841,
+    "lon": 24.7831780
+  },
+  "tags": {
+    "name": "JuraSplash Water Park",
+    "opening_hours": "Jun-Aug: 10:00-19:00",
+    "tourism": "theme_park",
+    "website": "http://www.jurasplash.com/bali/"
+  }
+},
+{
+  "type": "way",
+  "id": 364351922,
+  "center": {
+    "lat": 35.2946654,
+    "lon": 25.3569345
+  },
+  "tags": {
+    "name": "Theme Park Labyrinth",
+    "name:de": "Labyrinthpark",
+    "name:el": "Θεματικό Πάρκο Λαβυρίνθου",
+    "name:en": "Theme Park Labyrinth",
+    "name:ru": "Тематический парк Лабиринт",
+    "tourism": "theme_park",
+    "website": "http://www.labyrinthpark.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 430013337,
+  "center": {
+    "lat": 35.3273855,
+    "lon": 25.2879177
+  },
+  "tags": {
+    "name": "Dinosauria Park",
+    "name:ru": "Парк Динозавров",
+    "opening_hours": "10:00-18:00",
+    "phone": "+30 2810 332089",
+    "tourism": "theme_park",
+    "website": "https://www.dinosauriapark.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 613105337,
+  "center": {
+    "lat": 35.3152537,
+    "lon": 25.3838487
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 695829247,
+  "center": {
+    "lat": 35.3374560,
+    "lon": 25.0564909
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 747081634,
+  "center": {
+    "lat": 35.3408503,
+    "lon": 25.1442471
+  },
+  "tags": {
+    "name": "Luna Park Katerina",
+    "name:el": "Λούνα Παρκ Κατερίνα",
+    "name:en": "Luna park",
+    "name:ru": "Луна парк",
+    "tourism": "theme_park",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 799022904,
+  "center": {
+    "lat": 35.3344111,
+    "lon": 25.3507898
+  },
+  "tags": {
+    "access": "customers",
+    "leisure": "water_park",
+    "name": "Lyttos Beach Water Park",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "operator": "Lyttos Beach",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 822685207,
+  "center": {
+    "lat": 35.3338655,
+    "lon": 25.0793222
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Bravo Waterpark"
+  }
+},
+{
+  "type": "way",
+  "id": 907497935,
+  "center": {
+    "lat": 35.3330684,
+    "lon": 25.3376091
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Stella Aqua Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1100932592,
+  "center": {
+    "lat": 35.1651822,
+    "lon": 25.4465515
+  },
+  "tags": {
+    "name": "Greek mythology park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1107405264,
+  "center": {
+    "lat": 35.3017596,
+    "lon": 25.4207721
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Nana Water Park",
+    "operator": "Nana Golden Beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1193744590,
+  "center": {
+    "lat": 35.3011066,
+    "lon": 25.4128935
+  },
+  "tags": {
+    "barrier": "fence",
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1219890001,
+  "center": {
+    "lat": 35.3242075,
+    "lon": 25.3838037
+  },
+  "tags": {
+    "name": "Water park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1315797439,
+  "center": {
+    "lat": 35.4055679,
+    "lon": 24.7804487
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1564653820,
+  "center": {
+    "lat": 35.4164046,
+    "lon": 24.6494868
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+}
+
+  ]
+}

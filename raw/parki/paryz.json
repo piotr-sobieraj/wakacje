@@ -1,0 +1,915 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T17:04:32Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 694179147,
+  "lat": 48.8353354,
+  "lon": 2.8146946,
+  "tags": {
+    "check_date": "2024-08-03",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "leisure": "water_park",
+    "name": "Blue Springs Pool",
+    "opening_hours": "PH,Mo-Su 09:00-22:00",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1656497492,
+  "lat": 49.0010835,
+  "lon": 1.9547889,
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "node",
+  "id": 3324360389,
+  "lat": 48.8688276,
+  "lon": 2.1445752,
+  "tags": {
+    "name": "Acrobranche",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 4144051540,
+  "lat": 48.9494295,
+  "lon": 2.1970933,
+  "tags": {
+    "addr:city": "Sartrouville",
+    "addr:housenumber": "41",
+    "addr:postcode": "78500",
+    "addr:street": "Rue Jean-Pierre Timbaud",
+    "name": "Parkids",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+33 9 50 42 01 36",
+    "tourism": "theme_park",
+    "website": "https://www.parkids.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 5252933605,
+  "lat": 49.2106956,
+  "lon": 2.4129850,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Base de Loisirs Intercommunale de Saint-Leu-D'Esserent",
+    "operator": "Syndicat Intercommunal de la Base de Loisirs",
+    "website": "https://www.basestleu.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6376606659,
+  "lat": 48.8318631,
+  "lon": 2.4044439,
+  "tags": {
+    "landuse": "fairground",
+    "name": "Foire du Trône",
+    "note": "Ouverture de la Foire du Trône chaque année de mars à avril seulement",
+    "opening_hours": "Mo-Th 12:00-23:00; Fr 12:00-24:00; Sa-Su 00:00-01:00, 12:00-24:00",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "tourism": "theme_park",
+    "website": "https://foiredutrone.info/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6817277664,
+  "lat": 48.8289630,
+  "lon": 2.8176632,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Les Villages Nature Waterpark"
+  }
+},
+{
+  "type": "node",
+  "id": 7841988195,
+  "lat": 49.0259877,
+  "lon": 2.0507863,
+  "tags": {
+    "alt_name": "Ile de loisirs de Cergy-Pontoise",
+    "contact:facebook": "xtremaventures",
+    "contact:instagram": "parcxtremaventurescergy",
+    "contact:phone": "+33 6 29 69 24 42",
+    "email": "reservation@xtremaventures.fr",
+    "fax": "+33 3 75 00 03 30",
+    "name": "Île de loisirs de Cergy-Pontoise",
+    "phone": "08 20 00 04 07",
+    "tourism": "theme_park",
+    "website": "https://www.xtremaventures-cergy.fr"
+  }
+},
+{
+  "type": "node",
+  "id": 9446107736,
+  "lat": 48.6216334,
+  "lon": 2.5421620,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Trait d'Union",
+    "name": "Koezio",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 10970263861,
+  "lat": 49.0457395,
+  "lon": 2.0796992,
+  "tags": {
+    "addr:housenumber": "25",
+    "addr:street": "Route de Menandon",
+    "check_date": "2025-08-09",
+    "email": "info@gopark.fr",
+    "name": "Go Park",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+33 1 34 42 68 68",
+    "tourism": "theme_park",
+    "website": "https://www.gopark.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 11006166389,
+  "lat": 48.7795918,
+  "lon": 2.4786391,
+  "tags": {
+    "contact:email": "contact@crazypark.com",
+    "contact:website": "https://crazypark.com/",
+    "email": "contact@crazypark.com",
+    "name": "Crazy Park",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+33 1 86 90 13 54",
+    "tourism": "theme_park",
+    "website": "https://crazypark.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11580301069,
+  "lat": 48.5355293,
+  "lon": 2.5532738,
+  "tags": {
+    "leisure": "water_park",
+    "name": "My Little Wake Park",
+    "operator": "My Little Wake Park",
+    "sport": "wakeboarding",
+    "website": "https://www.mylittlewakepark.net/"
+  }
+},
+{
+  "type": "node",
+  "id": 12617862101,
+  "lat": 48.6078473,
+  "lon": 2.1884052,
+  "tags": {
+    "addr:housenumber": "97",
+    "addr:street": "Route de Limours",
+    "name": "Parc Aventure Floreval",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 12687207401,
+  "lat": 48.6389585,
+  "lon": 2.2131028,
+  "tags": {
+    "contact:city": "Marcoussis",
+    "contact:email": "essonne@popcornlabyrinthe.fr",
+    "contact:housenumber": "3",
+    "contact:phone": "+33 7 85 89 92 42",
+    "contact:postcode": "91460",
+    "contact:street": "Route du Chêne Rond",
+    "contact:website": "https://www.popcornlabyrinthe.fr/essonne/",
+    "name": "Pop Corn Labyrinthe",
+    "opening_hours": "Mo-Th 10:00-18:30; Fr 10:00-18:30, 22:00-23:00; Sa 10:00-18:30; Su 13:00-18:30",
+    "ref:FR:SIRET": "89781207900019",
+    "toilets:wheelchair": "yes",
+    "tourism": "theme_park",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12709903345,
+  "lat": 48.8190129,
+  "lon": 2.8353963,
+  "tags": {
+    "addr:city": "Villeneuve le Comte",
+    "addr:postcode": "77174",
+    "addr:street": "Chemin des Meuniers",
+    "brand": "Labyrinthe Nature",
+    "contact:facebook": "https://www.facebook.com/Labyrinthe-Nature-Val-DEurope-77-108316224218101/",
+    "contact:instagram": "https://www.instagram.com/labynature/?hl=fr",
+    "email": "labyrinthenature@orange.fr",
+    "name": "Labyrinthe Nature Val d’Europe 77",
+    "phone": "+33 7 75 74 32 08",
+    "tourism": "theme_park",
+    "website": "https://labyrinthenature.fr/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12846975579,
+  "lat": 49.0126518,
+  "lon": 2.4646832,
+  "tags": {
+    "name": "AbracadaParc",
+    "opening_hours": "10:00-18:00",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 12972934501,
+  "lat": 49.0525913,
+  "lon": 2.7215477,
+  "tags": {
+    "contact:city": "Rouvres",
+    "contact:email": "seineetmarne@popcornlabyrinthe.fr",
+    "contact:phone": "+33 7 83 19 95 31",
+    "contact:postcode": "77230",
+    "contact:street": "D401",
+    "contact:website": "https://www.popcornlabyrinthe.fr/seine-et-marne/",
+    "name": "Pop Corn Labyrinthe",
+    "opening_hours": "Mo-Th 10:00-18:30; Fr 10:00-18:30,21:30-24:00; Sa-Su 10:00-18:30",
+    "ref:FR:SIRET": "95150237600019",
+    "toilets:wheelchair": "yes",
+    "tourism": "theme_park",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12980312963,
+  "lat": 48.7766682,
+  "lon": 2.2589373,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Petits jeux d'eau",
+    "opening_hours": "\"Accessible des que le parc est ouvert. Mais fonctionnement uniquement certains jours (été)\""
+  }
+},
+{
+  "type": "node",
+  "id": 12987540701,
+  "lat": 48.8870296,
+  "lon": 2.3776204,
+  "tags": {
+    "name": "Paris Plages, Caroussel, Boats, Fun",
+    "opening_hours": "Jul-Aug: Mo-Sa 11:00-21:00; Jul-Aug: Su 11:00-18:00; Sep-Jun: Mo-Su,PH off",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 13065000201,
+  "lat": 48.8531596,
+  "lon": 2.2858595,
+  "tags": {
+    "addr:postcode": "75015",
+    "addr:street": "Port de Grenelle",
+    "leisure": "water_park",
+    "name": "Baignade de Grenelle",
+    "opening_hours": "Mo-Fr 10:00-17:30; Sa 10:00-16:15; Su 10:00-17:30"
+  }
+},
+{
+  "type": "node",
+  "id": 13913910801,
+  "lat": 48.8825534,
+  "lon": 2.4687045,
+  "tags": {
+    "addr:housenumber": "16",
+    "addr:postcode": "93110",
+    "addr:street": "Rue de Lisbonne",
+    "check_date": "2026-06-06",
+    "name": "Nikito",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 13992272400,
+  "lat": 48.8539084,
+  "lon": 2.3550712,
+  "tags": {
+    "check_date": "2026-07-14",
+    "leisure": "water_park",
+    "name": "Baignade du Bas-Marie",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "website": "https://www.paris.fr/lieux/paris-en-seine-baignade-bras-marie-20611"
+  }
+},
+{
+  "type": "way",
+  "id": 13792377,
+  "center": {
+    "lat": 48.8781454,
+    "lon": 2.2646841
+  },
+  "tags": {
+    "area": "yes",
+    "barrier": "fence",
+    "contact:facebook": "lejardindacclimatation",
+    "contact:instagram": "jardindacclimatation",
+    "fee": "yes",
+    "name": "Jardin d'Acclimatation",
+    "old_operator": "Boussac",
+    "opening_hours": "Apr-Sep: 10:00-19:00; Oct-Mar: 10:00-18:00",
+    "operator": "LVMH",
+    "phone": "+33140679085",
+    "tourism": "theme_park",
+    "website": "https://www.jardindacclimatation.fr/",
+    "wikidata": "Q3090513",
+    "wikimedia_commons": "Category:Jardin d'Acclimatation",
+    "wikipedia": "fr:Jardin d'acclimatation (Paris)"
+  }
+},
+{
+  "type": "way",
+  "id": 13835061,
+  "center": {
+    "lat": 48.8313124,
+    "lon": 2.2750309
+  },
+  "tags": {
+    "check_date": "2024-10-26",
+    "contact:phone": "+33 1 40 60 10 00",
+    "leisure": "water_park",
+    "name": "Aquaboulevard",
+    "opening_hours": "Sa 08:00-00:00; Su 08:00-23:00",
+    "website": "https://www.aquaboulevard.fr",
+    "wikidata": "Q2859130",
+    "wikipedia": "fr:Aquaboulevard"
+  }
+},
+{
+  "type": "way",
+  "id": 19627882,
+  "center": {
+    "lat": 49.1329214,
+    "lon": 2.5718132
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/parcasterix",
+    "contact:instagram": "https://www.instagram.com/parcasterix/",
+    "email": "contact@parcasterix.com",
+    "fee": "yes",
+    "landuse": "commercial",
+    "name": "Parc Astérix",
+    "note": "Commercial landuse mainly deals with services and trade (tertiary sector), hotels... entertainment and so on, see Wiki",
+    "phone": "+33 9 86 86 86 87",
+    "ref:vatin": "FR 71334240033",
+    "tourism": "theme_park",
+    "website": "https://www.parcasterix.fr/",
+    "wikidata": "Q377592",
+    "wikimedia_commons": "Category:Parc_Astérix",
+    "wikipedia": "fr:Parc Astérix"
+  }
+},
+{
+  "type": "way",
+  "id": 28531020,
+  "center": {
+    "lat": 48.7764813,
+    "lon": 1.9614567
+  },
+  "tags": {
+    "man_made": "geoglyph",
+    "name": "France Miniature",
+    "phone": "+33 1 30 16 16 30",
+    "start_date": "1991",
+    "tourism": "theme_park",
+    "website": "https://www.franceminiature.fr/",
+    "wikidata": "Q627915",
+    "wikipedia": "fr:France Miniature"
+  }
+},
+{
+  "type": "way",
+  "id": 37689047,
+  "center": {
+    "lat": 48.4273899,
+    "lon": 2.1623994
+  },
+  "tags": {
+    "access": "customers",
+    "area": "yes",
+    "highway": "footway",
+    "landuse": "grass",
+    "leisure": "water_park",
+    "name": "Piscine à vagues",
+    "opening_hours": "Jul-Aug 08:00-22:00",
+    "outdoor": "yes",
+    "phone": "+33 1 69 78 33 06",
+    "website": "https://www.iledeloisirsdetampes.fr/"
+  }
+},
+{
+  "type": "way",
+  "id": 57773929,
+  "center": {
+    "lat": 49.1444591,
+    "lon": 2.6769539
+  },
+  "tags": {
+    "contact:instagram": "lamerdesable",
+    "fee": "yes",
+    "name": "La Mer de Sable",
+    "tourism": "theme_park",
+    "website": "https://www.merdesable.fr/",
+    "wikidata": "Q3210673",
+    "wikipedia": "fr:La Mer de sable"
+  }
+},
+{
+  "type": "way",
+  "id": 60729106,
+  "center": {
+    "lat": 48.5923015,
+    "lon": 2.5169882
+  },
+  "tags": {
+    "contact:phone": "+33 1 69 89 24 39",
+    "name": "Winnoland",
+    "tourism": "theme_park",
+    "website": "https://winnoland.fr/",
+    "wikidata": "Q48750896"
+  }
+},
+{
+  "type": "way",
+  "id": 73839686,
+  "center": {
+    "lat": 48.9106262,
+    "lon": 2.3343897
+  },
+  "tags": {
+    "addr:housenumber": "9",
+    "building": "yes",
+    "leisure": "water_park",
+    "name": "Espace nautique Auguste Delaune",
+    "phone": "+33 1 58 61 60 50",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+    "sport": "swimming",
+    "website": "https://www.saint-ouen.fr/sorties-et-loisirs/sports/le-centre-nautique/"
+  }
+},
+{
+  "type": "way",
+  "id": 132358973,
+  "center": {
+    "lat": 48.9636230,
+    "lon": 1.8544173
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "water_park",
+    "name": "Les Bains de Seine Mauldre",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011",
+    "website": "https://www.lesbainsdeseinemauldre.fr/"
+  }
+},
+{
+  "type": "way",
+  "id": 205732748,
+  "center": {
+    "lat": 48.8701147,
+    "lon": 2.7814781
+  },
+  "tags": {
+    "addr:postcode": "77700",
+    "alt_name": "DLP",
+    "branch": "Paris",
+    "branch:en": "Paris",
+    "brand": "Disney Parks",
+    "brand:en": "Disney Parks",
+    "name": "Disneyland Paris",
+    "name:ja": "ディズニーランド・パリ",
+    "name:zh": "巴黎迪士尼乐园",
+    "old_name": "Euro Disneyland",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "operator": "Walt Disney Company by Euro Disney S.C.A.",
+    "tourism": "theme_park",
+    "website": "http://www.disneylandparis.com",
+    "wheelchair": "yes",
+    "wikidata": "Q206521",
+    "wikipedia": "fr:Disneyland Paris"
+  }
+},
+{
+  "type": "way",
+  "id": 205734843,
+  "center": {
+    "lat": 48.8654083,
+    "lon": 2.7763570
+  },
+  "tags": {
+    "branch": "Disney Adventure World",
+    "brand": "Disney Parks",
+    "brand:en": "Disney Parks",
+    "brand:wikidata": "Q1431781",
+    "name": "Disney Adventure World",
+    "operator": "Euro Disney SCA/The Walt Disney Company",
+    "tourism": "theme_park",
+    "website": "https://www.disneylandparis.com/en-int/destinations/disney-adventure-world/",
+    "wheelchair": "yes",
+    "wikidata": "Q764906",
+    "wikipedia": "fr:Disney Adventure World"
+  }
+},
+{
+  "type": "way",
+  "id": 248882702,
+  "center": {
+    "lat": 48.6934994,
+    "lon": 2.4060192
+  },
+  "tags": {
+    "addr:city": "Draveil",
+    "addr:housename": "Île de Loisirs - Accès Centre",
+    "addr:postcode": "91210",
+    "addr:street": "Rue du Port aux Cerises",
+    "name": "Le Royaume des enfants",
+    "opening_hours": "summer",
+    "tourism": "theme_park",
+    "website": "https://www.royaumedesenfants.com/draveil/"
+  }
+},
+{
+  "type": "way",
+  "id": 253461645,
+  "center": {
+    "lat": 48.8837525,
+    "lon": 2.4980530
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "water_park",
+    "name": "Piscine",
+    "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2013"
+  }
+},
+{
+  "type": "way",
+  "id": 326490512,
+  "center": {
+    "lat": 48.8646010,
+    "lon": 2.4633842
+  },
+  "tags": {
+    "addr:housenumber": "9",
+    "addr:street": "Rue Maurice Bouchor",
+    "check_date:opening_hours": "2024-06-10",
+    "leisure": "water_park",
+    "name": "Piscine des Murs à Pêche",
+    "opening_hours": "Mo 12:00-13:30, 17:00-19:00; Tu 12:00-13:30, 17:00-21:00; We 12:00-13:30, 17:00-19:00; Th 12:00-13:30, 17:00-21:00; Fr 12:00-13:30, 17:00-19:00; Sa 14:00-18:00; Su 09:00-12:45",
+    "phone": "+33 1 48 94 92 94",
+    "website": "https://www.est-ensemble.fr/la-piscine-des-murs-peches"
+  }
+},
+{
+  "type": "way",
+  "id": 491563192,
+  "center": {
+    "lat": 49.0531610,
+    "lon": 2.0537217
+  },
+  "tags": {
+    "addr:city": "Cergy",
+    "addr:housenumber": "11",
+    "addr:postcode": "95580",
+    "addr:street": "Avenue de la Plaine des Sports",
+    "building": "yes",
+    "name": "Koezio",
+    "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2017",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 704356874,
+  "center": {
+    "lat": 49.0313857,
+    "lon": 2.4637304
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 775180147,
+  "center": {
+    "lat": 48.8722918,
+    "lon": 2.7760543
+  },
+  "tags": {
+    "addr:city": "Marne-la-Vallée",
+    "addr:postcode": "77777",
+    "alt_name": "DLP",
+    "branch": "Disneyland Paris",
+    "branch:en": "Disneyland Paris",
+    "brand": "Disney Parks",
+    "brand:en": "Disney Parks",
+    "brand:wikidata": "Q1431781",
+    "check_date": "2024-08-04",
+    "contact:phone": "+33 1 60 30 60 53",
+    "contact:website": "https://www.disneylandparis.com/",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "internet_access:ssid": "Disneyland Paris",
+    "name": "Parc Disneyland",
+    "name:en": "Disneyland Park",
+    "name:ja": "ディズニーランドパリ",
+    "name:zh": "迪士尼乐园",
+    "old_name": "Euro Disneyland",
+    "operator": "Euro Disney SCA",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "source": "survey;local knowledge",
+    "tourism": "theme_park",
+    "website:en": "https://www.disneylandparis.com/en-int/",
+    "website:fr": "https://www.disneylandparis.com/fr-fr/destinations/parc-disneyland/",
+    "wheelchair": "yes",
+    "wikidata": "Q2313567",
+    "wikipedia": "fr:Parc Disneyland (Paris)"
+  }
+},
+{
+  "type": "way",
+  "id": 817133606,
+  "center": {
+    "lat": 49.0429063,
+    "lon": 2.6269968
+  },
+  "tags": {
+    "name": "Adventure Inside",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 830416957,
+  "center": {
+    "lat": 48.7823763,
+    "lon": 2.0072108
+  },
+  "tags": {
+    "name": "Au Paradis des Enfants",
+    "tourism": "theme_park",
+    "website": "https://www.auparadisdesenfants.fr/"
+  }
+},
+{
+  "type": "way",
+  "id": 890775175,
+  "center": {
+    "lat": 48.6995036,
+    "lon": 2.4068825
+  },
+  "tags": {
+    "addr:city": "Vigneux-sur-Seine",
+    "addr:postcode": "91270",
+    "addr:street": "Chemin des Mousseaux",
+    "leisure": "water_park",
+    "name": "Espace Baignade",
+    "sport": "swimming",
+    "website": "https://le-port-aux-cerises.iledeloisirs.fr/lespace-baignade-reste-ferme-cet-ete/"
+  }
+},
+{
+  "type": "way",
+  "id": 972537972,
+  "center": {
+    "lat": 48.8082477,
+    "lon": 2.9920285
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1040648468,
+  "center": {
+    "lat": 48.8685983,
+    "lon": 2.6572217
+  },
+  "tags": {
+    "name": "Ile de Loisirs de Vaires - Torcy : l’espace baignade",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1226866107,
+  "center": {
+    "lat": 48.9135749,
+    "lon": 2.7297868
+  },
+  "tags": {
+    "name": "Le royaume des enfants",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1226866109,
+  "center": {
+    "lat": 48.9130500,
+    "lon": 2.7294963
+  },
+  "tags": {
+    "name": "Le royaume des enfants",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1239732519,
+  "center": {
+    "lat": 48.9247733,
+    "lon": 2.3280318
+  },
+  "tags": {
+    "access": "yes",
+    "contact:phone": "+33609783241",
+    "indoor": "room",
+    "level": "4",
+    "name": "Newtown Park",
+    "opening_hours": "Mo-Su 10:00-22:30",
+    "tourism": "theme_park",
+    "website": "https://newtownpark.fr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1242382456,
+  "center": {
+    "lat": 48.8960435,
+    "lon": 2.3893271
+  },
+  "tags": {
+    "level": "-2",
+    "name": "L'Ile de Tortuga - Kids Zone",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1242382457,
+  "center": {
+    "lat": 48.8964220,
+    "lon": 2.3888847
+  },
+  "tags": {
+    "level": "-1",
+    "room": "yes",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1242382458,
+  "center": {
+    "lat": 48.8959696,
+    "lon": 2.3893775
+  },
+  "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "30",
+    "addr:postcode": "75019",
+    "addr:street": "Avenue Corentin Cariou",
+    "level": "-1-1",
+    "name": "iFly",
+    "opening_hours": "Mo-Fr 09:00-23:30; Sa-Su 08:00-22:30",
+    "phone": "+33 1 80 49 94 00",
+    "room": "yes",
+    "tourism": "theme_park",
+    "website": "https://iflyfrance.com/locations/paris"
+  }
+},
+{
+  "type": "way",
+  "id": 1293454332,
+  "center": {
+    "lat": 48.9543215,
+    "lon": 2.1918971
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Calicéo",
+    "start_date": "2024-06-18"
+  }
+},
+{
+  "type": "way",
+  "id": 1315682677,
+  "center": {
+    "lat": 48.8101423,
+    "lon": 2.0632863
+  },
+  "tags": {
+    "addr:city": "Saint-Cyr-l'École",
+    "addr:housenumber": "4",
+    "addr:postcode": "78210",
+    "addr:street": "Boulevard Georges Marie Guynemer",
+    "building": "yes",
+    "building:levels": "2",
+    "contact:facebook": "https://www.facebook.com/caliceosaintcyrlecole",
+    "email": "contact-saintcyrlecole@caliceo.com",
+    "leisure": "water_park",
+    "name": "Calicéo",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "ref:FR:SIRET": "90451269600025",
+    "website": "https://saintcyrlecole.caliceo.com"
+  }
+},
+{
+  "type": "relation",
+  "id": 13167615,
+  "center": {
+    "lat": 49.0291505,
+    "lon": 2.0514838
+  },
+  "tags": {
+    "canoe": "designated",
+    "intermittent": "yes",
+    "leisure": "water_park",
+    "name": "Stade d'eau vive",
+    "name:en": "Rapids",
+    "natural": "water",
+    "operator": "Île de loisirs de Cergy-Pontoise",
+    "sport": "canoe",
+    "start_date": "2002",
+    "tidal": "no",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 17170708,
+  "center": {
+    "lat": 49.0295803,
+    "lon": 2.0480010
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Cergy Plage",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17192855,
+  "center": {
+    "lat": 49.0252400,
+    "lon": 2.0516205
+  },
+  "tags": {
+    "name": "Royaume des enfants",
+    "tourism": "theme_park",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17218382,
+  "center": {
+    "lat": 49.0321429,
+    "lon": 2.0455828
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Vague à Surf",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

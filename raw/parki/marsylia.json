@@ -1,0 +1,353 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T17:02:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 297615324,
+  "lat": 43.0712035,
+  "lon": 5.8550999,
+  "tags": {
+    "name": "La Forêt des 4 Mondes",
+    "tourism": "theme_park",
+    "website": "https://laforetdes4mondes.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4894957516,
+  "lat": 43.2487463,
+  "lon": 5.7962615,
+  "tags": {
+    "addr:city": "Le Castellet",
+    "addr:postcode": "83330",
+    "addr:street": "Circuit Paul Ricard",
+    "building:levels": "1",
+    "facebook": "https://www.facebook.com/XTREM-PARK-1722577347965749/?fref=ts",
+    "name": "Xtrem Park",
+    "opening_hours": "We-Su 10:00-18:00; SH 10:00-18:00",
+    "phone": "+33 4 94 98 35 70",
+    "tourism": "theme_park",
+    "website": "https://xtrem-park.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9945556760,
+  "lat": 43.5890897,
+  "lon": 5.4755847,
+  "tags": {
+    "addr:housenumber": "43",
+    "addr:street": "Avenue de la Grande Begude",
+    "name": "Urban Kids",
+    "ref:FR:NAF": "93.21Z",
+    "ref:FR:SIREN": "850029083",
+    "ref:FR:SIRET": "85002908300019",
+    "source": "INSEE - 2026-07",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 11587200869,
+  "lat": 43.2646927,
+  "lon": 5.6749210,
+  "tags": {
+    "contact:city": "Cuges-les-Pins",
+    "contact:phone": "+33 6 99 24 42 47",
+    "contact:postcode": "13780",
+    "contact:street": "Route Nationale 8",
+    "name": "Starter Park",
+    "opening_hours": "Mo-Tu 09:00-20:00; We-Su 10:00-20:00",
+    "operator": "Starter Kart",
+    "ref:FR:SIRET": "83044451900029",
+    "toilets": "yes",
+    "toilets:unisex": "yes",
+    "toilets:wheelchair": "yes",
+    "tourism": "theme_park",
+    "website": "https://www.starterpark.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11682582626,
+  "lat": 43.6526000,
+  "lon": 5.5899007,
+  "tags": {
+    "addr:city": "Peyrolles-en-Provence",
+    "addr:postcode": "13860",
+    "addr:street": "Route de la Durance",
+    "fixme": "Tracer téléski nautique bi-poulies, introuvable en imagerie aérienne",
+    "leisure": "water_park",
+    "name": "EXO 13",
+    "operator": "EXO Loisirs",
+    "website": "https://www.exoloisirs.com/fr/content/exo-13-peyrolles-tnx"
+  }
+},
+{
+  "type": "way",
+  "id": 31483127,
+  "center": {
+    "lat": 43.6070692,
+    "lon": 5.3356129
+  },
+  "tags": {
+    "addr:city": "Saint-Cannat",
+    "addr:housenumber": "1050",
+    "addr:postcode": "13760",
+    "addr:street": "Chemin de la Diligence",
+    "email": "contact@villagedesautomates.com",
+    "name": "Village des Automates",
+    "ref:FR:NAF": "93.21Z",
+    "ref:FR:SIREN": "752046292",
+    "ref:FR:SIRET": "75204629200013",
+    "source": "INSEE - 2026-07",
+    "tourism": "theme_park",
+    "website": "https://www.villagedesautomates.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 101048867,
+  "center": {
+    "lat": 43.4217980,
+    "lon": 5.2939996
+  },
+  "tags": {
+    "access": "private",
+    "leisure": "water_park",
+    "name": "Piscine d'été",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011"
+  }
+},
+{
+  "type": "way",
+  "id": 134219892,
+  "center": {
+    "lat": 43.6215416,
+    "lon": 5.2421993
+  },
+  "tags": {
+    "access": "private",
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 243837809,
+  "center": {
+    "lat": 43.2681928,
+    "lon": 5.7308829
+  },
+  "tags": {
+    "addr:city": "Cuges-les-Pins",
+    "addr:postcode": "13780",
+    "addr:street": "D8N",
+    "email": "sherif@okcorral.fr",
+    "name": "OK Corral",
+    "opening_hours": "Apr-Oct 10:00-18:00",
+    "phone": "+33 4 42 73 80 05",
+    "tourism": "theme_park",
+    "website": "https://www.okcorral.fr/",
+    "wikidata": "Q3349991"
+  }
+},
+{
+  "type": "way",
+  "id": 286261161,
+  "center": {
+    "lat": 43.3938735,
+    "lon": 5.5643386
+  },
+  "tags": {
+    "access": "customers",
+    "addr:city": "Peypin",
+    "addr:housenumber": "565",
+    "addr:postcode": "13124",
+    "addr:street": "Allée Joseph d'Arbaud",
+    "landuse": "tourism",
+    "name": "Le bois des Lutins",
+    "opening_hours": "10:00-19:00",
+    "opening_hours:url": "https://marseille-peypin.leboisdeslutins.com/fr/parc-loisirs/horaires-tarifs",
+    "tourism": "theme_park",
+    "website": "https://marseille-peypin.leboisdeslutins.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 331209579,
+  "center": {
+    "lat": 43.1849598,
+    "lon": 5.6948835
+  },
+  "tags": {
+    "landuse": "tourism",
+    "leisure": "water_park",
+    "name": "Aqualand Saint-Cyr-sur-Mer",
+    "website": "https://www.aqualand.fr/saint-cyr-sur-mer/"
+  }
+},
+{
+  "type": "way",
+  "id": 445224049,
+  "center": {
+    "lat": 43.7230409,
+    "lon": 5.2883620
+  },
+  "tags": {
+    "addr:city": "La Roque d'Antheron",
+    "addr:postcode": "13640",
+    "addr:street": "Lieu Dit Grand Pont",
+    "email": "contact@grimmland.fr",
+    "landuse": "tourism",
+    "name": "Dinopedia Parc Provence",
+    "old_name": "Le Parc des Labyrinthes Géants",
+    "phone": "+33 4 42 22 19 15",
+    "ref:FR:SIREN": "441491875",
+    "ref:FR:SIRET": "44149187500031",
+    "tourism": "theme_park",
+    "website": "https://www.le-monde-de-dinopedia.fr/nos-parcs/dinopedia-parc-provence/"
+  }
+},
+{
+  "type": "way",
+  "id": 462822909,
+  "center": {
+    "lat": 43.0800067,
+    "lon": 5.8948373
+  },
+  "tags": {
+    "landuse": "tourism",
+    "name": "Funny Land",
+    "source": "BD Ortho IGN 2016",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 589231145,
+  "center": {
+    "lat": 43.7073996,
+    "lon": 5.2118775
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Piscine des Rochers"
+  }
+},
+{
+  "type": "way",
+  "id": 589231149,
+  "center": {
+    "lat": 43.7079208,
+    "lon": 5.2139838
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Piscine à vagues",
+    "operator": "Pierre et Vacances"
+  }
+},
+{
+  "type": "way",
+  "id": 605881613,
+  "center": {
+    "lat": 43.3654820,
+    "lon": 5.1874490
+  },
+  "tags": {
+    "addr:city": "Ensuès-la-Redonne",
+    "addr:locality": "Vallon du Pas de la Fos",
+    "addr:postcode": "13820",
+    "name": "Magic Park Land",
+    "operator": "Magic Park Land",
+    "tourism": "theme_park",
+    "website": "https://magic-park-land.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 702920322,
+  "center": {
+    "lat": 43.4762214,
+    "lon": 5.5685806
+  },
+  "tags": {
+    "addr:city": "Fuveau",
+    "addr:housenumber": "20",
+    "addr:postcode": "13710",
+    "addr:street": "Chemin de Pellegrin",
+    "email": "annivoparc@gmail.com",
+    "landuse": "tourism",
+    "name": "Anim'o park",
+    "phone": "+33 6 34 05 90 05",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 817333757,
+  "center": {
+    "lat": 43.3779345,
+    "lon": 5.7891766
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1091271112,
+  "center": {
+    "lat": 43.1879913,
+    "lon": 5.6586868
+  },
+  "tags": {
+    "access": "customers",
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1416678744,
+  "center": {
+    "lat": 43.6281554,
+    "lon": 5.2051708
+  },
+  "tags": {
+    "addr:housenumber": "2441",
+    "addr:street": "Route du Château",
+    "area": "yes",
+    "name": "Rocher Mistral",
+    "ref:FR:NAF": "93.21Z",
+    "ref:FR:SIREN": "910853779",
+    "ref:FR:SIRET": "91085377900015",
+    "source": "INSEE - 2026-07",
+    "tourism": "theme_park",
+    "website": "https://www.rochermistral.com",
+    "wikidata": "Q111211430",
+    "wikipedia": "fr:Rocher Mistral"
+  }
+},
+{
+  "type": "way",
+  "id": 1419605166,
+  "center": {
+    "lat": 43.0769717,
+    "lon": 5.9052463
+  },
+  "tags": {
+    "access": "customers",
+    "leisure": "water_park"
+  }
+}
+
+  ]
+}

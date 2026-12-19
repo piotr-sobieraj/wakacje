@@ -1,0 +1,596 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:45:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1400504979,
+  "lat": 36.5063272,
+  "lon": -4.8832099,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Playa de Venus"
+  }
+},
+{
+  "type": "node",
+  "id": 1400504982,
+  "lat": 36.5071326,
+  "lon": -4.8787450,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Playa de la Bajadilla"
+  }
+},
+{
+  "type": "node",
+  "id": 1401127155,
+  "lat": 36.5019448,
+  "lon": -4.8380736,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Playa de los Monteros"
+  }
+},
+{
+  "type": "node",
+  "id": 1401127156,
+  "lat": 36.5036792,
+  "lon": -4.8454079,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Playa del Pinillo"
+  }
+},
+{
+  "type": "node",
+  "id": 1402657633,
+  "lat": 36.5063641,
+  "lon": -4.8920651,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Playa del Faro"
+  }
+},
+{
+  "type": "node",
+  "id": 1402843609,
+  "lat": 36.5002494,
+  "lon": -4.8281324,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Playa Bahía de Marbella"
+  }
+},
+{
+  "type": "node",
+  "id": 3993437529,
+  "lat": 36.8636087,
+  "lon": -4.0804339,
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "node",
+  "id": 3993437633,
+  "lat": 36.8641633,
+  "lon": -4.0803798,
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "node",
+  "id": 3993437636,
+  "lat": 36.8641660,
+  "lon": -4.0821146,
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "node",
+  "id": 9467860826,
+  "lat": 36.5330165,
+  "lon": -4.6233460,
+  "tags": {
+    "leisure": "water_park",
+    "name": "CostaWaterPark",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "website": "https://www.costawaterpark.com"
+  }
+},
+{
+  "type": "node",
+  "id": 12032933670,
+  "lat": 36.4931487,
+  "lon": -4.7895535,
+  "tags": {
+    "contact:website": "https://waterfun.es/",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Water Fun"
+  }
+},
+{
+  "type": "node",
+  "id": 12033036895,
+  "lat": 36.4998691,
+  "lon": -4.6829041,
+  "tags": {
+    "contact:website": "https://waterfun.es/",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Water Fun"
+  }
+},
+{
+  "type": "node",
+  "id": 12033090142,
+  "lat": 36.5889224,
+  "lon": -4.5285704,
+  "tags": {
+    "contact:website": "https://waterfun.es/",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Water Fun"
+  }
+},
+{
+  "type": "node",
+  "id": 13115831393,
+  "lat": 36.5675942,
+  "lon": -4.5949330,
+  "tags": {
+    "contact:website": "https://www.costawaterpark.com/",
+    "leisure": "water_park",
+    "name": "CostaWaterPark"
+  }
+},
+{
+  "type": "way",
+  "id": 28199122,
+  "center": {
+    "lat": 36.5381439,
+    "lon": -4.6333396
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/AquaMijas",
+    "contact:instagram": "https://www.instagram.com/aquamijas",
+    "contact:twitter": "https://twitter.com/Aqua_Mijas",
+    "contact:youtube": "https://www.youtube.com/channel/UCKihy5_ylRKRolqmrdRkPaA",
+    "email": "aqualand@aquamijas.com",
+    "leisure": "water_park",
+    "name": "Aquamijas",
+    "phone": "+34 952 46 04 04",
+    "website": "https://www.aquamijas.com"
+  }
+},
+{
+  "type": "way",
+  "id": 78392302,
+  "center": {
+    "lat": 36.7526903,
+    "lon": -4.0952005
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Aquavelis",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 178410359,
+  "center": {
+    "lat": 36.5072454,
+    "lon": -4.8862301
+  },
+  "tags": {
+    "barrier": "fence",
+    "name": "Pirate's park",
+    "name:es": "Avenida del Mar",
+    "parking": "surface",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 281642394,
+  "center": {
+    "lat": 36.6265951,
+    "lon": -4.5084982
+  },
+  "tags": {
+    "addr:city": "Torremolinos",
+    "barrier": "wall",
+    "leisure": "water_park",
+    "name": "Aqualand Torremolinos",
+    "toilets:wheelchair": "yes",
+    "tourism": "attraction",
+    "website": "https://www.aqualand.es",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 391407060,
+  "center": {
+    "lat": 36.7270478,
+    "lon": -4.1136326
+  },
+  "tags": {
+    "leisure": "water_park",
+    "opening_hours": "09:00-12:30,15:00-19:00"
+  }
+},
+{
+  "type": "way",
+  "id": 391641132,
+  "center": {
+    "lat": 36.7324062,
+    "lon": -4.1247803
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 392136666,
+  "center": {
+    "lat": 36.7314588,
+    "lon": -4.1037022
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 395871553,
+  "center": {
+    "lat": 36.7183965,
+    "lon": -4.1685092
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 396387532,
+  "center": {
+    "lat": 36.7384142,
+    "lon": -4.0973856
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 396387533,
+  "center": {
+    "lat": 36.7363991,
+    "lon": -4.0979313
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 396531083,
+  "center": {
+    "lat": 36.8654551,
+    "lon": -4.0605439
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 396603404,
+  "center": {
+    "lat": 36.8552577,
+    "lon": -4.1448708
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 396763006,
+  "center": {
+    "lat": 36.8739973,
+    "lon": -4.1852161
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 396763007,
+  "center": {
+    "lat": 36.8740485,
+    "lon": -4.1854887
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 397152786,
+  "center": {
+    "lat": 36.7367306,
+    "lon": -4.1001535
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 402095460,
+  "center": {
+    "lat": 36.7819778,
+    "lon": -4.1705619
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 403599070,
+  "center": {
+    "lat": 36.7741502,
+    "lon": -4.1017269
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 403619065,
+  "center": {
+    "lat": 36.7753064,
+    "lon": -4.0965041
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 403619069,
+  "center": {
+    "lat": 36.7764877,
+    "lon": -4.0963348
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 403666304,
+  "center": {
+    "lat": 36.7715046,
+    "lon": -4.0984285
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 403666305,
+  "center": {
+    "lat": 36.7715766,
+    "lon": -4.0981516
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 403685869,
+  "center": {
+    "lat": 36.7656373,
+    "lon": -4.0935128
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 404779949,
+  "center": {
+    "lat": 36.7875165,
+    "lon": -4.1096493
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 404779955,
+  "center": {
+    "lat": 36.7876161,
+    "lon": -4.1096084
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 407528744,
+  "center": {
+    "lat": 36.9741005,
+    "lon": -3.9805992
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 409315499,
+  "center": {
+    "lat": 36.7287944,
+    "lon": -4.2248713
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 409318456,
+  "center": {
+    "lat": 36.7302476,
+    "lon": -4.2241528
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 428451748,
+  "center": {
+    "lat": 36.5433883,
+    "lon": -4.6180414
+  },
+  "tags": {
+    "addr:city": "Fuengirola",
+    "addr:postcode": "29640",
+    "addr:street": "Paseo Marítimo Rey de España",
+    "internet_access": "wlan",
+    "name": "Sould Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 603574091,
+  "center": {
+    "lat": 36.7974690,
+    "lon": -4.1219937
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 603882705,
+  "center": {
+    "lat": 36.7460197,
+    "lon": -4.1171748
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 733409539,
+  "center": {
+    "lat": 37.0556267,
+    "lon": -4.3077618
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 733409561,
+  "center": {
+    "lat": 37.0494423,
+    "lon": -4.3101224
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 733409590,
+  "center": {
+    "lat": 37.0400291,
+    "lon": -4.3055610
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1386977765,
+  "center": {
+    "lat": 36.6602807,
+    "lon": -4.4742931
+  },
+  "tags": {
+    "building": "construction",
+    "name": "Sould Park",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1387750416,
+  "center": {
+    "lat": 36.6422926,
+    "lon": -4.4828252
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1436934217,
+  "center": {
+    "lat": 36.6941233,
+    "lon": -4.5850067
+  },
+  "tags": {
+    "name": "Sunview Park",
+    "tourism": "theme_park",
+    "website": "https://sunviewpark.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1563480693,
+  "center": {
+    "lat": 36.5364659,
+    "lon": -4.6536799
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+}
+
+  ]
+}

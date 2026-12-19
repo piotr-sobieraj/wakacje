@@ -1,0 +1,104 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:58:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2808783510,
+  "lat": 35.8129853,
+  "lon": 14.5051442,
+  "tags": {
+    "name": "Playmobil Fun Park",
+    "tourism": "theme_park",
+    "wikidata": "Q60609199",
+    "wikimedia_commons": "Category:Playmobil FunPark (Malta)",
+    "wikipedia": "en:Playmobil FunPark"
+  }
+},
+{
+  "type": "way",
+  "id": 30109554,
+  "center": {
+    "lat": 35.9608443,
+    "lon": 14.3407209
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/popeyemalta/?locale=pl_PL",
+    "contact:youtube": "https://www.youtube.com/@popeyemaltainfo/featured",
+    "description": "Former set for the town of Sweethaven for the 1980 movie \"Popeye\" starring Robin Williams.",
+    "email": "info@popeyemalta.com",
+    "image": "https://photos.app.goo.gl/wTWDzdCew9wYbm4i6",
+    "name": "Popeye Village",
+    "name:sr-Latn": "Popajevo selo",
+    "note": "This is not a historical landmark. It's just an old \"Popeye\" movie set. Kitschily maintained only as a source of money.",
+    "phone": "+356 2152 4782",
+    "tourism": "theme_park",
+    "url": "https://youtu.be/bYPe7RncHKA",
+    "url:0": "https://youtu.be/8js9NwRAozo?si=LF5YVPqWEStwaO_k",
+    "website": "https://popeyemalta.com",
+    "wikidata": "Q1859009",
+    "wikimedia_commons": "Category:Popeye Village",
+    "wikipedia": "en:Popeye Village"
+  }
+},
+{
+  "type": "way",
+  "id": 1455468701,
+  "center": {
+    "lat": 35.8532240,
+    "lon": 14.4623145
+  },
+  "tags": {
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1510513440,
+  "center": {
+    "lat": 35.9533412,
+    "lon": 14.4154010
+  },
+  "tags": {
+    "access": "yes",
+    "area": "yes",
+    "check_date": "2025-08-26",
+    "fee": "yes",
+    "leisure": "water_park",
+    "name": "Park tal-Ilma ta' Buġibba",
+    "name:en": "Buġibba Water Park",
+    "operator": "Gvern ta' Malta",
+    "operator:type": "government",
+    "operator:wikidata": "Q5589242",
+    "seasonal": "yes",
+    "website": "https://parksinmalta.mt/park/bugibba-waterpark/"
+  }
+},
+{
+  "type": "relation",
+  "id": 15517641,
+  "center": {
+    "lat": 35.9381194,
+    "lon": 14.4583653
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/SplashandFunWaterPark/",
+    "email": "reservations@splashandfun.com.mt",
+    "fax": "+356 2137 5021",
+    "leisure": "water_park",
+    "mobile": "+356 7937 4283",
+    "name": "Splash and Fun",
+    "phone": "+356 2137 4283",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.splash.mt/"
+  }
+}
+
+  ]
+}

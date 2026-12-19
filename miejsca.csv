@@ -1,0 +1,47 @@
+id,nazwa,kraj,kod_iso,kod_eurostat,kod_badania,lat,lon,geonames_id,nazwa_w_zrodle
+malaga,Malaga,Hiszpania,ES,ES,2603,36.72016,-4.42034,2514256,Málaga
+barcelona,Barcelona,Hiszpania,ES,ES,2601,41.38879,2.15899,3128760,Barcelona
+madryt,Madryt,Hiszpania,ES,ES,2602,40.4165,-3.70256,3117735,Madrid
+lizbona,Lizbona,Portugalia,PT,PT,2202,38.72509,-9.1498,2267057,Lisbon
+palermo,Palermo,Włochy,IT,IT,1503,38.1166,13.3636,2523920,Palermo
+neapol,Neapol,Włochy,IT,IT,1502,40.85216,14.26811,3172394,Naples
+rzym,Rzym,Włochy,IT,IT,1504,41.89193,12.51133,3169070,Rome
+werona,Werona,Włochy,IT,IT,1506,45.43854,10.9938,3164527,Verona
+heraklion,Heraklion,Grecja,GR,EL,1202,35.32787,25.14341,261745,Heraklion
+ateny,Ateny,Grecja,GR,EL,1201,37.98376,23.72784,264371,Athens
+valletta,Valletta,Malta,MT,MT,1901,35.89968,14.5148,2562305,Valletta
+nikozja,Nikozja,Cypr,CY,CY,501,35.17284,33.35397,146268,Nicosia
+burgas,Burgas,Bułgaria,BG,BG,301,42.50651,27.46886,732770,Burgas
+marsylia,Marsylia,Francja,FR,FR,1003,43.29695,5.38107,2995469,Marseille
+paryz,Paryż,Francja,FR,FR,1006,48.85341,2.3488,2988507,Paris
+bordeaux,Bordeaux,Francja,FR,FR,1001,44.84124,-0.58046,3031582,Bordeaux
+zagrzeb,Zagrzeb,Chorwacja,HR,HR,401,45.81444,15.97798,3186886,Zagreb
+lublana,Lublana,Słowenia,SI,SI,2501,46.05108,14.50513,3196359,Ljubljana
+wieden,Wiedeń,Austria,AT,AT,102,48.20849,16.37208,2761369,Vienna
+praga,Praga,Czechy,CZ,CZ,602,50.08804,14.42076,3067696,Prague
+budapeszt,Budapeszt,Węgry,HU,HU,1301,47.49835,19.04045,3054643,Budapest
+krakow,Kraków,Polska,PL,PL,2103,50.06143,19.93658,3094802,Krakow
+gdansk,Gdańsk,Polska,PL,PL,2102,54.35227,18.64912,3099434,Gdansk
+berlin,Berlin,Niemcy,DE,DE,1101,52.52437,13.41053,2950159,Berlin
+monachium,Monachium,Niemcy,DE,DE,1106,48.13743,11.57549,2867714,Munich
+amsterdam,Amsterdam,Holandia,NL,NL,2001,52.37403,4.88969,2759794,Amsterdam
+kopenhaga,Kopenhaga,Dania,DK,DK,702,55.67594,12.56553,2618425,Copenhagen
+sztokholm,Sztokholm,Szwecja,SE,SE,2702,59.32938,18.06871,2673730,Stockholm
+tallinn,Tallinn,Estonia,EE,EE,801,59.43696,24.75353,588409,Tallinn
+dublin,Dublin,Irlandia,IE,IE,1401,53.33306,-6.24889,2964574,Dublin
+stambul,Stambuł,Turcja,TR,TR,3602,41.01384,28.94966,745044,Istanbul
+antalya,Antalya,Turcja,TR,TR,3603,36.90812,30.69556,323777,Antalya
+ankara,Ankara,Turcja,TR,TR,3601,39.91987,32.85427,323786,Ankara
+dubaj,Dubaj,Zjednoczone Emiraty Arabskie,AE,AE,,25.07725,55.30927,292223,Dubai
+hurghada,Hurghada,Egipt,EG,EG,,27.25738,33.81291,361291,Hurghada
+marrakesz,Marrakesz,Maroko,MA,MA,,31.63416,-7.99994,2542997,Marrakesh
+zanzibar,Zanzibar,Tanzania,TZ,TZ,,-6.16394,39.19793,148730,Zanzibar
+bangkok,Bangkok,Tajlandia,TH,TH,,13.75398,100.50144,1609350,Bangkok
+phuket,Phuket,Tajlandia,TH,TH,,7.89059,98.3981,1151254,Phuket
+bali,Denpasar (Bali),Indonezja,ID,ID,,-8.65,115.21667,1645528,Denpasar
+male,Male,Malediwy,MV,MV,,4.17521,73.50916,1282027,Malé
+tokio,Tokio,Japonia,JP,JP,,35.6895,139.69171,1850147,Tokyo
+nowy_jork,Nowy Jork,Stany Zjednoczone,US,US,,40.71427,-74.00597,5128581,New York
+orlando,Orlando,Stany Zjednoczone,US,US,,28.53834,-81.37924,4167147,Orlando
+cancun,Cancún,Meksyk,MX,MX,,21.17429,-86.84656,3531673,Cancún
+punta_cana,Punta Cana,Dominikana,DO,DO,,18.58182,-68.40431,3494242,Punta Cana

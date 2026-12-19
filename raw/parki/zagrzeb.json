@@ -1,0 +1,264 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T17:07:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 13411012101,
+  "lat": 46.0651309,
+  "lon": 15.7829662,
+  "tags": {
+    "addr:housenumber": "1a",
+    "addr:postcode": "49217",
+    "addr:street": "Ulica Antuna Mihanovića",
+    "leisure": "water_park",
+    "name": "Aquae Vivae Krapinske Toplice",
+    "phone": "049 501 999",
+    "website": "https://aquae-vivae.hr/"
+  }
+},
+{
+  "type": "way",
+  "id": 115006825,
+  "center": {
+    "lat": 46.1568556,
+    "lon": 15.6068475
+  },
+  "tags": {
+    "access": "yes",
+    "alt_name": "Terme Olimje Podčetrtek",
+    "leisure": "water_park",
+    "name": "Terme Olimia Podčetrtek",
+    "old_name": "Atomske toplice",
+    "operator": "Terme Olimia d.d. Podčetrtek"
+  }
+},
+{
+  "type": "way",
+  "id": 115006828,
+  "center": {
+    "lat": 46.1643247,
+    "lon": 15.6055804
+  },
+  "tags": {
+    "addr:city": "Podčetrtek",
+    "addr:housenumber": "9",
+    "addr:postcode": "3254",
+    "addr:street": "Zdraviliška cesta",
+    "email": "aqualuna@terme-olimia.com",
+    "leisure": "water_park",
+    "name": "Termalni park Aqualuna",
+    "name:en": "Thermal park Aqualuna",
+    "phone": "+386 3 829 77 00",
+    "website": "https://www.terme-olimia.com/sl/termalni-park-aqualuna"
+  }
+},
+{
+  "type": "way",
+  "id": 209771097,
+  "center": {
+    "lat": 46.0651828,
+    "lon": 15.7837811
+  },
+  "tags": {
+    "addr:city": "Tuheljske toplice",
+    "addr:housenumber": "4",
+    "addr:postcode": "49215",
+    "addr:street": "Ulica Ljudevita Gaja",
+    "alt_name": "Terme Tuhelj",
+    "email": "info@terme-tuhelj.hr",
+    "fax": "+385 49 203 000",
+    "leisure": "water_park",
+    "name": "Vodeni planet",
+    "phone": "+385 49 203 000",
+    "sauna": "yes",
+    "spa": "yes",
+    "website": "https://www.terme-tuhelj.hr/wellness-i-spa/vodeni-planet"
+  }
+},
+{
+  "type": "way",
+  "id": 226000454,
+  "center": {
+    "lat": 45.8914448,
+    "lon": 15.6275042
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "water_park",
+    "name": "Termalna Riviera",
+    "operator": "Terme Catez",
+    "ref:gurs:sta_sid": "34898842"
+  }
+},
+{
+  "type": "way",
+  "id": 226312772,
+  "center": {
+    "lat": 45.8903956,
+    "lon": 15.6257836
+  },
+  "tags": {
+    "addr:city": "Čatež ob Savi",
+    "addr:housenumber": "35",
+    "addr:postcode": "8250",
+    "addr:street": "Topliška cesta",
+    "email": "info@terme-catez.si",
+    "fax": "+386 7 4935 005",
+    "leisure": "water_park",
+    "name": "Terme Čatež",
+    "phone": "+386 7 4936 700",
+    "website": "https://www.terme-catez.si/si/"
+  }
+},
+{
+  "type": "way",
+  "id": 234301114,
+  "center": {
+    "lat": 46.0905564,
+    "lon": 15.8366710
+  },
+  "tags": {
+    "addr:city": "Krapinske Toplice",
+    "addr:housenumber": "1a",
+    "addr:postcode": "49217",
+    "addr:street": "Ulica Antuna Mihanovića",
+    "check_date": "2023-06-30",
+    "email": "info@aquae-vivae.hr",
+    "leisure": "water_park",
+    "name": "Aqua Vivae Krapinske Toplice",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+385 49 501 999",
+    "start_date": "1947",
+    "website": "https://www.aquae-vivae.hr"
+  }
+},
+{
+  "type": "way",
+  "id": 235022805,
+  "center": {
+    "lat": 45.9818300,
+    "lon": 15.9559131
+  },
+  "tags": {
+    "addr:city": "Donja Stubica",
+    "addr:housenumber": "80",
+    "addr:postcode": "49240",
+    "addr:street": "Toplička cesta",
+    "email": "info@terme-jezercica.hr",
+    "fax": "+385 49 200 601",
+    "leisure": "water_park",
+    "name": "Terme Jezerčica",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 10:00-16:00; Su 10:00-14:00",
+    "phone": "+385 49 200 600",
+    "website": "https://www.terme-jezercica.hr/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 236052917,
+  "center": {
+    "lat": 46.1613770,
+    "lon": 16.2906092
+  },
+  "tags": {
+    "area": "yes",
+    "leisure": "water_park",
+    "name": "Izletište Topličica",
+    "website": "http://www.ugostiteljstvo.trgonom.hr/poslovnice/izletiste-toplicica/"
+  }
+},
+{
+  "type": "way",
+  "id": 361035628,
+  "center": {
+    "lat": 45.9024178,
+    "lon": 16.1619763
+  },
+  "tags": {
+    "addr:city": "Adamovec",
+    "addr:housenumber": "39",
+    "addr:postcode": "10363",
+    "addr:street": "Ulica Dragutina M. Domjanića",
+    "check_date": "2024-06-23",
+    "leisure": "water_park",
+    "name": "Aquapark Adamovec",
+    "opening_hours": "Mo-Su,PH 09:00-22:00",
+    "phone": "+385 1 2043 014",
+    "ref:HR:kucni_broj": "22000186",
+    "sauna": "yes",
+    "website": "http://www.aquaparkadamovec.hr"
+  }
+},
+{
+  "type": "way",
+  "id": 459143954,
+  "center": {
+    "lat": 46.1569111,
+    "lon": 15.6062261
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Wellness Orhidelia",
+    "opening_hours": "Su-Th 09:00-22:00; Fr,Sa 09:00-24:00",
+    "operator": "Terme Olimje"
+  }
+},
+{
+  "type": "way",
+  "id": 459143966,
+  "center": {
+    "lat": 46.1571412,
+    "lon": 15.6077346
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "water_park",
+    "name": "Wellness Termalija",
+    "opening_hours": "Su-Th 10:00-22:00, Fr,Sa 10:00-24:00",
+    "operator": "Terme Olimia d.d. Podčetrtek"
+  }
+},
+{
+  "type": "way",
+  "id": 771068939,
+  "center": {
+    "lat": 45.8970945,
+    "lon": 15.6537875
+  },
+  "tags": {
+    "email": "info@paradiso.si",
+    "fax": "+386 7 4522 987",
+    "leisure": "water_park",
+    "name": "Terme Paradiso Dobova",
+    "phone": "+386 7 4522 988",
+    "website": "https://www.paradiso.si/"
+  }
+},
+{
+  "type": "way",
+  "id": 1308463342,
+  "center": {
+    "lat": 46.0682086,
+    "lon": 15.7862385
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Bazeni na izvoru",
+    "old_name": "Smerdeće toplice",
+    "operator": "Terme Tuhelj",
+    "website": "https://www.terme-tuhelj.hr/hr/wellness-i-spa/bazeni-na-izvoru",
+    "wikimedia_commons": "File:Stari bazeni na izvoru, Terme Tuhelj.jpg"
+  }
+}
+
+  ]
+}

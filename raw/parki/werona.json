@@ -1,0 +1,530 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:55:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2420906969,
+  "lat": 45.0988892,
+  "lon": 10.8497208,
+  "tags": {
+    "name": "Presepe vivente San Biagio",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 10637208214,
+  "lat": 45.3952592,
+  "lon": 10.4332726,
+  "tags": {
+    "addr:street": "Via Incanti",
+    "leisure": "water_park",
+    "name": "Wakeparadise",
+    "sport": "wakeboarding;beachvolleyball;padel"
+  }
+},
+{
+  "type": "node",
+  "id": 11842334680,
+  "lat": 45.4406419,
+  "lon": 10.6111604,
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 99835627,
+  "center": {
+    "lat": 45.4781766,
+    "lon": 10.7254458
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Caneva Aquapark",
+    "name:en": "Caneva Aquapark",
+    "tourism": "theme_park",
+    "website": "https://www.canevaworld.it/aquapark/",
+    "wikidata": "Q464445",
+    "wikipedia": "it:Canevaworld"
+  }
+},
+{
+  "type": "way",
+  "id": 99835628,
+  "center": {
+    "lat": 45.5385311,
+    "lon": 10.7829749
+  },
+  "tags": {
+    "email": "info@riovalli.it",
+    "leisure": "water_park",
+    "name": "Riovalli",
+    "opening_hours": "Mo-Fr 09:30-19:00; Sa,Su 09:00-19:00",
+    "phone": "+39 0456 268392",
+    "website": "https://www.riovalli.it",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 112579579,
+  "center": {
+    "lat": 45.4850274,
+    "lon": 10.8932966
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "ValpoLand",
+    "payment:bancomat": "no",
+    "payment:cash": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 115476060,
+  "center": {
+    "lat": 45.4090703,
+    "lon": 11.1941920
+  },
+  "tags": {
+    "email": "info@termedigiunone.it",
+    "leisure": "water_park",
+    "name": "Terme di Giunone",
+    "phone": "+39 045 7650933",
+    "sport": "swimming",
+    "tourism": "attraction",
+    "website": "https://www.termedigiunone.it"
+  }
+},
+{
+  "type": "way",
+  "id": 152408117,
+  "center": {
+    "lat": 45.3781175,
+    "lon": 10.7912936
+  },
+  "tags": {
+    "addr:city": "Custoza",
+    "addr:country": "IT",
+    "addr:housenumber": "19",
+    "addr:postcode": "37062",
+    "addr:street": "Via Ossario",
+    "email": "picoverde@picoverde.it",
+    "leisure": "water_park",
+    "name": "Pico Verde",
+    "phone": "+39 045 516025",
+    "website": "https://www.picoverde.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 160686659,
+  "center": {
+    "lat": 45.4192084,
+    "lon": 10.4311818
+  },
+  "tags": {
+    "addr:housenumber": "58",
+    "addr:street": "Via Pozzo Cavato",
+    "alt_name": "Prato Blu",
+    "check_date": "2025-08-21",
+    "contact:website": "https://www.parcoacquaticopratoblu.it/",
+    "email": "info@pratoblu.it",
+    "leisure": "water_park",
+    "name": "Prato Blu",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+39 392 418 2118"
+  }
+},
+{
+  "type": "way",
+  "id": 178561480,
+  "center": {
+    "lat": 45.3517957,
+    "lon": 10.8289354
+  },
+  "tags": {
+    "leisure": "water_park",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 184648281,
+  "center": {
+    "lat": 45.4423169,
+    "lon": 10.5011618
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 191475600,
+  "center": {
+    "lat": 45.2478388,
+    "lon": 10.6974447
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 192149304,
+  "center": {
+    "lat": 45.3532986,
+    "lon": 10.6736150
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Parco Acquatico la Cavallara"
+  }
+},
+{
+  "type": "way",
+  "id": 192334386,
+  "center": {
+    "lat": 45.3439161,
+    "lon": 10.6943964
+  },
+  "tags": {
+    "contact:email": "info@parcocavour.it",
+    "contact:phone": "+39 045 795 0904",
+    "leisure": "water_park",
+    "name": "Parco Cavour",
+    "ref:vatin": "IT02337100230",
+    "website": "https://www.parcoacquaticocavour.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 204765083,
+  "center": {
+    "lat": 45.0392614,
+    "lon": 10.7055461
+  },
+  "tags": {
+    "landuse": "grass",
+    "leisure": "water_park",
+    "name": "Piscine di Torricella"
+  }
+},
+{
+  "type": "way",
+  "id": 233206362,
+  "center": {
+    "lat": 45.4474036,
+    "lon": 10.7009846
+  },
+  "tags": {
+    "access": "customers",
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 233206363,
+  "center": {
+    "lat": 45.4488168,
+    "lon": 10.6999930
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 233529444,
+  "center": {
+    "lat": 45.4454747,
+    "lon": 10.6970528
+  },
+  "tags": {
+    "access": "customers",
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 250330952,
+  "center": {
+    "lat": 45.1438718,
+    "lon": 11.1063760
+  },
+  "tags": {
+    "addr:city": "Gazzo Veronese",
+    "addr:postcode": "37060",
+    "addr:street": "Via Frescà",
+    "leisure": "water_park",
+    "name": "Piscina Comunale Le Piramidi",
+    "website": "http://www.piscinelepiramidi.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 271499902,
+  "center": {
+    "lat": 45.1923905,
+    "lon": 11.4667313
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Piscine Comunali di Casale di Scodosia",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 289766128,
+  "center": {
+    "lat": 45.5073994,
+    "lon": 11.4599833
+  },
+  "tags": {
+    "access": "permissive",
+    "addr:city": "Altavilla Vicentina",
+    "addr:housenumber": "83",
+    "addr:postcode": "36077",
+    "addr:street": "Via Camillo Benso conte di Cavour",
+    "covered": "no",
+    "leisure": "water_park",
+    "name": "Acquapark Altavilla Vicentina",
+    "opening_hours": "Mo-Su 09:00-19:30",
+    "sport": "swimming",
+    "website": "https://www.piscinedivicenza.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 389526684,
+  "center": {
+    "lat": 45.5974820,
+    "lon": 10.5475910
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 389526685,
+  "center": {
+    "lat": 45.5996867,
+    "lon": 10.5501769
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 605867437,
+  "center": {
+    "lat": 45.4838654,
+    "lon": 10.7280868
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Catullo",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 930882983,
+  "center": {
+    "lat": 45.7508007,
+    "lon": 10.7366336
+  },
+  "tags": {
+    "attraction": "amusement_ride",
+    "contact:website": "https://www.flyingfrogstignale.com/garda/parco-avventura.html",
+    "description:it": "Parco avventura su funi",
+    "name": "Adventure Park Flying Frogs",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1084462393,
+  "center": {
+    "lat": 45.4954580,
+    "lon": 10.7380034
+  },
+  "tags": {
+    "check_date": "2022-08-07",
+    "leisure": "water_park",
+    "lifeguard": "yes",
+    "opening_hours": "Mo-We,Fr-Su 09:00-20:00; Th 09:00-19:30,20:30-23:00",
+    "operator": "Camping Spiaggia d'Oro"
+  }
+},
+{
+  "type": "way",
+  "id": 1136287231,
+  "center": {
+    "lat": 45.4415768,
+    "lon": 10.5008630
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1136287232,
+  "center": {
+    "lat": 45.4417522,
+    "lon": 10.5008852
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1136287233,
+  "center": {
+    "lat": 45.4425771,
+    "lon": 10.5012375
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1136287234,
+  "center": {
+    "lat": 45.4427102,
+    "lon": 10.5011145
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1136287235,
+  "center": {
+    "lat": 45.4426526,
+    "lon": 10.5007923
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1205895400,
+  "center": {
+    "lat": 45.4553149,
+    "lon": 10.7120378
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Legoland Water Park",
+    "wikidata": "Q108647000"
+  }
+},
+{
+  "type": "way",
+  "id": 1389558901,
+  "center": {
+    "lat": 45.3952987,
+    "lon": 10.4334201
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1462857311,
+  "center": {
+    "lat": 45.4745293,
+    "lon": 10.7458687
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Parco Termale del Garda",
+    "tourism": "attraction",
+    "website": "https://www.villadeicedri.it/"
+  }
+},
+{
+  "type": "relation",
+  "id": 6427935,
+  "center": {
+    "lat": 45.4560455,
+    "lon": 10.7128943
+  },
+  "tags": {
+    "addr:city": "Castelnuovo del Garda",
+    "addr:housenumber": "4",
+    "addr:postcode": "37014",
+    "addr:street": "Via Derna",
+    "email": "infobox@gardaland.it",
+    "fax": "+39 045 6401267",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "Gardaland-Guest",
+    "name": "Gardaland",
+    "name:en": "Gardaland Park",
+    "name:it": "Gardaland",
+    "phone": "+39 045 6449777",
+    "tourism": "theme_park",
+    "type": "multipolygon",
+    "website": "https://www.gardaland.it/",
+    "wikidata": "Q1144922",
+    "wikipedia": "it:Gardaland"
+  }
+},
+{
+  "type": "relation",
+  "id": 11233430,
+  "center": {
+    "lat": 45.4823306,
+    "lon": 10.7243945
+  },
+  "tags": {
+    "leisure": "water_park",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 18100809,
+  "center": {
+    "lat": 45.4771056,
+    "lon": 10.7229483
+  },
+  "tags": {
+    "addr:housenumber": "58",
+    "addr:street": "Via Fossalta",
+    "name": "Movieland",
+    "operator": "Canevaworld Resort S.r.l.",
+    "ref:vatin": "IT01668040239",
+    "toilets:wheelchair": "yes",
+    "tourism": "theme_park",
+    "type": "multipolygon",
+    "wheelchair": "yes",
+    "wikidata": "Q3326929",
+    "wikipedia": "it:Movieland - The Hollywood Park"
+  }
+}
+
+  ]
+}

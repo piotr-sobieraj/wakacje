@@ -1,0 +1,353 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T17:05:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2101931388,
+  "lat": 44.8489788,
+  "lon": 0.0280230,
+  "tags": {
+    "name": "Aire de Loisirs et de Détente",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 10699433351,
+  "lat": 44.5223240,
+  "lon": -0.2943134,
+  "tags": {
+    "name": "Mystic Woods Park",
+    "sport": "climbing_adventure",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 11392687390,
+  "lat": 44.4877974,
+  "lon": -0.6356014,
+  "tags": {
+    "addr:city": "Hostens",
+    "addr:postcode": "33125",
+    "addr:state": "Nouvelle-Aquitaine",
+    "addr:street": "Route de Mont de Marsan",
+    "amenity": "other",
+    "category": "other",
+    "check_date": "2023-12-03",
+    "check_date:currency:XBT": "2026-04-17",
+    "contact:email": "contact@nature-landes.fr",
+    "contact:facebook": "https://www.facebook.com/nature.landes/",
+    "contact:instagram": "https://www.instagram.com/nature_landes/?hl=fr",
+    "contact:twitter": "https://twitter.com/NatureLandes?lang=fr",
+    "contact:website": "https://nature-landes.fr/",
+    "currency:XBT": "yes",
+    "mobile": "+33 6 26 37 00 48",
+    "name": "Nature Landes",
+    "opening_hours": "\"by appointment\"",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "source": "MappingBitcoin.com user submission",
+    "tourism": "theme_park",
+    "website": "https://nature-landes.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 11682550522,
+  "lat": 45.0336930,
+  "lon": -0.4769813,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Castor Wakepark",
+    "operator": "Castor Wakepark",
+    "sport": "wakeboarding;water_ski",
+    "website": "https://www.castorwakepark.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11688721826,
+  "lat": 44.9279288,
+  "lon": -0.3675247,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Wakepark Izon",
+    "operator": "Wakepark Izon",
+    "sport": "wakeboarding",
+    "website": "https://wakeparkizon.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 12977048002,
+  "lat": 44.9644891,
+  "lon": -0.5506633,
+  "tags": {
+    "contact:city": "Parempuyre",
+    "contact:email": "bordeaux@popcornlabyrinthe.fr",
+    "contact:facebook": "https://www.facebook.com/popcornlabyrinthe",
+    "contact:instagram": "https://www.instagram.com/popcornlabyrinthe.bordeaux",
+    "contact:phone": "+33 7 67 48 11 33",
+    "contact:postcode": "33290",
+    "contact:street": "Canal St Aubin",
+    "contact:website": "https://www.popcornlabyrinthe.fr/labyrinthe/bordeaux/",
+    "name": "Pop Corn Labyrinthe",
+    "opening_hours": "Mo 10:00-18:30; Sa 10:00-18:00,20:00-22:00; Su 10:00-18:00",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:visa": "yes",
+    "ref:FR:SIRET": "82002671400122",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 13713835903,
+  "lat": 44.9130685,
+  "lon": -0.2361377,
+  "tags": {
+    "contact:city": "Libourne",
+    "contact:email": "vertigo.libourne@gmail.com",
+    "contact:facebook": "https://www.facebook.com/vertigoparclibourne",
+    "contact:housenumber": "51",
+    "contact:instagram": "https://www.instagram.com/vertigoparklibourne/",
+    "contact:phone": "+33 5 57 84 01 97",
+    "contact:postcode": "33500",
+    "contact:street": "Rue Chaperon Grangère",
+    "contact:website": "https://www.vertigopark.fr/libourne/accueil",
+    "name": "Vertigo Park",
+    "opening_hours": "Mo 17:00-22:00; Tu 17:00-23:00; We 14:00-23:00; Th-Fr 15:00-24:00; Sa 13:30-01:00; Su 13:30-20:00",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "ref:FR:SIRET": "83903694400016",
+    "toilets:wheelchair": "yes",
+    "tourism": "theme_park",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13752757523,
+  "lat": 45.2688120,
+  "lon": -0.3978832,
+  "tags": {
+    "contact:email": "moumni.e@hotmail.fr",
+    "contact:instagram": "mtdwakepark",
+    "contact:phone": "+33 6 43 22 80 26",
+    "contact:website": "https://www.mtdwakepark.com/",
+    "leisure": "water_park",
+    "name": "MTD WakePark",
+    "ref:FR:SIRET": "92773573800027",
+    "sport": "water_ski;wakeboarding"
+  }
+},
+{
+  "type": "node",
+  "id": 14104914217,
+  "lat": 44.5226432,
+  "lon": -0.2950453,
+  "tags": {
+    "baby_feeding": "no",
+    "kids_area": "yes",
+    "kids_area:fee": "yes",
+    "kids_area:indoor": "no",
+    "kids_area:outdoor": "yes",
+    "kids_area:supervised": "no",
+    "name": "le petit monde de lily",
+    "opening_hours": "Mo-Su 09:00-18:30; 09:00-17:00; PH closed",
+    "tourism": "theme_park",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 55983124,
+  "center": {
+    "lat": 44.6179062,
+    "lon": -1.1003217
+  },
+  "tags": {
+    "brand": "Aqualand",
+    "leisure": "water_park",
+    "name": "Aqualand Bassin d'Arcachon",
+    "website": "https://www.aqualand.fr/bassin-d-arcachon/"
+  }
+},
+{
+  "type": "way",
+  "id": 173129828,
+  "center": {
+    "lat": 44.6213369,
+    "lon": -1.1048685
+  },
+  "tags": {
+    "addr:city": "Gujan-Mestras",
+    "addr:housenumber": "135",
+    "addr:postcode": "33470",
+    "name": "La Coccinelle",
+    "phone": "+33 5 56 66 30 41",
+    "tourism": "theme_park",
+    "website": "https://www.la-coccinelle.fr/",
+    "wikidata": "Q20669794",
+    "wikipedia": "fr:La Coccinelle (Gironde)"
+  }
+},
+{
+  "type": "way",
+  "id": 173129829,
+  "center": {
+    "lat": 44.6228607,
+    "lon": -1.1064681
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/KidParc/",
+    "name": "Kid Park",
+    "tourism": "theme_park",
+    "website": "https://www.kidparc.com/",
+    "wikidata": "Q3196370",
+    "wikipedia": "fr:Kid Parc"
+  }
+},
+{
+  "type": "way",
+  "id": 304358141,
+  "center": {
+    "lat": 44.5436614,
+    "lon": -0.8647222
+  },
+  "tags": {
+    "leisure": "water_park",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 362750990,
+  "center": {
+    "lat": 44.8282408,
+    "lon": -0.6836079
+  },
+  "tags": {
+    "addr:city": "Mérignac",
+    "addr:housenumber": "10",
+    "addr:postcode": "33700",
+    "addr:street": "Rue Archimède",
+    "name": "Parc d'aventures Tépacap",
+    "phone": "+33 6 09 53 33 38",
+    "tourism": "theme_park",
+    "website": "https://tepacap-bordeaux.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 550425863,
+  "center": {
+    "lat": 44.6583044,
+    "lon": -0.8243094
+  },
+  "tags": {
+    "addr:city": "MIOS",
+    "addr:housenumber": "108",
+    "addr:postcode": "33380",
+    "addr:street": "Route du Barp",
+    "leisure": "water_park",
+    "name": "Lakecity",
+    "operator": "Lakecity",
+    "sport": "water_ski;wakeboarding",
+    "website": "https://lakecity.fr"
+  }
+},
+{
+  "type": "way",
+  "id": 823417203,
+  "center": {
+    "lat": 45.0012252,
+    "lon": -1.1371985
+  },
+  "tags": {
+    "addr:city": "Lacanau",
+    "addr:postcode": "33680",
+    "addr:street": "Avenue de la Plage",
+    "building": "yes",
+    "leisure": "water_park",
+    "name": "Splash Park - Lacanau - Plage du Moutchic",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "website": "https://splash-park.fr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1055687057,
+  "center": {
+    "lat": 44.9444266,
+    "lon": -0.2460894
+  },
+  "tags": {
+    "addr:city": "Libourne",
+    "addr:housenumber": "11",
+    "addr:postcode": "33500",
+    "addr:street": "Rue de Logroño",
+    "building": "yes",
+    "leisure": "water_park",
+    "name": "La calinésie",
+    "sport": "swimming",
+    "website": "https://www.la-calinesie.fr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1415335599,
+  "center": {
+    "lat": 45.0149567,
+    "lon": -0.0790567
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "relation",
+  "id": 556810,
+  "center": {
+    "lat": 45.2688297,
+    "lon": -0.3945123
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Bassin Ludique",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre ; mise à jour : 2009",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17829301,
+  "center": {
+    "lat": 44.7093864,
+    "lon": -0.4358151
+  },
+  "tags": {
+    "contact:facebook": "227527164103784",
+    "contact:instagram": "exo33_baurech",
+    "email": "baurech33@exoloisirs.com",
+    "name": "EXO 33 Baurech",
+    "phone": "+33 4 58 17 57 57",
+    "ref:FR:SIREN": "485001754",
+    "tourism": "theme_park",
+    "type": "site",
+    "website": "https://www.exoloisirs.com/fr/content/exo-33-baurech"
+  }
+}
+
+  ]
+}

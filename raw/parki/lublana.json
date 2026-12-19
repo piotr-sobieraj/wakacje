@@ -1,0 +1,175 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T17:08:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 11068681810,
+  "lat": 45.7863327,
+  "lon": 14.5152473,
+  "tags": {
+    "image:0": "https://i.imgur.com/5YFlscH.jpg",
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 126292090,
+  "center": {
+    "lat": 46.0967722,
+    "lon": 14.5195991
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Laguna"
+  }
+},
+{
+  "type": "way",
+  "id": 224061603,
+  "center": {
+    "lat": 46.2721716,
+    "lon": 13.9570132
+  },
+  "tags": {
+    "addr:city": "Bohinjska Bistrica",
+    "addr:country": "SI",
+    "addr:housenumber": "17",
+    "addr:postcode": "4264",
+    "addr:street": "Triglavska cesta",
+    "leisure": "water_park",
+    "name": "Aquapark & Wellness Bohinj",
+    "opening_hours": "Mo-Su 9:00-21:00 open \"see website\"",
+    "website": "https://www.vodni-park-bohinj.si/en/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 387877804,
+  "center": {
+    "lat": 46.2271291,
+    "lon": 14.7053532
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 534283921,
+  "center": {
+    "lat": 46.4913917,
+    "lon": 14.5918421
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Erlebnisfreibad Bad Eisenkappel",
+    "phone": "+43 664 4545227",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "website": "https://www.bad-eisenkappel.info/wirtschaft/gastronomie/erlebnisfreibad.html",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 709363375,
+  "center": {
+    "lat": 46.3675471,
+    "lon": 14.1376753
+  },
+  "tags": {
+    "fee": "yes",
+    "fixme": "recheck shape/extent of the park",
+    "name": "Dinopark Bled-Radovljica",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "tourism": "theme_park",
+    "website": "https://dinopark.si/"
+  }
+},
+{
+  "type": "way",
+  "id": 1082566899,
+  "center": {
+    "lat": 46.3659557,
+    "lon": 14.1090196
+  },
+  "tags": {
+    "building": "roof",
+    "construction_date": "2005",
+    "leisure": "water_park",
+    "name": "Wellness Živa",
+    "opening_hours": "Mo-Su 08:00-21:00",
+    "ref:gurs:sta_sid": "33876071",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 1446318417,
+  "center": {
+    "lat": 46.2269541,
+    "lon": 14.7048982
+  },
+  "tags": {
+    "addr:city": "Laze v Tuhinju",
+    "addr:housenumber": "7",
+    "addr:postcode": "1219",
+    "addr:street": "Snovik",
+    "building": "yes",
+    "construction_date": "2002",
+    "leisure": "water_park",
+    "name": "Terme Snovik",
+    "ref:gurs:hs_mid": "18029723",
+    "ref:gurs:sta_sid": "31461803",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "wikidata": "Q20524640",
+    "wikipedia": "sl:Terme Snovik"
+  }
+},
+{
+  "type": "way",
+  "id": 1517486643,
+  "center": {
+    "lat": 46.1350591,
+    "lon": 14.6018840
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Kopališče Domžale"
+  }
+},
+{
+  "type": "relation",
+  "id": 17020803,
+  "center": {
+    "lat": 46.0632211,
+    "lon": 14.5490011
+  },
+  "tags": {
+    "addr:city": "Ljubljana",
+    "addr:housenumber": "152",
+    "addr:postcode": "1533",
+    "addr:street": "Šmartinska cesta",
+    "email": "vodnomesto@btc.si",
+    "internet_access": "wlan",
+    "leisure": "water_park",
+    "name": "Vodno Mesto Atlantis",
+    "phone": "+386 1 585 21 00",
+    "short_name": "Atlantis",
+    "type": "multipolygon",
+    "website": "https://www.atlantis-vodnomesto.si/"
+  }
+}
+
+  ]
+}

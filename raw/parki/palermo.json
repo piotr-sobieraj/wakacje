@@ -1,0 +1,52 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:49:13Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 244022271,
+  "center": {
+    "lat": 38.0519489,
+    "lon": 13.2618226
+  },
+  "tags": {
+    "addr:city": "Monreale",
+    "addr:housenumber": "172",
+    "addr:street": "Via Pezzingoli",
+    "contact:email": "apm@acquaparkmonreale.it",
+    "fax": "+39 091 6460400",
+    "leisure": "water_park",
+    "name": "Acquapark Monreale",
+    "phone": "+39 091 6460246",
+    "website": "https://www.acquaparkmonreale.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 524244947,
+  "center": {
+    "lat": 38.1054392,
+    "lon": 13.3296463
+  },
+  "tags": {
+    "addr:city": "Palermo",
+    "addr:housenumber": "200",
+    "addr:postcode": "90135",
+    "addr:street": "Viale Regione Siciliana Nord Ovest",
+    "facebook": "https://www.facebook.com/FamilyParkPalermo",
+    "name": "Family Park",
+    "opening_hours": "Mo-Fr 15:30-20:30; Sa-Su 15:30-21:00",
+    "phone": "+39 091 273 8450",
+    "playground:theme": "playground",
+    "tourism": "theme_park",
+    "website": "http://www.familyparkpalermo.net/"
+  }
+}
+
+  ]
+}

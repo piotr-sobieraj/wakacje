@@ -1,0 +1,2029 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T17:11:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 311958199,
+  "lat": 48.3070414,
+  "lon": 16.3378971,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Strandbad Klosterneuburg",
+    "water_park": "lido"
+  }
+},
+{
+  "type": "node",
+  "id": 1713239901,
+  "lat": 48.3013325,
+  "lon": 16.7112387,
+  "tags": {
+    "addr:city": "Gänserndorf",
+    "addr:country": "AT",
+    "addr:housenumber": "55",
+    "addr:postcode": "2230",
+    "addr:street": "Siebenbrunner Straße",
+    "email": "office@erlebnispark-gaenserndorf.at",
+    "name": "Erlebnispark Gänserndorf",
+    "phone": "+43228279988",
+    "tourism": "theme_park",
+    "website": "https://www.erlebnispark-gaenserndorf.at/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10022473142,
+  "lat": 48.3098332,
+  "lon": 16.3295816,
+  "tags": {
+    "addr:city": "Klosterneuburg",
+    "addr:country": "AT",
+    "addr:postcode": "3400",
+    "addr:street": "In der Au",
+    "check_date": "2022-09-30",
+    "leisure": "water_park",
+    "name": "Happyland",
+    "opening_hours": "Mo 10:00-22:00; Tu-Fr 08:00-22:00; Sa-Su,PH 09:00-21:00",
+    "phone": "+43 2243 21700 0",
+    "sauna": "yes",
+    "water_park": "indoor;outdoor",
+    "website": "https://www.happyland.cc/happyland-schwimmbad/"
+  }
+},
+{
+  "type": "node",
+  "id": 14064011371,
+  "lat": 48.3325691,
+  "lon": 16.0748467,
+  "tags": {
+    "leisure": "water_park",
+    "name": "Tullner Aubad",
+    "operator": "Stadt Tulln",
+    "sport": "swimming;beachvolleyball;basketball;table_tennis;soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 7667079,
+  "center": {
+    "lat": 47.9492367,
+    "lon": 16.1043987
+  },
+  "tags": {
+    "addr:city": "Berndorf",
+    "addr:country": "AT",
+    "addr:housenumber": "14",
+    "addr:postcode": "2560",
+    "addr:street": "Sportpromenade",
+    "at_bev:addr_date": "2018-10-01",
+    "contact:facebook": "https://www.facebook.com/erlebnisbad.centrelax/",
+    "contact:phone": "+43 676 848225380",
+    "leisure": "water_park",
+    "name": "Erlebnisbad Centrelax",
+    "opening_hours": "May-Apr: Mo-Su 09:00-19:00; May-Apr: SH 08:00-20:00",
+    "sport": "swimming",
+    "start_date": "1963",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 8610334,
+  "center": {
+    "lat": 48.3351905,
+    "lon": 16.3454066
+  },
+  "tags": {
+    "addr:city": "Bisamberg",
+    "addr:country": "AT",
+    "addr:housenumber": "1",
+    "addr:postcode": "2102",
+    "addr:street": "Gustl-Schmidt-Allee",
+    "check_date": "2023-05-31",
+    "fee": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Florian-Berndl-Bad",
+    "sauna": "yes",
+    "short_name": "Berndl-Bad",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "website": "https://www.berndl-bad.at/"
+  }
+},
+{
+  "type": "way",
+  "id": 13709239,
+  "center": {
+    "lat": 48.2217190,
+    "lon": 16.3111391
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:housenumber": "7a",
+    "addr:postcode": "1160",
+    "addr:street": "Julius-Meinl-Gasse",
+    "fee": "yes",
+    "landuse": "grass",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Kongressbad",
+    "opening_hours": "May-Sep: Mo-Fr 09:00-19:30; Sa,Su,PH 08:00-19:30",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 486 11 63",
+    "toilets:wheelchair": "yes",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/sommerbaeder/kongressbad.html",
+    "wheelchair": "yes",
+    "wheelchair:description:de": "Einrichtungen für Menschen mit Behinderung: 4 WCs, 3 Brausen, 8 Kästchen, 2 Beckenlifte, 5 Liegen, 2 Umkleiden, 1 Rampe, Wellenbahn im Kinderbecken für sehbehinderte Kinder",
+    "wikidata": "Q1781580",
+    "wikipedia": "de:Kongressbad"
+  }
+},
+{
+  "type": "way",
+  "id": 15775584,
+  "center": {
+    "lat": 48.0285629,
+    "lon": 16.7931694
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Parkbad",
+    "sport": "swimming",
+    "url": "http://www.bruckleitha.at/Parkbad_der_Stadtgemeinde_Bruck_an_der_Leitha",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 23180208,
+  "center": {
+    "lat": 48.3045852,
+    "lon": 16.1572824
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Parkbad Königstetten",
+    "operator": "Marktgemeinde Königstetten"
+  }
+},
+{
+  "type": "way",
+  "id": 24223329,
+  "center": {
+    "lat": 48.2034745,
+    "lon": 16.4222147
+  },
+  "tags": {
+    "barrier": "fence",
+    "landcover": "grass",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Stadionbad",
+    "operator": "Stadthallen Betriebsgesellschaft",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "website": "https://www.wienersportstaetten.at/home/stadionbad",
+    "wikidata": "Q2326154",
+    "wikipedia": "de:Stadionbad (Wien)"
+  }
+},
+{
+  "type": "way",
+  "id": 24287622,
+  "center": {
+    "lat": 48.2660857,
+    "lon": 16.3312819
+  },
+  "tags": {
+    "alt_name": "Krapfenwaldbad",
+    "barrier": "fence",
+    "fee": "yes",
+    "landcover": "grass",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Krapfenwaldlbad",
+    "opening_hours": "May-Sep: Mo-Fr 09:00-20:00; Sa-Su 08:00-20:00",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 320 15 01",
+    "toilets:wheelchair": "yes",
+    "water_park": "outdoor",
+    "water_slide": "no",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/sommerbaeder/krapfenwaldlbad.html",
+    "wikidata": "Q1786647",
+    "wikipedia": "de:Krapfenwaldlbad"
+  }
+},
+{
+  "type": "way",
+  "id": 24287687,
+  "center": {
+    "lat": 48.2377578,
+    "lon": 16.3008441
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:housenumber": "2",
+    "addr:postcode": "1180",
+    "addr:street": "Josef-Redl-Gasse",
+    "fee": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Schafbergbad",
+    "opening_hours": "May-Sep: Mo-Fr 09:00-20:00; Sa,Su 08:00-20:00",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 479 15 93",
+    "toilets:wheelchair": "yes",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/sommerbaeder/schafbergbad.html",
+    "wheelchair": "yes",
+    "wheelchair:description": "Einrichtung für Menschen mit Behinderung: 1 WC, 1 Brause, 9 Kästchen, 1 Beckenlift, 9 Liegen, 1 Umkleide, 5 Rampen, 2 Treppenlifte",
+    "wikidata": "Q1516335",
+    "wikipedia": "de:Schafbergbad"
+  }
+},
+{
+  "type": "way",
+  "id": 24772869,
+  "center": {
+    "lat": 48.5261854,
+    "lon": 15.9336201
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 25580176,
+  "center": {
+    "lat": 48.2506853,
+    "lon": 16.3581011
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:country": "AT",
+    "addr:housenumber": "6",
+    "addr:postcode": "1190",
+    "addr:street": "Geweygasse",
+    "building": "indoor_swimming_pool",
+    "building:levels": "2",
+    "check_date": "2022-10-13",
+    "leisure": "water_park",
+    "name": "Döblinger Bad",
+    "opening_hours": "Mo off; Tu 08:00-21:00; We,Th 06:45-07:50,13:00-16:30; Fr 06:45-07:50,13:00-21:00; Sa 08:00-18:30; Su 08:00-17:30",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+43 1 3180140",
+    "roof:shape": "flat",
+    "sauna": "yes",
+    "sport": "swimming",
+    "toilets:wheelchair": "yes",
+    "water_park": "indoor",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/kombibaeder/doebling.html"
+  }
+},
+{
+  "type": "way",
+  "id": 25730130,
+  "center": {
+    "lat": 48.0812334,
+    "lon": 16.2888760
+  },
+  "tags": {
+    "leisure": "water_park",
+    "water_park": "outdoor"
+  }
+},
+{
+  "type": "way",
+  "id": 26143350,
+  "center": {
+    "lat": 47.8407936,
+    "lon": 16.2591670
+  },
+  "tags": {
+    "addr:city": "Wiener Neustadt",
+    "addr:country": "AT",
+    "addr:housenumber": "12",
+    "addr:postcode": "2700",
+    "addr:street": "Ferdinand Graf von Zeppelin-Straße",
+    "check_date": "2026-07-09",
+    "email": "office@aqua-nova.at",
+    "leisure": "water_park",
+    "name": "Aqua Nova",
+    "opening_hours": "Mo-Su, PH 09:00-21:00",
+    "phone": "+43 2622 89000",
+    "sauna": "yes",
+    "toilets:wheelchair": "yes",
+    "water_slide": "yes",
+    "website": "https://www.aqua-nova.at/",
+    "wheelchair": "yes",
+    "wikimedia_commons": "Category:Aqua Nova"
+  }
+},
+{
+  "type": "way",
+  "id": 26203600,
+  "center": {
+    "lat": 48.2087036,
+    "lon": 16.2225789
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:housenumber": "41",
+    "addr:postcode": "1140",
+    "addr:street": "Hauptstraße",
+    "alt_name": "Hadersdorfer Bad",
+    "barrier": "fence",
+    "fee": "yes",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Hadersdorf-Weidlingauer Bad",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 979 10 45",
+    "source": "wien.at",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/sommerbaeder/hadersdorf.html",
+    "wheelchair:description": "Zur barrierefreien Ausstattung gehören: 1 Parkplatz, 1 Rampe"
+  }
+},
+{
+  "type": "way",
+  "id": 26280375,
+  "center": {
+    "lat": 48.5603921,
+    "lon": 16.0749814
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad Hollabrunn",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 26300520,
+  "center": {
+    "lat": 48.1686900,
+    "lon": 16.2937922
+  },
+  "tags": {
+    "addr:country": "AT",
+    "addr:housenumber": "14",
+    "addr:postcode": "1130",
+    "addr:street": "Atzgersdorfer Straße",
+    "landuse": "grass",
+    "leisure": "water_park",
+    "name": "Hallen- und Sommerbad Hietzing",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 8045319",
+    "toilets:wheelchair": "yes",
+    "water_park": "indoor;outdoor",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/kombibaeder/hietzing.html"
+  }
+},
+{
+  "type": "way",
+  "id": 26405754,
+  "center": {
+    "lat": 48.1482160,
+    "lon": 16.2867205
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:country": "AT",
+    "addr:housenumber": "24-26",
+    "addr:postcode": "1230",
+    "addr:street": "Endresstraße",
+    "bath:open_air": "yes",
+    "fee": "yes",
+    "fee:conditional": "no @ (age < 7)",
+    "leisure": "water_park",
+    "name": "Höpflerbad",
+    "opening_hours": "May-Sep 09:00-19:00",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 888 69 66",
+    "sport": "swimming",
+    "toilets:wheelchair": "yes",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/sommerbaeder/hoepflerbad.html",
+    "wheelchair": "yes",
+    "wheelchair:description": "Einrichtungen für Menschen mit Behinderung: 1 WC, 1 Brause, 12 Kästchen, 2 Parkplätze, 2 Beckenlifte, 1 Rollstuhl, 12 Liegen, 2 Umkleiden, 2 Rampen, 1Treppenlift"
+  }
+},
+{
+  "type": "way",
+  "id": 26433591,
+  "center": {
+    "lat": 48.2028861,
+    "lon": 16.1714867
+  },
+  "tags": {
+    "landuse": "grass",
+    "leisure": "water_park",
+    "name": "Wienerwaldbad Purkersdorf",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 27212286,
+  "center": {
+    "lat": 48.1581007,
+    "lon": 16.3846432
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:country": "AT",
+    "addr:housenumber": "2",
+    "addr:postcode": "1100",
+    "addr:street": "Ludwig-von-Höhnel-Gasse",
+    "leisure": "water_park",
+    "loc_name": "Latschi",
+    "name": "Laaerbergbad",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 6882335",
+    "sport": "swimming;table_tennis;soccer;beachvolleyball",
+    "start_date": "1959-08-14",
+    "toilets:wheelchair": "yes",
+    "water_park": "outdoor",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/sommerbaeder/laaerbergbad.html",
+    "wikidata": "Q1799309",
+    "wikipedia": "de:Laaerbergbad"
+  }
+},
+{
+  "type": "way",
+  "id": 27678283,
+  "center": {
+    "lat": 48.1032913,
+    "lon": 16.3178311
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "SCS Multiplex CityWave",
+    "sport": "surfing"
+  }
+},
+{
+  "type": "way",
+  "id": 29139745,
+  "center": {
+    "lat": 48.2736014,
+    "lon": 16.4484839
+  },
+  "tags": {
+    "description:en": "Swimming baths + sauna, not really a water aprk.",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Großfeldsiedlungsbad",
+    "official_name": "Hallen- und Sommerbad Grossfeldsiedlung",
+    "opening_hours": "Mo,Tu,Fr 06:45-07:50,13:00-16:30; We 08:00-16:30; Th off; Sa 08:00-13:00; Su 08:00-17:30",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 2582564",
+    "sauna": "yes",
+    "source": "geoimage.at",
+    "sport": "swimming",
+    "water_park": "indoor;outdoor",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/kombibaeder/grossfeldsiedlung.html"
+  }
+},
+{
+  "type": "way",
+  "id": 29306205,
+  "center": {
+    "lat": 48.1892656,
+    "lon": 15.8967602
+  },
+  "tags": {
+    "addr:postcode": "3040",
+    "leisure": "water_park",
+    "name": "Freibad Neulengbach",
+    "source": "plan.at 2008,geoimage.at",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 30011177,
+  "center": {
+    "lat": 48.2117915,
+    "lon": 16.2908740
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:country": "AT",
+    "addr:housenumber": "11",
+    "addr:postcode": "1160",
+    "addr:street": "Johann-Staud-Straße",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "location": "outdoor;indoor",
+    "name": "Ottakringer Bad",
+    "opening_hours": "Mo off; Tu,Th 06:45-07:50,13:00-16:30; We 08:00-21:00; Fr 06:45-07:50,13:00-21:00; Sa 08:00-18:30; Su 08:00-17:30",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 914 81 06",
+    "sauna": "yes",
+    "sport": "swimming",
+    "toilets:wheelchair": "yes",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/kombibaeder/ottakring.html",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 30344611,
+  "center": {
+    "lat": 47.8031264,
+    "lon": 16.6482206
+  },
+  "tags": {
+    "addr:city": "Sankt Margarethen im Burgenland",
+    "addr:country": "AT",
+    "addr:housenumber": "1",
+    "addr:postcode": "7062",
+    "addr:street": "Märchenparkweg",
+    "contact:website": "https://www.familypark.at/",
+    "fee": "yes",
+    "fixme": "genaue Lage",
+    "leisure": "park",
+    "name": "Familypark",
+    "note": "Der Park hat stark varriierende Öffnungszeiten, die sich von Jahr zu Jahr ändern. Es ist m.E. besser keine Öffnungszeiten anzugeben, anstatt falsche.",
+    "tourism": "theme_park",
+    "wheelchair": "yes",
+    "wikidata": "Q1395407",
+    "wikipedia": "de:Familypark"
+  }
+},
+{
+  "type": "way",
+  "id": 30533775,
+  "center": {
+    "lat": 48.3334225,
+    "lon": 16.0622965
+  },
+  "tags": {
+    "addr:city": "Tulln an der Donau",
+    "addr:housenumber": "1a",
+    "addr:postcode": "3430",
+    "addr:street": "Karl-Metz-Gasse",
+    "building": "indoor_swimming_pool",
+    "check_date": "2023-07-05",
+    "leisure": "water_park",
+    "name": "DonauSplash Tulln",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "sauna": "yes",
+    "sport": "swimming",
+    "water_park": "indoor",
+    "website": "https://www.donausplash.at/"
+  }
+},
+{
+  "type": "way",
+  "id": 45019497,
+  "center": {
+    "lat": 47.8437071,
+    "lon": 16.6907919
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad Oggau",
+    "water_park": "outdoor",
+    "water_slide": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 49071718,
+  "center": {
+    "lat": 48.2428690,
+    "lon": 16.4433564
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Donaustädter Bad",
+    "opening_hours": "Mo-Fr 09:00-20:00; PH,Sa,Su 08:00-20:00",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "sauna": "yes",
+    "sport": "swimming",
+    "toilets:wheelchair": "yes",
+    "water_park": "indoor;outdoor",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/kombibaeder/donaustadt.html"
+  }
+},
+{
+  "type": "way",
+  "id": 75792377,
+  "center": {
+    "lat": 48.2524749,
+    "lon": 16.0178470
+  },
+  "tags": {
+    "addr:city": "Sieghartskirchen",
+    "addr:country": "AT",
+    "addr:housenumber": "1",
+    "addr:postcode": "3443",
+    "addr:street": "Badgasse",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Erlebnisbad Sieghartskirchen",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 81101999,
+  "center": {
+    "lat": 48.2927258,
+    "lon": 16.3842632
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:postcode": "1210",
+    "addr:street": "Roda-Roda-Gasse",
+    "fee": "yes",
+    "fee:conditional": "no @ (age < 15)",
+    "leisure": "water_park",
+    "name": "Familienbad Strebersdorf",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phases": "+43 1 2926168",
+    "phone": "+43 1 292 61 68",
+    "toilets:wheelchair": "yes",
+    "water_park": "outdoor",
+    "water_slide": "no",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/familienbaeder/strebersdorf.html",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 97974754,
+  "center": {
+    "lat": 48.2156338,
+    "lon": 16.3997870
+  },
+  "tags": {
+    "alt_name": "Prater",
+    "alt_name:cs": "Prátr",
+    "alt_name:de": "Prater",
+    "alt_name:en": "Prater",
+    "description:en": "Oldest amusement park in the world. Access is free, 24x7, you pay for each ride. Attractions, restaurant businesses, arcade shops and other leisure facilities. (Source: website)",
+    "fee": "no",
+    "name": "Wurstelprater",
+    "name:de": "Wurstelprater",
+    "name:ko": "부르스텔프라터",
+    "old_name": "Volksprater",
+    "opening_hours": "Jan 01-Mar 14: Mo-Fr 12:00-22:00; Sa,Su,PH 11:00-22:00; Mar 15-Oct 31: Mo-Su,PH 10:00-24:00; Nov-Dec: Mo-Fr 12:00-22:00; Sa,Su,PH 11:00-22:00; Dec 24: 10:00-17:00; Dec 31: 12:00-18:00",
+    "operator": "Prater Wien GmbH",
+    "start_date": "C18",
+    "tourism": "theme_park",
+    "website": "https://prater.at/",
+    "wheelchair": "yes",
+    "wikidata": "Q3487269",
+    "wikimedia_commons": "Category:Wurstelprater",
+    "wikipedia": "de:Wurstelprater"
+  }
+},
+{
+  "type": "way",
+  "id": 98635797,
+  "center": {
+    "lat": 47.9718927,
+    "lon": 16.6018161
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Thermalbad",
+    "spa": "therme",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 114517130,
+  "center": {
+    "lat": 48.3673788,
+    "lon": 16.3601298
+  },
+  "tags": {
+    "addr:city": "Stetten",
+    "addr:country": "AT",
+    "addr:housename": "Fossilienwelt Weinviertel",
+    "addr:housenumber": "1",
+    "addr:postcode": "2100",
+    "addr:street": "Austernplatz",
+    "fee": "yes",
+    "name": "Fossilienwelt Weinviertel",
+    "tourism": "theme_park",
+    "url": "http://www.fossilienwelt.at",
+    "wikidata": "Q1270813",
+    "wikipedia": "de:Fossilienwelt Weinviertel"
+  }
+},
+{
+  "type": "way",
+  "id": 126064257,
+  "center": {
+    "lat": 48.0634875,
+    "lon": 16.7389141
+  },
+  "tags": {
+    "addr:city": "Göttlesbrunn",
+    "addr:country": "AT",
+    "addr:housenumber": "32",
+    "addr:postcode": "2464",
+    "addr:street": "Rosenbergstraße",
+    "leisure": "water_park",
+    "name": "Weinbergbad",
+    "sport": "swimming",
+    "water_park": "outdoor"
+  }
+},
+{
+  "type": "way",
+  "id": 126118782,
+  "center": {
+    "lat": 47.9165682,
+    "lon": 16.7665339
+  },
+  "tags": {
+    "addr:city": "Breitenbrunn",
+    "addr:postcode": "7091",
+    "addr:street": "Seebad",
+    "alt_name": "Naturseebad Breitenbrunn",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Neuer Strand",
+    "short_name": "YCBb",
+    "sport": "sailing",
+    "water_park": "outdoor",
+    "website": "http://www.breitenbrunn.at"
+  }
+},
+{
+  "type": "way",
+  "id": 127653293,
+  "center": {
+    "lat": 47.9313462,
+    "lon": 16.2108950
+  },
+  "tags": {
+    "addr:city": "Leobersdorf",
+    "addr:country": "AT",
+    "addr:housenumber": "18",
+    "addr:postcode": "2544",
+    "addr:street": "Obere Grabengasse",
+    "contact:email": "betriebsleiter@leobersdorf.at",
+    "contact:phone": "+43 2256 62723",
+    "contact:website": "http://www.leobersdorf.at/system/web/sonderseite.aspx?menuonr=218884119&detailonr=218884119",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Erlebnisbad Leobersdorf",
+    "note": "Die Öffnungszeiten richten sich nach der Wetterlage - bei Schlechtwetter ist das Bad geschlossen.",
+    "opening_hours": "Mo-Fr 08:30-19:30; Sa,Su,PH 08:30-20:00",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 136966126,
+  "center": {
+    "lat": 48.0760206,
+    "lon": 16.9448624
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Erlebnisbad Prellenkirchen",
+    "opening_hours": "May-Sep Mo-Su 09:00-19:00",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "website": "http://www.prellenkirchen.gv.at/Erlebnisbad_Prellenkirchen_4"
+  }
+},
+{
+  "type": "way",
+  "id": 138963364,
+  "center": {
+    "lat": 48.2505902,
+    "lon": 16.3594038
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad Döbling",
+    "operator:type": "public",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 138966987,
+  "center": {
+    "lat": 48.2801866,
+    "lon": 15.7064557
+  },
+  "tags": {
+    "addr:city": "Herzogenburg",
+    "addr:country": "AT",
+    "addr:housenumber": "1",
+    "addr:postcode": "3130",
+    "addr:street": "Dammstraße",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Aquapark Herzogenburg",
+    "toilets:wheelchair": "yes",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 138972765,
+  "center": {
+    "lat": 48.4311080,
+    "lon": 15.9017255
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad Kirchberg",
+    "operator": "Marktgemeinde Kirchberg am Wagram",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 140311941,
+  "center": {
+    "lat": 48.1876195,
+    "lon": 16.3877806
+  },
+  "tags": {
+    "access": "children",
+    "leisure": "water_park",
+    "name": "Familienbad Schweizergarten",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 799 20 10",
+    "toilets:wheelchair": "yes",
+    "water_park": "outdoor",
+    "water_slide": "no",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/familienbaeder/schweizergarten.html"
+  }
+},
+{
+  "type": "way",
+  "id": 140411173,
+  "center": {
+    "lat": 48.0585430,
+    "lon": 16.3538371
+  },
+  "tags": {
+    "contact:phone": "+43 2236 7133450",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad Laxenburg",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 140942750,
+  "center": {
+    "lat": 47.9084662,
+    "lon": 16.7057035
+  },
+  "tags": {
+    "addr:city": "Purbach am Neusiedler See",
+    "addr:country": "AT",
+    "addr:housenumber": "2",
+    "addr:postcode": "7083",
+    "addr:street": "Türkenhain",
+    "at_bev:addr_date": "2019-10-01",
+    "fee": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 142044910,
+  "center": {
+    "lat": 48.1327863,
+    "lon": 16.2801689
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:country": "AT",
+    "addr:housenumber": "14-16",
+    "addr:postcode": "1230",
+    "addr:street": "Perchtoldsdorfer Straße",
+    "description": "Sommerbad",
+    "fee": "yes",
+    "fee:conditional": "no @ (age < 7)",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Liesinger Bad",
+    "opening_hours": "May-Sep",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 865 95 53",
+    "supervised": "yes",
+    "toilets:wheelchair": "yes",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/sommerbaeder/liesingerbad.html",
+    "wheelchair": "yes",
+    "wheelchair:description": "Einrichtungen für Menschen mit Behinderung: 1 WC, 1 Brause, 5 Kästchen, 1 Beckenlift, 1 Rollstuhl, 12 Liegen, 1 Umkleide"
+  }
+},
+{
+  "type": "way",
+  "id": 142698209,
+  "center": {
+    "lat": 47.8489086,
+    "lon": 16.5253548
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad",
+    "opening_hours": "\"01. Mai bis 15. Juni 2023 09:00-19:00, 16. Juni bis 16. August 2023 09:00-20:00, 16. August bis 03. September 2023 09:00-19:00\"",
+    "water_park": "outdoor",
+    "water_slide": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 150902842,
+  "center": {
+    "lat": 48.2800192,
+    "lon": 16.5883728
+  },
+  "tags": {
+    "barrier": "fence",
+    "leisure": "water_park",
+    "name": "Freibad Parbasdorf",
+    "water_park": "outdoor",
+    "water_slide": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 154142382,
+  "center": {
+    "lat": 47.7782261,
+    "lon": 16.3294011
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad Bad Sauerbrunn",
+    "sport": "swimming",
+    "water_park": "outdoor"
+  }
+},
+{
+  "type": "way",
+  "id": 156185713,
+  "center": {
+    "lat": 48.0058790,
+    "lon": 16.2190967
+  },
+  "tags": {
+    "alt_name": "Strandbad Baden",
+    "leisure": "water_park",
+    "name": "Thermalstrandbad Baden",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "wikidata": "Q2419818",
+    "wikipedia": "de:Thermalstrandbad Baden"
+  }
+},
+{
+  "type": "way",
+  "id": 157253991,
+  "center": {
+    "lat": 48.0113073,
+    "lon": 16.2996012
+  },
+  "tags": {
+    "addr:city": "Traiskirchen",
+    "addr:country": "AT",
+    "addr:housenumber": "21",
+    "addr:postcode": "2514",
+    "addr:street": "Wiener Neustädter Straße",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Aqua-Splash Erlebnisbad",
+    "opening_hours": "Mo-Su 08:30-19:00; PH 08:30-19:00; Oct-Apr off",
+    "service_times": "Mo-Su 08:30-20:00; PH 08:30-20:00; Oct-Apr off",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 160821883,
+  "center": {
+    "lat": 48.4825528,
+    "lon": 16.4782024
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Freibad Kreuzstetten",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 164635881,
+  "center": {
+    "lat": 48.3035955,
+    "lon": 16.4589232
+  },
+  "tags": {
+    "alt_name": "Gerasdorfer Bad",
+    "description:en": "Open-air swimming and bathing lake",
+    "fee": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Badeteich Gerasdorf",
+    "opening_hours": "May-Sep: Mo-Su,PH 09:00-18:00",
+    "operator": "Stadtgemeinde Gerasdorf bei Wien",
+    "sport": "swimming",
+    "water_park": "lake",
+    "website": "https://www.gerasdorf-wien.gv.at/Badeanlage_in_der_Teichgasse"
+  }
+},
+{
+  "type": "way",
+  "id": 166724866,
+  "center": {
+    "lat": 47.8681788,
+    "lon": 16.3868747
+  },
+  "tags": {
+    "fee": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Strandbad Neufelder See",
+    "operator": "Neufelder Seebetriebe Ges.m.b.H.",
+    "source": "local_knowledge, survey",
+    "sport": "swimming",
+    "water_park": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 170976055,
+  "center": {
+    "lat": 47.9184613,
+    "lon": 16.8515944
+  },
+  "tags": {
+    "designation": "Strandbad Weiden am See",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Seebad Weiden am See",
+    "operator": "Gemeinde Weiden am See",
+    "water_park": "outdoor"
+  }
+},
+{
+  "type": "way",
+  "id": 176780431,
+  "center": {
+    "lat": 48.0135660,
+    "lon": 16.9350392
+  },
+  "tags": {
+    "access": "yes",
+    "addr:city": "Neudorf",
+    "addr:country": "AT",
+    "addr:housenumber": "1",
+    "addr:postcode": "2475",
+    "addr:street": "Badstraße",
+    "at_bev:addr_date": "2017-10-01",
+    "covered": "no",
+    "landuse": "meadow",
+    "leisure": "water_park",
+    "name": "Bründlbad",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 177579411,
+  "center": {
+    "lat": 47.8075030,
+    "lon": 16.3704426
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad Pöttsching",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 190480602,
+  "center": {
+    "lat": 48.2330206,
+    "lon": 16.2861046
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:country": "AT",
+    "addr:housenumber": "58",
+    "addr:postcode": "1170",
+    "addr:street": "Promenadegasse",
+    "alt_name": "Neuwaldeggerbad",
+    "barrier": "fence",
+    "contact:facebook": "https://www.facebook.com/neuwaldeggerbad",
+    "email": "bad.neuwaldegg@chello.at",
+    "fee": "yes",
+    "landuse": "grass",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Neuwaldegger Bad",
+    "note": "Diese Saison geschlossen",
+    "opening_hours": "off",
+    "operator:type": "private",
+    "phone": "+43 1 486 24 52",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 201327153,
+  "center": {
+    "lat": 47.8817213,
+    "lon": 16.2286455
+  },
+  "tags": {
+    "addr:city": "Felixdorf",
+    "addr:housenumber": "4",
+    "addr:postcode": "2603",
+    "addr:street": "Badgasse",
+    "check_date:opening_hours": "2026-06-23",
+    "covered": "no",
+    "internet_access": "wlan",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad Felixdorf",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "operator": "Marktgemeinde Felixdorf",
+    "phone": "+43 2628 6371134",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "website": "https://www.felixdorf.gv.at/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 216988929,
+  "center": {
+    "lat": 48.0813967,
+    "lon": 16.2879139
+  },
+  "tags": {
+    "addr:city": "Mödling",
+    "addr:country": "AT",
+    "addr:housenumber": "25",
+    "addr:postcode": "2340",
+    "addr:street": "Badstraße",
+    "building": "public",
+    "historic": "yes",
+    "image": "https://commons.wikimedia.org/wiki/File:M%C3%B6dling_8322.jpg",
+    "leisure": "water_park",
+    "name": "Freizeitzentrum Stadtbad Mödling",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "website": "https://www.stadtbad-moedling.at/"
+  }
+},
+{
+  "type": "way",
+  "id": 226340599,
+  "center": {
+    "lat": 48.1510662,
+    "lon": 16.9473420
+  },
+  "tags": {
+    "barrier": "fence",
+    "charge": "6 EUR/person/day; 4 EUR/child/day",
+    "fee": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Bergbad Hainburg",
+    "opening_hours": "May Mo-Su 10:00-18:00; Jun Mo-Su 10:00-19:00; Jul,Aug Mo-Su 09:00-19:00",
+    "phone": "+43 2165 62111570",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes",
+    "website": "https://www.hainburg-donau.gv.at/Bergbad_10"
+  }
+},
+{
+  "type": "way",
+  "id": 226540431,
+  "center": {
+    "lat": 47.9138637,
+    "lon": 15.9346381
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Spielboot",
+    "water_park": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 234026566,
+  "center": {
+    "lat": 48.0348807,
+    "lon": 15.7759058
+  },
+  "tags": {
+    "addr:city": "Hainfeld",
+    "addr:country": "AT",
+    "addr:housenumber": "27",
+    "addr:postcode": "3170",
+    "addr:street": "Badpromenade",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Stadtbad Hainfeld",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "no",
+    "website": "http://www.hainfeld.at/buergerservice_stadtbad.php"
+  }
+},
+{
+  "type": "way",
+  "id": 235969996,
+  "center": {
+    "lat": 48.2525424,
+    "lon": 16.0169415
+  },
+  "tags": {
+    "addr:city": "Sieghartskirchen",
+    "addr:housenumber": "1",
+    "addr:postcode": "3443",
+    "addr:street": "Badgasse",
+    "building": "yes",
+    "leisure": "water_park",
+    "name": "Erlebnisbad Sieghartskirchen",
+    "website": "https://www.sieghartskirchen.gv.at/Freizeit/Freizeit_fuer_Sportliche/Erlebnisbad"
+  }
+},
+{
+  "type": "way",
+  "id": 244253844,
+  "center": {
+    "lat": 48.1665550,
+    "lon": 16.3997915
+  },
+  "tags": {
+    "name": "Böhmischer Prater",
+    "opening_hours": "Mo-Fr 11:00-20:00; Sa, Su 10:00-21:00",
+    "tourism": "theme_park",
+    "website": "https://www.boehmischer-prater.com/",
+    "wikidata": "Q668596",
+    "wikipedia": "de:Böhmischer Prater"
+  }
+},
+{
+  "type": "way",
+  "id": 271246751,
+  "center": {
+    "lat": 48.1836076,
+    "lon": 16.0968095
+  },
+  "tags": {
+    "addr:city": "Pressbaum",
+    "addr:country": "AT",
+    "addr:housenumber": "24",
+    "addr:postcode": "3013",
+    "addr:street": "Uferzeile",
+    "alt_name": "Pressbaumer Bad",
+    "contact:facebook": "https://www.facebook.com/StrandbadPressbaum/",
+    "contact:phone": "+43 660 600 29 58",
+    "landuse": "grass",
+    "leisure": "water_park",
+    "name": "Strandbad Pressbaum",
+    "note:opening_hours": "different opening hours in may and in summer",
+    "opening_hours": "Mo-Tu 09:00-19:00; Th 09:00-20:00; Fr-Su 09:00-19:00",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 283335206,
+  "center": {
+    "lat": 48.1234656,
+    "lon": 16.2673102
+  },
+  "tags": {
+    "addr:city": "Perchtoldsdorf",
+    "addr:country": "AT",
+    "addr:housenumber": "4",
+    "addr:postcode": "2380",
+    "addr:street": "Siegfried-Ludwig-Platz",
+    "check_date": "2026-06-14",
+    "leisure": "water_park",
+    "name": "Freizeitzentrum Perchtoldsdorf",
+    "opening_hours": "We-Fr 09:00-21:00, Sa-Su 09:00-20:00, PH 09:00-20:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+43 1 86943410",
+    "sauna": "yes",
+    "short_name": "FZZ Perchtoldsdorf",
+    "sport": "swimming",
+    "water_park": "indoor;outdoor",
+    "water_slide": "yes",
+    "website": "https://www.fzz-perchtoldsdorf.at"
+  }
+},
+{
+  "type": "way",
+  "id": 298799328,
+  "center": {
+    "lat": 48.1124236,
+    "lon": 16.3094259
+  },
+  "tags": {
+    "addr:city": "Brunn am Gebirge",
+    "addr:country": "AT",
+    "addr:housenumber": "18",
+    "addr:postcode": "2345",
+    "addr:street": "Anton-Bruckner-Gasse",
+    "email": "office@lillybeachhouse.com",
+    "fee": "yes",
+    "leisure": "water_park",
+    "mobile": "+43 676 3403999",
+    "name": "Lilly Beach House",
+    "old_name": "100 Tage Sommer",
+    "operator": "Lilly Beach House GmbH (Haythem Al-Wazzan, Alkaptan Haider)",
+    "source": "https://www.noen.at/moedling/meilenstein-brunn-am-gebirge-wakeboard-steht-bald-hoch-im-kurs-brunn-am-gebirge-wakeboard-pascal-al-wazzan-andreas-linhart-print-313139967",
+    "water_park": "outdoor",
+    "website": "https://lillybeachhouse.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 304768528,
+  "center": {
+    "lat": 48.4595628,
+    "lon": 16.6465350
+  },
+  "tags": {
+    "crop": "grape",
+    "landuse": "vineyard",
+    "name": "Erlebnis-Weingartl",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 308267595,
+  "center": {
+    "lat": 48.2312957,
+    "lon": 16.3487393
+  },
+  "tags": {
+    "access": "children",
+    "description:en": "Outdoor swimming pool, not a water park.",
+    "leisure": "water_park",
+    "name": "Familienbad Währinger Park",
+    "opening_hours": "Jun-Aug PH,Mo-Su 10:00-20:00; Sep PH,Mo-Su 10:00-19:00",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 4786393",
+    "water_park": "outdoor",
+    "water_slide": "no",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/familienbaeder/waehringer-park.html"
+  }
+},
+{
+  "type": "way",
+  "id": 331895171,
+  "center": {
+    "lat": 48.4045963,
+    "lon": 16.6932991
+  },
+  "tags": {
+    "addr:city": "Matzen",
+    "addr:country": "AT",
+    "addr:housenumber": "3",
+    "addr:postcode": "2243",
+    "addr:street": "Kirchengasse",
+    "at_bev:addr_date": "2022-04-03",
+    "leisure": "water_park",
+    "name": "Matzner Freibad",
+    "phone": "+43 2289 2273-20",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 338224173,
+  "center": {
+    "lat": 47.7850132,
+    "lon": 16.5474285
+  },
+  "tags": {
+    "addr:city": "Siegendorf",
+    "addr:country": "AT",
+    "addr:housenumber": "4",
+    "addr:postcode": "7011",
+    "addr:street": "Badgasse",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Freibad Siegendorf",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 346100226,
+  "center": {
+    "lat": 48.0362242,
+    "lon": 16.8241606
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Speedworld",
+    "operator": "PAP Event GmbH",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 361414993,
+  "center": {
+    "lat": 48.2281954,
+    "lon": 16.3753745
+  },
+  "tags": {
+    "barrier": "fence",
+    "leisure": "water_park",
+    "name": "Familienbad Augarten",
+    "note": "Familienbäder sind Kleinsommerbäder, deren Angebot sich hauptsächlich an Kinder richtet. Die geringe Wassertiefe schafft kindergerechtes Badevergnügen. Kinder vom Jahrgang 2009 bis 2003 dürfen nur in Begleitung eines aufsichtspflichtigen Erwachsenen",
+    "opening_hours": "May 02-15 Mo-Su 10:00-19:00, May 16-Aug 31 Mo-Su 10:00-20:00, Sep 01-16 Mo-Su 10:00-19:00",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "url": "https://www.wien.gv.at/freizeit/baeder/uebersicht/familienbaeder/augarten.html",
+    "water_park": "outdoor",
+    "water_slide": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 386631658,
+  "center": {
+    "lat": 47.7689243,
+    "lon": 16.3946314
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "water_park",
+    "name": "Freibad Sigleß",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 409256510,
+  "center": {
+    "lat": 47.8688445,
+    "lon": 16.1305605
+  },
+  "tags": {
+    "addr:city": "Markt Piesting",
+    "addr:country": "AT",
+    "addr:housenumber": "13",
+    "addr:postcode": "2753",
+    "addr:street": "Bocksbachgasse",
+    "contact:phone": "+43 676 840702450",
+    "contact:website": "http://www.piesting.at/bad/",
+    "leisure": "water_park",
+    "name": "Waldbad",
+    "opening_hours": "Mo-Su 08:00-19:00",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 489021074,
+  "center": {
+    "lat": 48.0465228,
+    "lon": 16.2814718
+  },
+  "tags": {
+    "access": "customers",
+    "addr:city": "Gumpoldskirchen",
+    "addr:country": "AT",
+    "addr:housenumber": "11",
+    "addr:postcode": "2352",
+    "addr:street": "Friedrich Schillerstraße",
+    "leisure": "water_park",
+    "name": "Freibad",
+    "operator": "Öffentliches Freibad Gumpoldskirchen",
+    "water_park": "outdoor"
+  }
+},
+{
+  "type": "way",
+  "id": 587017896,
+  "center": {
+    "lat": 47.9577942,
+    "lon": 16.3037127
+  },
+  "tags": {
+    "addr:city": "Tattendorf",
+    "addr:country": "AT",
+    "addr:housenumber": "1",
+    "addr:postcode": "2523",
+    "addr:street": "Dumba Park",
+    "contact:facebook": "https://www.facebook.com/kletterparktattendorf",
+    "contact:phone": "+43 664 23 33 444",
+    "name": "Dumba Park",
+    "opening_hours": "We-Fr 14:00-19:00; Sa, Su, PH 10:00-19:00",
+    "tourism": "theme_park",
+    "website": "https://www.dumbapark.at/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 616083025,
+  "center": {
+    "lat": 48.0425545,
+    "lon": 16.5199705
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Erlebnisfreibad Ebergassing",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 680854821,
+  "center": {
+    "lat": 48.3001583,
+    "lon": 16.4115649
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:country": "AT",
+    "addr:housenumber": "76",
+    "addr:postcode": "1210",
+    "addr:street": "Josef-Flandorfer-Straße",
+    "bath:open_air": "yes",
+    "bath:sand_bath": "no",
+    "building": "no",
+    "fee": "yes",
+    "fee:conditional": "no @ (age < 15)",
+    "leisure": "water_park",
+    "name": "Familienbad Stammersdorf",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 2926169",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/familienbaeder/stammersdorf.html"
+  }
+},
+{
+  "type": "way",
+  "id": 817849328,
+  "center": {
+    "lat": 48.2090556,
+    "lon": 16.3334308
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:postcode": "1160",
+    "addr:street": "Hofferplatz",
+    "barrier": "fence",
+    "bath:open_air": "yes",
+    "fee": "yes",
+    "fee:conditional": "no @ (age < 15)",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Familienbad Hofferplatz",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 493 19 09",
+    "sport": "swimming",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/familienbaeder/hofferplatz.html",
+    "wheelchair": "limited",
+    "wheelchair:description": "Einrichtungen für Menschen mit Behinderung: 1 WC, 1 Rampe"
+  }
+},
+{
+  "type": "way",
+  "id": 826612838,
+  "center": {
+    "lat": 48.4763452,
+    "lon": 16.4367331
+  },
+  "tags": {
+    "name": "Ochys",
+    "opening_hours": "May-Jun PH,Sa,Su 10:00-19:00; Jul-Aug Mo-Fr 13:00-19:00; Jul-Aug PH,Sa,Su 10:00-19:00; Sep Sa,Su 10:00-19:00; Oct 01-10 Sa,Su 10:00-18:00",
+    "tourism": "theme_park",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 839008541,
+  "center": {
+    "lat": 48.1525087,
+    "lon": 15.9279347
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Freibad Altlengbach",
+    "sport": "swimming",
+    "water_park": "outdoor"
+  }
+},
+{
+  "type": "way",
+  "id": 976969851,
+  "center": {
+    "lat": 47.8652232,
+    "lon": 16.0470932
+  },
+  "tags": {
+    "addr:city": "Waldegg",
+    "addr:country": "AT",
+    "addr:housenumber": "28",
+    "addr:place": "Waldegg",
+    "addr:postcode": "2754",
+    "contact:email": "gemeinde@waldegg.co.at",
+    "contact:website": "https://www.waldegg.co.at/Freibad_Waldegg_3",
+    "leisure": "water_park",
+    "name": "Freibad Waldegg",
+    "water_park": "outdoor",
+    "water_slide": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 992410336,
+  "center": {
+    "lat": 48.1732866,
+    "lon": 16.4099341
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:postcode": "1110",
+    "addr:street": "Herderplatz",
+    "description": "Kinder unter 10 Jahren dürfen nur mit einer erwachsenen Begleitperson (ab 18 Jahren) ins Familienbad. Jugendliche von 15 bis 18 Jahren dürfen das Familienbad nur gemeinsam mit einer erwachsenen Person und einem Kind unter 15 Jahren als Familie besuchen.",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Familienbad Herderpark",
+    "opening_hours": "May-Sep: 13:00-18:00+",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 749 68 98",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/familienbaeder/herderpark.html"
+  }
+},
+{
+  "type": "way",
+  "id": 992412784,
+  "center": {
+    "lat": 48.1857097,
+    "lon": 16.3495486
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:floor": "0",
+    "addr:housenumber": "18",
+    "addr:postcode": "1050",
+    "addr:street": "Einsiedlerplatz",
+    "brand": "Familienbäder der Stadt Wien",
+    "charge": "4.60  EUR",
+    "check_date": "2026-06-19",
+    "description": "Kinder unter 10 Jahren dürften nur mit einer erwachsenen Begleitperson (ab 18 Jahren) ins Familienbad.Jugendliche von 15 bis 18 Jahren dürfen das Familienbad nur gemeinsam mit einer erwachsenen Person und einem Kind unter 15 Jahren als Familie besuchen.",
+    "fee": "yes",
+    "fee:conditional": "no @ age < 15",
+    "internet_access": "no",
+    "leisure": "water_park",
+    "level": "0",
+    "max_age": "14",
+    "min_age": "0",
+    "name": "Familienbad Einsiedlerplatz",
+    "opening_hours": "10:00-19:30; Jan 01-May 01 off; May 02-Jul 03 13:00-19:30; Sep 01-Sep 06 10:00-18:30; Sep 07-13 13:00-18:30; Sep 14-Dec 31 off",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "payment:cards": "no",
+    "payment:cash": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "phone": "+43 676 811 844 864",
+    "water_slide": "yes",
+    "website": "https://www.wien.gv.at/freizeit/familienbad-einsiedlerplatz",
+    "wheelchair": "yes",
+    "wheelchair:description": "Einrichtungen für Menschen mit Behinderung: 1 WC, 1 Brause, 5 Kästchen, 1 Parkplatz, 1 Rampe"
+  }
+},
+{
+  "type": "way",
+  "id": 993213104,
+  "center": {
+    "lat": 48.1756801,
+    "lon": 16.3899314
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:country": "AT",
+    "addr:housenumber": "31",
+    "addr:postcode": "1100",
+    "addr:street": "Gudrunstraße",
+    "description": "Kinder unter 10 Jahren dürften nur mit einer erwachsenen Begleitperson (ab 18 Jahren) ins Familienbad. Jugendliche von 15 bis 18 Jahren dürfen das Familienbad nur gemeinsam mit einer erwachsenen Person und einem Kind unter 15 Jahren als Familie besuchen.",
+    "fee": "yes",
+    "fee:conditional": "no @ (age < 15)",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Familienbad Gudrunstraße",
+    "opening_hours": "Jul,Aug: Mo-Su,PH 10:00-19:30; Sep: Mo-Su,PH 13:00-18:30; May: Mo-Su,PH 13:00-18:30; Jun: Mo-Su,PH 13:00-19:30",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 602 25 27",
+    "sport": "swimming",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/familienbaeder/gudrunstrasse.html"
+  }
+},
+{
+  "type": "way",
+  "id": 993215351,
+  "center": {
+    "lat": 48.2398156,
+    "lon": 16.3346990
+  },
+  "tags": {
+    "addr:city": "Wien",
+    "addr:postcode": "1190",
+    "addr:street": "Hugo-Wolf-Park",
+    "description": "Eingang Dänenstraße",
+    "fee": "yes",
+    "fee:conditional": "no @ (age < 15)",
+    "leisure": "water_park",
+    "location": "outdoor",
+    "name": "Familienbad Hugo-Wolf-Park",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "phone": "+43 1 367 46 81",
+    "sport": "swimming",
+    "water_park": "outdoor",
+    "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/familienbaeder/hugo-wolf-park.html"
+  }
+},
+{
+  "type": "way",
+  "id": 1092657963,
+  "center": {
+    "lat": 48.0660885,
+    "lon": 16.3148954
+  },
+  "tags": {
+    "amenity": "public_bath",
+    "charge": "6€",
+    "fee": "Mo-Su 07:00-18:00",
+    "landuse": "grass",
+    "leisure": "water_park",
+    "name": "Ozean Badeteich",
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "operator": "Marktgemeinde Guntramsdorf",
+    "water_park": "lake",
+    "water_slide": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 1466561573,
+  "center": {
+    "lat": 48.2032641,
+    "lon": 16.2642408
+  },
+  "tags": {
+    "area": "yes",
+    "barrier": "fence",
+    "leisure": "water_park",
+    "name": "Hütteldorfer Bad",
+    "opening_hours": "Mo-Tu, Th-Fr 06:45-21:00; We, Sa 11:00-21:00; Su 08:00-17:00",
+    "operator": "Stadt Wien",
+    "operator:type": "government",
+    "operator:wikidata": "Q1884195",
+    "sauna": "yes",
+    "sport": "swimming",
+    "water_park": "indoor;outdoor",
+    "website": "https://www.wien.gv.at/freizeit/huetteldorfer-bad",
+    "wikidata": "Q1571477",
+    "wikimedia_commons": "Category:Hallenbad Hütteldorf",
+    "wikipedia": "de:Hallenbad Hütteldorf"
+  }
+},
+{
+  "type": "relation",
+  "id": 1307389,
+  "center": {
+    "lat": 48.3946162,
+    "lon": 16.2174565
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Erholungszentrum Stockerau",
+    "payment:stockerau-card": "yes",
+    "sport": "swimming",
+    "type": "multipolygon",
+    "water_park": "indoor;outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 7212235,
+  "center": {
+    "lat": 48.4042569,
+    "lon": 15.9831964
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Freibad Absdorf",
+    "sport": "swimming",
+    "type": "multipolygon",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 11110408,
+  "center": {
+    "lat": 47.8929921,
+    "lon": 16.6296583
+  },
+  "tags": {
+    "addr:city": "Donnerskirchen",
+    "addr:country": "AT",
+    "addr:housenumber": "25",
+    "addr:postcode": "7082",
+    "addr:street": "Badstraße",
+    "at_bev:addr_date": "2019-10-01",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Sonnenwaldbad",
+    "type": "multipolygon",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 12083133,
+  "center": {
+    "lat": 48.2294572,
+    "lon": 16.1501119
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Schwimmbad Gablitz",
+    "opening_hours": "May-Aug PH,Mo-Su 09:00-19:00",
+    "type": "multipolygon",
+    "water_park": "outdoor"
+  }
+},
+{
+  "type": "relation",
+  "id": 15418821,
+  "center": {
+    "lat": 48.5624183,
+    "lon": 16.5750608
+  },
+  "tags": {
+    "barrier": "fence",
+    "landuse": "recreation_ground",
+    "leisure": "water_park",
+    "name": "Weinlandbad",
+    "sport": "swimming",
+    "type": "multipolygon",
+    "water_park": "outdoor",
+    "water_slide": "yes"
+  }
+}
+
+  ]
+}

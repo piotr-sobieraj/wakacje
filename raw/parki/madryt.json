@@ -1,0 +1,218 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:47:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 576307155,
+  "lat": 40.5660087,
+  "lon": -3.6096461,
+  "tags": {
+    "addr:street": "Calle Salvador de Madariaga",
+    "contact:facebook": "https://www.facebook.com/Micropolix",
+    "contact:instagram": "https://www.instagram.com/micropolix_oficial",
+    "contact:twitter": "https://twitter.com/micropolix",
+    "contact:youtube": "https://www.youtube.com/channel/UCKkSq1zEszNyf7Feum_sxsA",
+    "email": "info@micropolix.com",
+    "fixme": "Buscar un etiquetado más correcto para un centro de ocio infantil. No parece que parque de atracciones sea lo más correcto.",
+    "name": "Micropolix",
+    "nohousenumber": "yes",
+    "opening_hours:covid19": "off",
+    "phone": "+34 917 99 00 00",
+    "tourism": "theme_park",
+    "website": "https://micropolix.com"
+  }
+},
+{
+  "type": "node",
+  "id": 7044826797,
+  "lat": 40.6373350,
+  "lon": -3.1873682,
+  "tags": {
+    "email": "info@dinoaventura.net",
+    "name": "Dinoaventura",
+    "opening_hours": "Tu-Th 17:00-21:00; Fr 17:00-22:00; Sa 11:00-15:00,17:00-22:00; Su 11:00-15:00,17:00-21:00",
+    "phone": "+34 949 21 50 36",
+    "tourism": "theme_park",
+    "website": "https://dinoaventura.net/"
+  }
+},
+{
+  "type": "node",
+  "id": 9948973031,
+  "lat": 40.2301792,
+  "lon": -3.5888904,
+  "tags": {
+    "fixme": "Crear como área",
+    "leisure": "water_park",
+    "name": "Parque Warner Beach"
+  }
+},
+{
+  "type": "way",
+  "id": 6176205,
+  "center": {
+    "lat": 40.4114818,
+    "lon": -3.7497257
+  },
+  "tags": {
+    "barrier": "fence",
+    "fee": "yes",
+    "name": "Parque de Atracciones de Madrid",
+    "opening_hours": "Mo-Sa 12:00-24:00",
+    "operator": "Parques Reunidos",
+    "operator:wikidata": "Q1806995",
+    "tourism": "theme_park",
+    "website": "https://www.parquedeatracciones.es/",
+    "wikidata": "Q587612",
+    "wikipedia": "es:Parque de Atracciones de Madrid"
+  }
+},
+{
+  "type": "way",
+  "id": 24821854,
+  "center": {
+    "lat": 40.4569807,
+    "lon": -3.9887423
+  },
+  "tags": {
+    "addr:city": "Villanueva de la Cañada",
+    "addr:postcode": "28691",
+    "barrier": "fence",
+    "leisure": "water_park",
+    "name": "Aquopolis",
+    "website": "https://villanueva.aquopolis.es"
+  }
+},
+{
+  "type": "way",
+  "id": 28092106,
+  "center": {
+    "lat": 40.2295516,
+    "lon": -3.5929738
+  },
+  "tags": {
+    "addr:city": "San Martín de la Vega",
+    "addr:postcode": "28330",
+    "contact:facebook": "https://www.facebook.com/parquewarnermadrid",
+    "contact:instagram": "https://instagram.com/parquewarner",
+    "contact:pinterest": "https://es.pinterest.com/parquewarner",
+    "contact:twitter": "https://twitter.com/ParqueWarner",
+    "contact:youtube": "https://www.youtube.com/user/ParqueWarnerTV",
+    "name": "Parque Warner Madrid",
+    "operator": "Parques Reunidos",
+    "phone": "+34 912 00 07 92",
+    "tourism": "theme_park",
+    "website": "https://www.parquewarner.com/",
+    "wikidata": "Q781609",
+    "wikipedia": "es:Parque Warner Madrid"
+  }
+},
+{
+  "type": "way",
+  "id": 204915278,
+  "center": {
+    "lat": 40.6427399,
+    "lon": -4.0040300
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Centro Acuático Municipal"
+  }
+},
+{
+  "type": "way",
+  "id": 414688468,
+  "center": {
+    "lat": 40.3904866,
+    "lon": -3.6571890
+  },
+  "tags": {
+    "addr:city": "Madrid",
+    "addr:housenumber": "51",
+    "addr:postcode": "28018",
+    "addr:street": "Calle del Arroyo del Olivar",
+    "leisure": "water_park",
+    "name": "Piscina Municipal Vallecas"
+  }
+},
+{
+  "type": "way",
+  "id": 876110080,
+  "center": {
+    "lat": 40.4422668,
+    "lon": -3.4574014
+  },
+  "tags": {
+    "email": "torrejon2011@martinat.com",
+    "name": "Diversión en la Granja",
+    "operator": "Martín Atracciones, S.L.",
+    "phone": "+34 910 10 24 24",
+    "tourism": "theme_park",
+    "website": "https://www.martinat.com/divergran"
+  }
+},
+{
+  "type": "way",
+  "id": 941430784,
+  "center": {
+    "lat": 40.2991335,
+    "lon": -3.7724898
+  },
+  "tags": {
+    "barrier": "wall",
+    "name": "Parque de Aventuras Trepo Park",
+    "sport": "climbing_adventure",
+    "tourism": "theme_park",
+    "website": "http://www.trepopark.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1117471837,
+  "center": {
+    "lat": 40.3384662,
+    "lon": -3.8483757
+  },
+  "tags": {
+    "email": "ola@honnasurfhub.com",
+    "leisure": "water_park",
+    "name": "Honna Surf Hub - Citywave Madrid",
+    "phone": "+34 916 189 755",
+    "website": "https://www.honnasurfhub.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1515520082,
+  "center": {
+    "lat": 40.2299354,
+    "lon": -3.5891618
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Parque Warner Beach",
+    "sport": "swimming",
+    "website": "https://parquewarnerbeach.parquewarner.com"
+  }
+},
+{
+  "type": "relation",
+  "id": 16395230,
+  "center": {
+    "lat": 40.6526798,
+    "lon": -3.7856997
+  },
+  "tags": {
+    "leisure": "water_park",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

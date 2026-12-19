@@ -1,0 +1,167 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T16:48:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3900276690,
+  "lat": 38.7763180,
+  "lon": -9.2078698,
+  "tags": {
+    "name": "Adventure Park Pinhal da Paiã",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "node",
+  "id": 6260480629,
+  "lat": 38.7567784,
+  "lon": -9.1423295,
+  "tags": {
+    "addr:city": "Lisboa",
+    "addr:country": "PT",
+    "addr:housenumber": "22",
+    "addr:postcode": "1700-250",
+    "addr:street": "Rua de João Saraiva",
+    "email": "geral.fabrica22@gmail.com",
+    "name": "Fábrica 22",
+    "opening_hours": "Tu-Su 10:00-20:00",
+    "payment:coins": "yes",
+    "payment:notes": "yes",
+    "phone": "+351 215 920 563",
+    "tourism": "theme_park",
+    "website": "http://www.fabrica22.pt"
+  }
+},
+{
+  "type": "node",
+  "id": 14321682301,
+  "lat": 38.7265913,
+  "lon": -9.2229287,
+  "tags": {
+    "addr:housenumber": "35",
+    "addr:postcode": "2790-046",
+    "addr:street": "Avenida dos Cavaleiros",
+    "name": "JumpYard Lisboa",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "tourism": "theme_park",
+    "website": "http://jumpyard.pt"
+  }
+},
+{
+  "type": "way",
+  "id": 113146849,
+  "center": {
+    "lat": 38.6766448,
+    "lon": -9.3190732
+  },
+  "tags": {
+    "barrier": "fence",
+    "leisure": "water_park",
+    "name": "Piscina Oceânica de Oeiras"
+  }
+},
+{
+  "type": "way",
+  "id": 144626720,
+  "center": {
+    "lat": 38.7083757,
+    "lon": -9.2471480
+  },
+  "tags": {
+    "alt_name": "Adventure Park",
+    "building": "yes",
+    "contact:phone": "+351 211 519 400",
+    "name": "Parque Aventura do Jamor",
+    "sport": "climbing_adventure",
+    "tourism": "theme_park",
+    "website": "https://adventurepark.pt"
+  }
+},
+{
+  "type": "way",
+  "id": 151991815,
+  "center": {
+    "lat": 38.9596375,
+    "lon": -9.3527905
+  },
+  "tags": {
+    "contact:website": "https://aldeiajosefranco.pt/",
+    "name": "Aldeia Típica de José Franco",
+    "tourism": "theme_park",
+    "wikidata": "Q9600573",
+    "wikimedia_commons": "Category:Aldeia típica de José Franco",
+    "wikipedia": "pt:Aldeia típica de José Franco"
+  }
+},
+{
+  "type": "way",
+  "id": 187162996,
+  "center": {
+    "lat": 38.9108803,
+    "lon": -9.1392652
+  },
+  "tags": {
+    "email": "sniper@sniper.pt",
+    "name": "Sniper - Parque Aventura",
+    "phone": "+351 219 694 778;+351 960 004 646;+351 913 300 590",
+    "source": "Carta de Uso do Solo 2010",
+    "tourism": "theme_park",
+    "website": "https://www.sniper.pt/parqueaventura18/"
+  }
+},
+{
+  "type": "way",
+  "id": 241661764,
+  "center": {
+    "lat": 38.7450245,
+    "lon": -9.1139926
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1098069388,
+  "center": {
+    "lat": 38.6623146,
+    "lon": -9.0404228
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1119982337,
+  "center": {
+    "lat": 38.7749854,
+    "lon": -9.2203854
+  },
+  "tags": {
+    "leisure": "water_park"
+  }
+},
+{
+  "type": "way",
+  "id": 1413288537,
+  "center": {
+    "lat": 38.7038219,
+    "lon": -8.9324155
+  },
+  "tags": {
+    "barrier": "wall",
+    "building": "yes",
+    "name": "XLand Fun Park Montijo",
+    "tourism": "theme_park"
+  }
+}
+
+  ]
+}

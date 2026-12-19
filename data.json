@@ -1,0 +1,6211 @@
+{
+ "meta": {
+  "opis": "Dane do projektu 'Gdzie pojechać na wakacje? Interaktywny doradca podróży'",
+  "okres_klimatu": "2015-2024",
+  "braki_danych": "null oznacza brak danych w źródle (to nie jest zero)",
+  "zrodla": "opis w plikach data.md i ZRODLA.md",
+  "start": {
+   "nazwa": "Warszawa",
+   "kod_iso": "PL",
+   "lat": 52.22977,
+   "lon": 21.01178,
+   "geonames_id": 756135
+  },
+  "zalozenia_czasu_lotu": {
+   "predkosc_km_h": 800,
+   "narzut_h": 0.5,
+   "promien_ziemi_km": 6371
+  },
+  "pola": {
+   "temp_sr": {
+    "opis": "Średnia temperatura powietrza",
+    "jednostka": "°C",
+    "poziom": "miasto, miesiąc",
+    "zrodlo": "Z1"
+   },
+   "temp_max": {
+    "opis": "Średnia temperatura maksymalna w dzień",
+    "jednostka": "°C",
+    "poziom": "miasto, miesiąc",
+    "zrodlo": "Z1"
+   },
+   "temp_min": {
+    "opis": "Średnia temperatura minimalna w nocy",
+    "jednostka": "°C",
+    "poziom": "miasto, miesiąc",
+    "zrodlo": "Z1"
+   },
+   "opad_suma": {
+    "opis": "Suma opadów w miesiącu",
+    "jednostka": "mm",
+    "poziom": "miasto, miesiąc",
+    "zrodlo": "Z1"
+   },
+   "dni_deszcz": {
+    "opis": "Liczba dni z opadem co najmniej 1 mm",
+    "jednostka": "dni",
+    "poziom": "miasto, miesiąc",
+    "zrodlo": "Z1"
+   },
+   "odleglosc_km": {
+    "opis": "Odległość w linii prostej od punktu startu (Warszawa)",
+    "jednostka": "km",
+    "poziom": "miasto",
+    "zrodlo": "obliczenie ze współrzędnych (Z2)"
+   },
+   "czas_lotu_h": {
+    "opis": "Szacowany czas lotu bezpośredniego z punktu startu (Warszawa)",
+    "jednostka": "h",
+    "poziom": "miasto",
+    "zrodlo": "obliczenie: odleglosc_km / 800 + 0,5"
+   },
+   "ceny_ogol": {
+    "opis": "Indeks poziomu cen konsumpcyjnych",
+    "jednostka": "UE27 = 100",
+    "poziom": "kraj, rok",
+    "zrodlo": "Z3"
+   },
+   "ceny_rest_hot": {
+    "opis": "Indeks poziomu cen: restauracje i hotele",
+    "jednostka": "UE27 = 100",
+    "poziom": "kraj, rok",
+    "zrodlo": "Z4"
+   },
+   "bezp_noc": {
+    "opis": "Mieszkańcy, którzy czują się bezpiecznie, idąc samotnie nocą po mieście",
+    "jednostka": "%",
+    "poziom": "miasto, 2023",
+    "zrodlo": "Z7"
+   },
+   "bezp_kradziez_ankieta": {
+    "opis": "Mieszkańcy, którym w ostatnich 12 miesiącach skradziono pieniądze lub mienie w mieście",
+    "jednostka": "%",
+    "poziom": "miasto, 2023",
+    "zrodlo": "Z7"
+   },
+   "bezp_napasc_ankieta": {
+    "opis": "Mieszkańcy, którzy w ostatnich 12 miesiącach zostali napadnięci lub obrabowani w mieście",
+    "jednostka": "%",
+    "poziom": "miasto, 2023",
+    "zrodlo": "Z7"
+   },
+   "bezp_zabojstwa": {
+    "opis": "Zabójstwa zarejestrowane przez policję",
+    "jednostka": "na 100 tys. mieszkańców",
+    "poziom": "kraj, rok",
+    "zrodlo": "Z5"
+   },
+   "bezp_rozboje": {
+    "opis": "Rozboje zarejestrowane przez policję",
+    "jednostka": "na 100 tys. mieszkańców",
+    "poziom": "kraj, rok",
+    "zrodlo": "Z5"
+   },
+   "bezp_kradzieze": {
+    "opis": "Kradzieże zarejestrowane przez policję",
+    "jednostka": "na 100 tys. mieszkańców",
+    "poziom": "kraj, rok",
+    "zrodlo": "Z5"
+   },
+   "bezp_okolica": {
+    "opis": "Ludność zgłaszająca przestępczość, przemoc lub wandalizm w okolicy",
+    "jednostka": "%",
+    "poziom": "kraj, rok",
+    "zrodlo": "Z6"
+   },
+   "swiat_zabojstwa": {
+    "opis": "Zabójstwa według Banku Światowego (wskaźnik dla krajów całego świata)",
+    "jednostka": "na 100 tys. mieszkańców",
+    "poziom": "kraj, rok",
+    "zrodlo": "Z10"
+   },
+   "parki_rozrywki": {
+    "opis": "Parki rozrywki w promieniu 50 km od centrum",
+    "jednostka": "liczba obiektów",
+    "poziom": "miasto",
+    "zrodlo": "Z11"
+   },
+   "aquaparki": {
+    "opis": "Aquaparki w promieniu 50 km od centrum",
+    "jednostka": "liczba obiektów",
+    "poziom": "miasto",
+    "zrodlo": "Z11"
+   },
+   "parki_znane": {
+    "opis": "Parki rozrywki w promieniu 50 km, które mają odnośnik do Wikidanych lub Wikipedii",
+    "jednostka": "liczba obiektów",
+    "poziom": "miasto",
+    "zrodlo": "Z11"
+   }
+  }
+ },
+ "miasta": [
+  {
+   "id": "malaga",
+   "nazwa": "Malaga",
+   "kraj": "Hiszpania",
+   "kod_iso": "ES",
+   "kod_eurostat": "ES",
+   "lat": 36.72016,
+   "lon": -4.42034,
+   "odleglosc_km": 2630,
+   "czas_lotu_h": 3.8,
+   "ceny_ogol": 89,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 83.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 79.4,
+   "bezp_kradziez_ankieta": 15.3,
+   "bezp_napasc_ankieta": 10.2,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.72,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 129.5,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 450.9,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 13.6,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 4,
+   "aquaparki": 47,
+   "parki_znane": 0,
+   "parki_znane_nazwy": [],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 12.6,
+     "temp_max": 16.6,
+     "temp_min": 9.2,
+     "opad_suma": 45.6,
+     "dni_deszcz": 5.9
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 13.5,
+     "temp_max": 17.4,
+     "temp_min": 10.1,
+     "opad_suma": 30.2,
+     "dni_deszcz": 4.7
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 15.1,
+     "temp_max": 19.1,
+     "temp_min": 11.3,
+     "opad_suma": 84.8,
+     "dni_deszcz": 9.7
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 16.9,
+     "temp_max": 20.6,
+     "temp_min": 13.1,
+     "opad_suma": 41.4,
+     "dni_deszcz": 7.5
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 20.4,
+     "temp_max": 24.3,
+     "temp_min": 16.4,
+     "opad_suma": 23.4,
+     "dni_deszcz": 3.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 24.2,
+     "temp_max": 28.1,
+     "temp_min": 19.9,
+     "opad_suma": 8.9,
+     "dni_deszcz": 1.8
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 27.2,
+     "temp_max": 31.1,
+     "temp_min": 22.9,
+     "opad_suma": 1.1,
+     "dni_deszcz": 0.4
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 27.2,
+     "temp_max": 30.9,
+     "temp_min": 23.4,
+     "opad_suma": 8.3,
+     "dni_deszcz": 1.2
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 24,
+     "temp_max": 27.7,
+     "temp_min": 20.4,
+     "opad_suma": 28.4,
+     "dni_deszcz": 4.1
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 20.4,
+     "temp_max": 24.1,
+     "temp_min": 17.1,
+     "opad_suma": 67.9,
+     "dni_deszcz": 6.4
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 16.3,
+     "temp_max": 20.1,
+     "temp_min": 13,
+     "opad_suma": 66.4,
+     "dni_deszcz": 5.5
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 13.9,
+     "temp_max": 17.7,
+     "temp_min": 10.8,
+     "opad_suma": 38.6,
+     "dni_deszcz": 5.1
+    }
+   ]
+  },
+  {
+   "id": "barcelona",
+   "nazwa": "Barcelona",
+   "kraj": "Hiszpania",
+   "kod_iso": "ES",
+   "kod_eurostat": "ES",
+   "lat": 41.38879,
+   "lon": 2.15899,
+   "odleglosc_km": 1864,
+   "czas_lotu_h": 2.8,
+   "ceny_ogol": 89,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 83.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 67,
+   "bezp_kradziez_ankieta": 19.7,
+   "bezp_napasc_ankieta": 11,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.72,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 129.5,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 450.9,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 13.6,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 6,
+   "aquaparki": 7,
+   "parki_znane": 2,
+   "parki_znane_nazwy": [
+    "Parc d'Atraccions Tibidabo",
+    "Catalunya en Miniatura"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 8.5,
+     "temp_max": 13.4,
+     "temp_min": 4.6,
+     "opad_suma": 43.9,
+     "dni_deszcz": 4
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 9.9,
+     "temp_max": 14.7,
+     "temp_min": 5.7,
+     "opad_suma": 35.7,
+     "dni_deszcz": 6
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 11.7,
+     "temp_max": 16.1,
+     "temp_min": 7.6,
+     "opad_suma": 46.4,
+     "dni_deszcz": 7.2
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 13.8,
+     "temp_max": 17.8,
+     "temp_min": 9.7,
+     "opad_suma": 69.7,
+     "dni_deszcz": 8.5
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 17.5,
+     "temp_max": 21.4,
+     "temp_min": 13.5,
+     "opad_suma": 46.5,
+     "dni_deszcz": 7.3
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 22.1,
+     "temp_max": 25.8,
+     "temp_min": 18.3,
+     "opad_suma": 34.8,
+     "dni_deszcz": 6.2
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 25.1,
+     "temp_max": 28.6,
+     "temp_min": 21.3,
+     "opad_suma": 26.2,
+     "dni_deszcz": 4.3
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 25,
+     "temp_max": 28.5,
+     "temp_min": 21.4,
+     "opad_suma": 52.8,
+     "dni_deszcz": 6.8
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 21.4,
+     "temp_max": 25,
+     "temp_min": 17.9,
+     "opad_suma": 91.4,
+     "dni_deszcz": 11.5
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 18,
+     "temp_max": 21.6,
+     "temp_min": 14.6,
+     "opad_suma": 104.8,
+     "dni_deszcz": 9.6
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 13.1,
+     "temp_max": 17.4,
+     "temp_min": 9.4,
+     "opad_suma": 57.8,
+     "dni_deszcz": 7.8
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 9.9,
+     "temp_max": 14.9,
+     "temp_min": 6.1,
+     "opad_suma": 24.8,
+     "dni_deszcz": 3.9
+    }
+   ]
+  },
+  {
+   "id": "madryt",
+   "nazwa": "Madryt",
+   "kraj": "Hiszpania",
+   "kod_iso": "ES",
+   "kod_eurostat": "ES",
+   "lat": 40.4165,
+   "lon": -3.70256,
+   "odleglosc_km": 2290,
+   "czas_lotu_h": 3.4,
+   "ceny_ogol": 89,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 83.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 69,
+   "bezp_kradziez_ankieta": 15.3,
+   "bezp_napasc_ankieta": 7,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.72,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 129.5,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 450.9,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 13.6,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 6,
+   "aquaparki": 7,
+   "parki_znane": 2,
+   "parki_znane_nazwy": [
+    "Parque de Atracciones de Madrid",
+    "Parque Warner Madrid"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 5.1,
+     "temp_max": 10.3,
+     "temp_min": 1,
+     "opad_suma": 38.1,
+     "dni_deszcz": 6.5
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 7.5,
+     "temp_max": 13.3,
+     "temp_min": 2.5,
+     "opad_suma": 25.5,
+     "dni_deszcz": 5.3
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 10.1,
+     "temp_max": 15.9,
+     "temp_min": 4.6,
+     "opad_suma": 58.3,
+     "dni_deszcz": 9.1
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 13.1,
+     "temp_max": 19,
+     "temp_min": 7.2,
+     "opad_suma": 59,
+     "dni_deszcz": 8.8
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 18,
+     "temp_max": 24.4,
+     "temp_min": 11.4,
+     "opad_suma": 31.3,
+     "dni_deszcz": 6.4
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 23.1,
+     "temp_max": 29.5,
+     "temp_min": 16.2,
+     "opad_suma": 21.1,
+     "dni_deszcz": 4.5
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 27.7,
+     "temp_max": 34.4,
+     "temp_min": 20.1,
+     "opad_suma": 6.6,
+     "dni_deszcz": 1
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 26.8,
+     "temp_max": 33.3,
+     "temp_min": 19.5,
+     "opad_suma": 12.3,
+     "dni_deszcz": 1.8
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 20.7,
+     "temp_max": 26.8,
+     "temp_min": 14.8,
+     "opad_suma": 51.9,
+     "dni_deszcz": 5.2
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 15.8,
+     "temp_max": 21.5,
+     "temp_min": 10.7,
+     "opad_suma": 65.6,
+     "dni_deszcz": 8.6
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 9.7,
+     "temp_max": 14.5,
+     "temp_min": 5.7,
+     "opad_suma": 49.4,
+     "dni_deszcz": 8
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 6.8,
+     "temp_max": 11.5,
+     "temp_min": 3,
+     "opad_suma": 42.2,
+     "dni_deszcz": 6.4
+    }
+   ]
+  },
+  {
+   "id": "lizbona",
+   "nazwa": "Lizbona",
+   "kraj": "Portugalia",
+   "kod_iso": "PT",
+   "kod_eurostat": "PT",
+   "lat": 38.72509,
+   "lon": -9.1498,
+   "odleglosc_km": 2759,
+   "czas_lotu_h": 3.9,
+   "ceny_ogol": 85.9,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 75.5,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 67.5,
+   "bezp_kradziez_ankieta": 15.3,
+   "bezp_napasc_ankieta": 7.6,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.68,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 88.4,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 722.4,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 6.9,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 7,
+   "aquaparki": 4,
+   "parki_znane": 1,
+   "parki_znane_nazwy": [
+    "Aldeia Típica de José Franco"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 11.4,
+     "temp_max": 14.6,
+     "temp_min": 8.7,
+     "opad_suma": 55.4,
+     "dni_deszcz": 7.4
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 12.2,
+     "temp_max": 15.8,
+     "temp_min": 9.3,
+     "opad_suma": 49.2,
+     "dni_deszcz": 6.7
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 13.4,
+     "temp_max": 17.2,
+     "temp_min": 10.2,
+     "opad_suma": 58.7,
+     "dni_deszcz": 8.9
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 15.3,
+     "temp_max": 19.3,
+     "temp_min": 11.9,
+     "opad_suma": 61.9,
+     "dni_deszcz": 9
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 18.1,
+     "temp_max": 22.7,
+     "temp_min": 14.3,
+     "opad_suma": 37.8,
+     "dni_deszcz": 4.5
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 20,
+     "temp_max": 24.7,
+     "temp_min": 16.2,
+     "opad_suma": 16.2,
+     "dni_deszcz": 4.1
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 22.1,
+     "temp_max": 27.6,
+     "temp_min": 17.9,
+     "opad_suma": 3.3,
+     "dni_deszcz": 0.9
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 22.5,
+     "temp_max": 28.3,
+     "temp_min": 18.3,
+     "opad_suma": 1.5,
+     "dni_deszcz": 0.6
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 21,
+     "temp_max": 26.1,
+     "temp_min": 17.3,
+     "opad_suma": 30.1,
+     "dni_deszcz": 4
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 18.7,
+     "temp_max": 22.9,
+     "temp_min": 15.6,
+     "opad_suma": 78,
+     "dni_deszcz": 9.4
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 14.9,
+     "temp_max": 18,
+     "temp_min": 12.2,
+     "opad_suma": 74.7,
+     "dni_deszcz": 9.9
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 12.8,
+     "temp_max": 15.8,
+     "temp_min": 10.2,
+     "opad_suma": 76.2,
+     "dni_deszcz": 7.5
+    }
+   ]
+  },
+  {
+   "id": "palermo",
+   "nazwa": "Palermo",
+   "kraj": "Włochy",
+   "kod_iso": "IT",
+   "kod_eurostat": "IT",
+   "lat": 38.1166,
+   "lon": 13.3636,
+   "odleglosc_km": 1678,
+   "czas_lotu_h": 2.6,
+   "ceny_ogol": 98,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 106.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 51.1,
+   "bezp_kradziez_ankieta": 15.7,
+   "bezp_napasc_ankieta": 3.2,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.57,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 49.8,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1552.3,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 6.4,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 1,
+   "aquaparki": 1,
+   "parki_znane": 0,
+   "parki_znane_nazwy": [],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 11.6,
+     "temp_max": 14.4,
+     "temp_min": 8.6,
+     "opad_suma": 83.1,
+     "dni_deszcz": 11.8
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 12,
+     "temp_max": 15.1,
+     "temp_min": 8.7,
+     "opad_suma": 83.3,
+     "dni_deszcz": 9.3
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 13.1,
+     "temp_max": 16.5,
+     "temp_min": 9.8,
+     "opad_suma": 93.9,
+     "dni_deszcz": 12.2
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 15.6,
+     "temp_max": 19,
+     "temp_min": 11.8,
+     "opad_suma": 38.3,
+     "dni_deszcz": 7.1
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 19,
+     "temp_max": 22.4,
+     "temp_min": 15,
+     "opad_suma": 60.5,
+     "dni_deszcz": 8.1
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 23.8,
+     "temp_max": 27.2,
+     "temp_min": 19.7,
+     "opad_suma": 20,
+     "dni_deszcz": 3.7
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 27,
+     "temp_max": 30.5,
+     "temp_min": 22.8,
+     "opad_suma": 9.3,
+     "dni_deszcz": 2.3
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 27.1,
+     "temp_max": 30.5,
+     "temp_min": 23.2,
+     "opad_suma": 28.4,
+     "dni_deszcz": 4.9
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 24,
+     "temp_max": 27.4,
+     "temp_min": 20.7,
+     "opad_suma": 65.9,
+     "dni_deszcz": 10.4
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 20.5,
+     "temp_max": 23.8,
+     "temp_min": 17.3,
+     "opad_suma": 96.3,
+     "dni_deszcz": 11.1
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 16.6,
+     "temp_max": 19.6,
+     "temp_min": 13.7,
+     "opad_suma": 111.5,
+     "dni_deszcz": 13.3
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 13.3,
+     "temp_max": 16.2,
+     "temp_min": 10.6,
+     "opad_suma": 83.5,
+     "dni_deszcz": 10.3
+    }
+   ]
+  },
+  {
+   "id": "neapol",
+   "nazwa": "Neapol",
+   "kraj": "Włochy",
+   "kod_iso": "IT",
+   "kod_eurostat": "IT",
+   "lat": 40.85216,
+   "lon": 14.26811,
+   "odleglosc_km": 1365,
+   "czas_lotu_h": 2.2,
+   "ceny_ogol": 98,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 106.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 42.6,
+   "bezp_kradziez_ankieta": 18.4,
+   "bezp_napasc_ankieta": 8.3,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.57,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 49.8,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1552.3,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 6.4,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 17,
+   "aquaparki": 18,
+   "parki_znane": 1,
+   "parki_znane_nazwy": [
+    "Edenlandia"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 9,
+     "temp_max": 12.7,
+     "temp_min": 5.3,
+     "opad_suma": 96.8,
+     "dni_deszcz": 11.8
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 10.1,
+     "temp_max": 14,
+     "temp_min": 6.2,
+     "opad_suma": 102.5,
+     "dni_deszcz": 10.9
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 11.5,
+     "temp_max": 15.5,
+     "temp_min": 7.4,
+     "opad_suma": 89.8,
+     "dni_deszcz": 13.2
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 14.1,
+     "temp_max": 18.4,
+     "temp_min": 9.7,
+     "opad_suma": 66.1,
+     "dni_deszcz": 9.2
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 18,
+     "temp_max": 22,
+     "temp_min": 13.7,
+     "opad_suma": 79.5,
+     "dni_deszcz": 11.9
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 22.9,
+     "temp_max": 27.2,
+     "temp_min": 18.1,
+     "opad_suma": 38.1,
+     "dni_deszcz": 6
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 26.2,
+     "temp_max": 30.6,
+     "temp_min": 21.4,
+     "opad_suma": 16.3,
+     "dni_deszcz": 3.4
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 26.2,
+     "temp_max": 30.8,
+     "temp_min": 21.6,
+     "opad_suma": 27.3,
+     "dni_deszcz": 6.2
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 22.4,
+     "temp_max": 26.7,
+     "temp_min": 18.3,
+     "opad_suma": 102.1,
+     "dni_deszcz": 9.6
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 18.2,
+     "temp_max": 22.3,
+     "temp_min": 14.4,
+     "opad_suma": 122.1,
+     "dni_deszcz": 11.6
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 14.3,
+     "temp_max": 17.9,
+     "temp_min": 10.9,
+     "opad_suma": 194.9,
+     "dni_deszcz": 15.2
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 10.7,
+     "temp_max": 14.5,
+     "temp_min": 7.1,
+     "opad_suma": 100.8,
+     "dni_deszcz": 10
+    }
+   ]
+  },
+  {
+   "id": "rzym",
+   "nazwa": "Rzym",
+   "kraj": "Włochy",
+   "kod_iso": "IT",
+   "kod_eurostat": "IT",
+   "lat": 41.89193,
+   "lon": 12.51133,
+   "odleglosc_km": 1316,
+   "czas_lotu_h": 2.1,
+   "ceny_ogol": 98,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 106.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 36.9,
+   "bezp_kradziez_ankieta": 13.7,
+   "bezp_napasc_ankieta": 5.6,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.57,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 49.8,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1552.3,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 6.4,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 32,
+   "aquaparki": 11,
+   "parki_znane": 3,
+   "parki_znane_nazwy": [
+    "MagicLand",
+    "Cinecittà World",
+    "LunEur Park"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 7.6,
+     "temp_max": 12.3,
+     "temp_min": 3.6,
+     "opad_suma": 66.4,
+     "dni_deszcz": 9.7
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 9.2,
+     "temp_max": 14.2,
+     "temp_min": 4.9,
+     "opad_suma": 73,
+     "dni_deszcz": 8.3
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 11,
+     "temp_max": 16.3,
+     "temp_min": 6.2,
+     "opad_suma": 88.8,
+     "dni_deszcz": 10.6
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 14,
+     "temp_max": 19.5,
+     "temp_min": 8.8,
+     "opad_suma": 59.7,
+     "dni_deszcz": 9.4
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 18,
+     "temp_max": 23.3,
+     "temp_min": 13,
+     "opad_suma": 77.2,
+     "dni_deszcz": 11.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 23.2,
+     "temp_max": 29.1,
+     "temp_min": 17.5,
+     "opad_suma": 34.3,
+     "dni_deszcz": 5.3
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 26.8,
+     "temp_max": 33,
+     "temp_min": 20.9,
+     "opad_suma": 16.3,
+     "dni_deszcz": 4
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 26.5,
+     "temp_max": 32.5,
+     "temp_min": 21,
+     "opad_suma": 30,
+     "dni_deszcz": 4.8
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 21.8,
+     "temp_max": 27.1,
+     "temp_min": 17.1,
+     "opad_suma": 89.7,
+     "dni_deszcz": 9.2
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 17.4,
+     "temp_max": 22.5,
+     "temp_min": 13.3,
+     "opad_suma": 105,
+     "dni_deszcz": 11.2
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 12.9,
+     "temp_max": 17.2,
+     "temp_min": 9.2,
+     "opad_suma": 140.3,
+     "dni_deszcz": 12.7
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 9,
+     "temp_max": 13.6,
+     "temp_min": 5.1,
+     "opad_suma": 94.2,
+     "dni_deszcz": 9.3
+    }
+   ]
+  },
+  {
+   "id": "werona",
+   "nazwa": "Werona",
+   "kraj": "Włochy",
+   "kod_iso": "IT",
+   "kod_eurostat": "IT",
+   "lat": 45.43854,
+   "lon": 10.9938,
+   "odleglosc_km": 1051,
+   "czas_lotu_h": 1.8,
+   "ceny_ogol": 98,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 106.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 63,
+   "bezp_kradziez_ankieta": 13.3,
+   "bezp_napasc_ankieta": 5.2,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.57,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 49.8,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1552.3,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 6.4,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 5,
+   "aquaparki": 33,
+   "parki_znane": 3,
+   "parki_znane_nazwy": [
+    "Caneva Aquapark",
+    "Gardaland",
+    "Movieland"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 3.6,
+     "temp_max": 7.9,
+     "temp_min": -0.1,
+     "opad_suma": 42.4,
+     "dni_deszcz": 5.7
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 6.4,
+     "temp_max": 10.8,
+     "temp_min": 2.4,
+     "opad_suma": 73.2,
+     "dni_deszcz": 8.1
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 9.6,
+     "temp_max": 14.6,
+     "temp_min": 4.6,
+     "opad_suma": 60,
+     "dni_deszcz": 8.6
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 13.7,
+     "temp_max": 18.6,
+     "temp_min": 8.4,
+     "opad_suma": 71.5,
+     "dni_deszcz": 9.6
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 17.7,
+     "temp_max": 22.2,
+     "temp_min": 13,
+     "opad_suma": 135.9,
+     "dni_deszcz": 15.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 23,
+     "temp_max": 27.7,
+     "temp_min": 17.8,
+     "opad_suma": 88.7,
+     "dni_deszcz": 11
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 25.9,
+     "temp_max": 30.7,
+     "temp_min": 20.5,
+     "opad_suma": 64.4,
+     "dni_deszcz": 10.4
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 25.2,
+     "temp_max": 30.2,
+     "temp_min": 20.1,
+     "opad_suma": 70.3,
+     "dni_deszcz": 9
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 20.2,
+     "temp_max": 24.9,
+     "temp_min": 15.6,
+     "opad_suma": 82.6,
+     "dni_deszcz": 8.3
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 15.2,
+     "temp_max": 19.5,
+     "temp_min": 11.2,
+     "opad_suma": 94.7,
+     "dni_deszcz": 8.7
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 9,
+     "temp_max": 12.9,
+     "temp_min": 5.4,
+     "opad_suma": 84.3,
+     "dni_deszcz": 9.2
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 4.6,
+     "temp_max": 8.6,
+     "temp_min": 1.3,
+     "opad_suma": 60.5,
+     "dni_deszcz": 6.7
+    }
+   ]
+  },
+  {
+   "id": "heraklion",
+   "nazwa": "Heraklion",
+   "kraj": "Grecja",
+   "kod_iso": "GR",
+   "kod_eurostat": "EL",
+   "lat": 35.32787,
+   "lon": 25.14341,
+   "odleglosc_km": 1908,
+   "czas_lotu_h": 2.9,
+   "ceny_ogol": 84.8,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 86.4,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 67.6,
+   "bezp_kradziez_ankieta": 22.6,
+   "bezp_napasc_ankieta": 6.8,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.78,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 27.9,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 606.6,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 20.9,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 8,
+   "aquaparki": 17,
+   "parki_znane": 0,
+   "parki_znane_nazwy": [],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 11.4,
+     "temp_max": 14.9,
+     "temp_min": 8.2,
+     "opad_suma": 86.2,
+     "dni_deszcz": 13
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 12.1,
+     "temp_max": 15.9,
+     "temp_min": 8.7,
+     "opad_suma": 86.7,
+     "dni_deszcz": 10.1
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 13.4,
+     "temp_max": 17.5,
+     "temp_min": 9.6,
+     "opad_suma": 74.7,
+     "dni_deszcz": 11
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 16.8,
+     "temp_max": 21.4,
+     "temp_min": 12.4,
+     "opad_suma": 32.1,
+     "dni_deszcz": 4.7
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 20.5,
+     "temp_max": 25.1,
+     "temp_min": 16,
+     "opad_suma": 29.2,
+     "dni_deszcz": 6.3
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 24.6,
+     "temp_max": 28.9,
+     "temp_min": 20.4,
+     "opad_suma": 17,
+     "dni_deszcz": 2.8
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 27,
+     "temp_max": 31,
+     "temp_min": 23.3,
+     "opad_suma": 5.1,
+     "dni_deszcz": 1.5
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 27,
+     "temp_max": 30.9,
+     "temp_min": 23.5,
+     "opad_suma": 13.7,
+     "dni_deszcz": 1.8
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 24.2,
+     "temp_max": 28.3,
+     "temp_min": 20.7,
+     "opad_suma": 24.8,
+     "dni_deszcz": 5
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 20.3,
+     "temp_max": 24.2,
+     "temp_min": 17.1,
+     "opad_suma": 36.6,
+     "dni_deszcz": 5.4
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 16.9,
+     "temp_max": 20.7,
+     "temp_min": 13.8,
+     "opad_suma": 57.7,
+     "dni_deszcz": 8.9
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 13.2,
+     "temp_max": 16.7,
+     "temp_min": 10.3,
+     "opad_suma": 83.3,
+     "dni_deszcz": 11.9
+    }
+   ]
+  },
+  {
+   "id": "ateny",
+   "nazwa": "Ateny",
+   "kraj": "Grecja",
+   "kod_iso": "GR",
+   "kod_eurostat": "EL",
+   "lat": 37.98376,
+   "lon": 23.72784,
+   "odleglosc_km": 1598,
+   "czas_lotu_h": 2.5,
+   "ceny_ogol": 84.8,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 86.4,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 40,
+   "bezp_kradziez_ankieta": 30.8,
+   "bezp_napasc_ankieta": 18.2,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.78,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 27.9,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 606.6,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 20.9,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 18,
+   "aquaparki": 9,
+   "parki_znane": 0,
+   "parki_znane_nazwy": [],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 8.9,
+     "temp_max": 12.4,
+     "temp_min": 5.4,
+     "opad_suma": 71.5,
+     "dni_deszcz": 8.2
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 10.3,
+     "temp_max": 14,
+     "temp_min": 6.6,
+     "opad_suma": 50,
+     "dni_deszcz": 7.1
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 12,
+     "temp_max": 16,
+     "temp_min": 8,
+     "opad_suma": 52.2,
+     "dni_deszcz": 7.1
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 16,
+     "temp_max": 20.7,
+     "temp_min": 11.4,
+     "opad_suma": 26.9,
+     "dni_deszcz": 5.1
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 20.6,
+     "temp_max": 25.3,
+     "temp_min": 16,
+     "opad_suma": 30,
+     "dni_deszcz": 5.1
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 25.4,
+     "temp_max": 30.2,
+     "temp_min": 20.5,
+     "opad_suma": 31,
+     "dni_deszcz": 5.6
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 28.7,
+     "temp_max": 33.7,
+     "temp_min": 23.3,
+     "opad_suma": 9.8,
+     "dni_deszcz": 2
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 28.2,
+     "temp_max": 33.2,
+     "temp_min": 23.1,
+     "opad_suma": 11.8,
+     "dni_deszcz": 2.4
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 24.1,
+     "temp_max": 28.8,
+     "temp_min": 19.7,
+     "opad_suma": 29.9,
+     "dni_deszcz": 3.3
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 19.2,
+     "temp_max": 23.6,
+     "temp_min": 15.2,
+     "opad_suma": 27.6,
+     "dni_deszcz": 3.2
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 15,
+     "temp_max": 18.9,
+     "temp_min": 11.3,
+     "opad_suma": 64.8,
+     "dni_deszcz": 7.4
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 10.9,
+     "temp_max": 14.3,
+     "temp_min": 7.6,
+     "opad_suma": 86.4,
+     "dni_deszcz": 8.3
+    }
+   ]
+  },
+  {
+   "id": "valletta",
+   "nazwa": "Valletta",
+   "kraj": "Malta",
+   "kod_iso": "MT",
+   "kod_eurostat": "MT",
+   "lat": 35.89968,
+   "lon": 14.5148,
+   "odleglosc_km": 1887,
+   "czas_lotu_h": 2.9,
+   "ceny_ogol": 92.9,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 88.7,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 75.3,
+   "bezp_kradziez_ankieta": 7.2,
+   "bezp_napasc_ankieta": 1.3,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.89,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 43.7,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 751.6,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 7.4,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 3,
+   "aquaparki": 2,
+   "parki_znane": 2,
+   "parki_znane_nazwy": [
+    "Playmobil Fun Park",
+    "Popeye Village"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 13.4,
+     "temp_max": 15.2,
+     "temp_min": 11.3,
+     "opad_suma": 35.8,
+     "dni_deszcz": 8.1
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 13.5,
+     "temp_max": 15.5,
+     "temp_min": 11.3,
+     "opad_suma": 45.5,
+     "dni_deszcz": 5.8
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 14.4,
+     "temp_max": 16.5,
+     "temp_min": 12.3,
+     "opad_suma": 33.4,
+     "dni_deszcz": 6.5
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 16.2,
+     "temp_max": 18.5,
+     "temp_min": 14.1,
+     "opad_suma": 13.5,
+     "dni_deszcz": 3.2
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 19.4,
+     "temp_max": 21.9,
+     "temp_min": 17,
+     "opad_suma": 14.3,
+     "dni_deszcz": 3
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 23.9,
+     "temp_max": 26.8,
+     "temp_min": 21.2,
+     "opad_suma": 2.9,
+     "dni_deszcz": 0.9
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 27,
+     "temp_max": 30,
+     "temp_min": 24.1,
+     "opad_suma": 1,
+     "dni_deszcz": 0.3
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 27.5,
+     "temp_max": 30.1,
+     "temp_min": 25.1,
+     "opad_suma": 5.3,
+     "dni_deszcz": 1.4
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 25.3,
+     "temp_max": 27.5,
+     "temp_min": 23.2,
+     "opad_suma": 31.6,
+     "dni_deszcz": 4.5
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 22.2,
+     "temp_max": 24.1,
+     "temp_min": 20.1,
+     "opad_suma": 54.2,
+     "dni_deszcz": 7
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 18.7,
+     "temp_max": 20.6,
+     "temp_min": 16.8,
+     "opad_suma": 75.1,
+     "dni_deszcz": 10.9
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 15.4,
+     "temp_max": 17,
+     "temp_min": 13.5,
+     "opad_suma": 37.3,
+     "dni_deszcz": 7.7
+    }
+   ]
+  },
+  {
+   "id": "nikozja",
+   "nazwa": "Nikozja",
+   "kraj": "Cypr",
+   "kod_iso": "CY",
+   "kod_eurostat": "CY",
+   "lat": 35.17284,
+   "lon": 33.35397,
+   "odleglosc_km": 2134,
+   "czas_lotu_h": 3.2,
+   "ceny_ogol": 90,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 89,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 67.6,
+   "bezp_kradziez_ankieta": 8.2,
+   "bezp_napasc_ankieta": 5.8,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.93,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 9.6,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 65.4,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 9.6,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 4,
+   "aquaparki": 3,
+   "parki_znane": 0,
+   "parki_znane_nazwy": [],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 10.6,
+     "temp_max": 15.4,
+     "temp_min": 6.6,
+     "opad_suma": 51.4,
+     "dni_deszcz": 8.7
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 11.5,
+     "temp_max": 16.8,
+     "temp_min": 7.1,
+     "opad_suma": 37.1,
+     "dni_deszcz": 6.2
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 13.9,
+     "temp_max": 19.7,
+     "temp_min": 9,
+     "opad_suma": 37.8,
+     "dni_deszcz": 7.1
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 18.2,
+     "temp_max": 25.2,
+     "temp_min": 12.3,
+     "opad_suma": 27.6,
+     "dni_deszcz": 5.3
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 22.9,
+     "temp_max": 30,
+     "temp_min": 16.7,
+     "opad_suma": 21,
+     "dni_deszcz": 4.6
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 26.8,
+     "temp_max": 33.8,
+     "temp_min": 20.6,
+     "opad_suma": 12.7,
+     "dni_deszcz": 3.3
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 30.4,
+     "temp_max": 37.7,
+     "temp_min": 23.9,
+     "opad_suma": 2.4,
+     "dni_deszcz": 0.8
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 29.7,
+     "temp_max": 37.2,
+     "temp_min": 23.5,
+     "opad_suma": 4.1,
+     "dni_deszcz": 1.9
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 26.8,
+     "temp_max": 33.9,
+     "temp_min": 21.1,
+     "opad_suma": 8.6,
+     "dni_deszcz": 2.5
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 22.3,
+     "temp_max": 28.6,
+     "temp_min": 17.2,
+     "opad_suma": 17.9,
+     "dni_deszcz": 3.5
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 17,
+     "temp_max": 22.6,
+     "temp_min": 12.7,
+     "opad_suma": 27.2,
+     "dni_deszcz": 5.3
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 12.7,
+     "temp_max": 17.7,
+     "temp_min": 8.7,
+     "opad_suma": 46.2,
+     "dni_deszcz": 7.8
+    }
+   ]
+  },
+  {
+   "id": "burgas",
+   "nazwa": "Burgas",
+   "kraj": "Bułgaria",
+   "kod_iso": "BG",
+   "kod_eurostat": "BG",
+   "lat": 42.50651,
+   "lon": 27.46886,
+   "odleglosc_km": 1184,
+   "czas_lotu_h": 2,
+   "ceny_ogol": 63.2,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 53.2,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 65.2,
+   "bezp_kradziez_ankieta": 18.8,
+   "bezp_napasc_ankieta": 7.3,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 1.23,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 14.2,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 381.8,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 15.6,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 8,
+   "aquaparki": 14,
+   "parki_znane": 0,
+   "parki_znane_nazwy": [],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 3.6,
+     "temp_max": 7.9,
+     "temp_min": 0.1,
+     "opad_suma": 68.4,
+     "dni_deszcz": 8.4
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 6,
+     "temp_max": 10.6,
+     "temp_min": 2.1,
+     "opad_suma": 49.2,
+     "dni_deszcz": 6.7
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 8,
+     "temp_max": 12.7,
+     "temp_min": 3.7,
+     "opad_suma": 50.3,
+     "dni_deszcz": 9.1
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 12.1,
+     "temp_max": 17.3,
+     "temp_min": 7.4,
+     "opad_suma": 54.4,
+     "dni_deszcz": 9
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 16.9,
+     "temp_max": 21.4,
+     "temp_min": 12.4,
+     "opad_suma": 63.1,
+     "dni_deszcz": 10.5
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 21.9,
+     "temp_max": 26.3,
+     "temp_min": 17.4,
+     "opad_suma": 66.9,
+     "dni_deszcz": 11.1
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 24.4,
+     "temp_max": 29.2,
+     "temp_min": 19.6,
+     "opad_suma": 40.9,
+     "dni_deszcz": 6.5
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 24.8,
+     "temp_max": 29.7,
+     "temp_min": 20.3,
+     "opad_suma": 28.9,
+     "dni_deszcz": 4.6
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 20.7,
+     "temp_max": 25.6,
+     "temp_min": 16.4,
+     "opad_suma": 36.8,
+     "dni_deszcz": 5.8
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 15.1,
+     "temp_max": 19.7,
+     "temp_min": 11.1,
+     "opad_suma": 57.2,
+     "dni_deszcz": 5.8
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 10.5,
+     "temp_max": 14.6,
+     "temp_min": 6.8,
+     "opad_suma": 63.1,
+     "dni_deszcz": 8.4
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 5.9,
+     "temp_max": 9.8,
+     "temp_min": 2.5,
+     "opad_suma": 60.8,
+     "dni_deszcz": 8.1
+    }
+   ]
+  },
+  {
+   "id": "marsylia",
+   "nazwa": "Marsylia",
+   "kraj": "Francja",
+   "kod_iso": "FR",
+   "kod_eurostat": "FR",
+   "lat": 43.29695,
+   "lon": 5.38107,
+   "odleglosc_km": 1528,
+   "czas_lotu_h": 2.4,
+   "ceny_ogol": 111.8,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 110,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 42.3,
+   "bezp_kradziez_ankieta": 23,
+   "bezp_napasc_ankieta": 10.7,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 1.28,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 82.8,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1911.5,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 14.7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 12,
+   "aquaparki": 9,
+   "parki_znane": 2,
+   "parki_znane_nazwy": [
+    "OK Corral",
+    "Rocher Mistral"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 8.5,
+     "temp_max": 11.6,
+     "temp_min": 5.5,
+     "opad_suma": 40.4,
+     "dni_deszcz": 6
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 9.5,
+     "temp_max": 12.9,
+     "temp_min": 6.2,
+     "opad_suma": 47.6,
+     "dni_deszcz": 6.8
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 11.3,
+     "temp_max": 14.9,
+     "temp_min": 7.8,
+     "opad_suma": 46.7,
+     "dni_deszcz": 6
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 13.8,
+     "temp_max": 17.3,
+     "temp_min": 10,
+     "opad_suma": 54.4,
+     "dni_deszcz": 7
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 17.3,
+     "temp_max": 20.7,
+     "temp_min": 13.6,
+     "opad_suma": 47.4,
+     "dni_deszcz": 6.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 22,
+     "temp_max": 25.5,
+     "temp_min": 18.3,
+     "opad_suma": 24.5,
+     "dni_deszcz": 4.8
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 24.8,
+     "temp_max": 28.7,
+     "temp_min": 20.8,
+     "opad_suma": 5.9,
+     "dni_deszcz": 1.1
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 24.4,
+     "temp_max": 28.4,
+     "temp_min": 20.4,
+     "opad_suma": 24.9,
+     "dni_deszcz": 2.6
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 21,
+     "temp_max": 24.6,
+     "temp_min": 17.4,
+     "opad_suma": 54.8,
+     "dni_deszcz": 5.2
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 17.3,
+     "temp_max": 20.6,
+     "temp_min": 14,
+     "opad_suma": 88.4,
+     "dni_deszcz": 8.5
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 12.7,
+     "temp_max": 15.7,
+     "temp_min": 9.8,
+     "opad_suma": 82.5,
+     "dni_deszcz": 9.3
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 9.9,
+     "temp_max": 13.1,
+     "temp_min": 6.9,
+     "opad_suma": 50.2,
+     "dni_deszcz": 6.6
+    }
+   ]
+  },
+  {
+   "id": "paryz",
+   "nazwa": "Paryż",
+   "kraj": "Francja",
+   "kod_iso": "FR",
+   "kod_eurostat": "FR",
+   "lat": 48.85341,
+   "lon": 2.3488,
+   "odleglosc_km": 1367,
+   "czas_lotu_h": 2.2,
+   "ceny_ogol": 111.8,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 110,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 64.8,
+   "bezp_kradziez_ankieta": 21.5,
+   "bezp_napasc_ankieta": 11,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 1.28,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 82.8,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1911.5,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 14.7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 34,
+   "aquaparki": 22,
+   "parki_znane": 8,
+   "parki_znane_nazwy": [
+    "Jardin d'Acclimatation",
+    "Parc Astérix",
+    "France Miniature",
+    "La Mer de Sable",
+    "Winnoland",
+    "Disneyland Paris",
+    "Disney Adventure World",
+    "Parc Disneyland"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 4.7,
+     "temp_max": 7.4,
+     "temp_min": 2,
+     "opad_suma": 63.7,
+     "dni_deszcz": 12.4
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 6,
+     "temp_max": 9.6,
+     "temp_min": 2.6,
+     "opad_suma": 52.8,
+     "dni_deszcz": 10.9
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 8.1,
+     "temp_max": 12.4,
+     "temp_min": 4.1,
+     "opad_suma": 70,
+     "dni_deszcz": 12.9
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 10.8,
+     "temp_max": 15.7,
+     "temp_min": 5.8,
+     "opad_suma": 51.1,
+     "dni_deszcz": 10.1
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 14.5,
+     "temp_max": 19.2,
+     "temp_min": 9.6,
+     "opad_suma": 79.1,
+     "dni_deszcz": 12.9
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 18.7,
+     "temp_max": 23.5,
+     "temp_min": 13.6,
+     "opad_suma": 71.8,
+     "dni_deszcz": 11.7
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 20.7,
+     "temp_max": 25.6,
+     "temp_min": 15.5,
+     "opad_suma": 45.7,
+     "dni_deszcz": 8.7
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 20.5,
+     "temp_max": 25.5,
+     "temp_min": 15.4,
+     "opad_suma": 67.7,
+     "dni_deszcz": 10.1
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 17.1,
+     "temp_max": 21.8,
+     "temp_min": 12.6,
+     "opad_suma": 59.6,
+     "dni_deszcz": 9.4
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 13.2,
+     "temp_max": 17.1,
+     "temp_min": 9.6,
+     "opad_suma": 71,
+     "dni_deszcz": 12.3
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 8.5,
+     "temp_max": 11.4,
+     "temp_min": 5.6,
+     "opad_suma": 66.1,
+     "dni_deszcz": 12.8
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 6.3,
+     "temp_max": 8.9,
+     "temp_min": 3.7,
+     "opad_suma": 75,
+     "dni_deszcz": 12.8
+    }
+   ]
+  },
+  {
+   "id": "bordeaux",
+   "nazwa": "Bordeaux",
+   "kraj": "Francja",
+   "kod_iso": "FR",
+   "kod_eurostat": "FR",
+   "lat": 44.84124,
+   "lon": -0.58046,
+   "odleglosc_km": 1780,
+   "czas_lotu_h": 2.7,
+   "ceny_ogol": 111.8,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 110,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 65.1,
+   "bezp_kradziez_ankieta": 21.7,
+   "bezp_napasc_ankieta": 11.5,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 1.28,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 82.8,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1911.5,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 14.7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 10,
+   "aquaparki": 10,
+   "parki_znane": 2,
+   "parki_znane_nazwy": [
+    "La Coccinelle",
+    "Kid Park"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 6.6,
+     "temp_max": 10.2,
+     "temp_min": 3.4,
+     "opad_suma": 87,
+     "dni_deszcz": 12.5
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 8.1,
+     "temp_max": 12.6,
+     "temp_min": 4.2,
+     "opad_suma": 72.4,
+     "dni_deszcz": 10.2
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 10.2,
+     "temp_max": 14.9,
+     "temp_min": 6.1,
+     "opad_suma": 79.9,
+     "dni_deszcz": 13.3
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 12.9,
+     "temp_max": 18,
+     "temp_min": 8.1,
+     "opad_suma": 66.2,
+     "dni_deszcz": 11.2
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 16.2,
+     "temp_max": 21,
+     "temp_min": 11.3,
+     "opad_suma": 85.6,
+     "dni_deszcz": 12.4
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 20,
+     "temp_max": 25,
+     "temp_min": 15.2,
+     "opad_suma": 116.8,
+     "dni_deszcz": 12.1
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 22,
+     "temp_max": 27.4,
+     "temp_min": 16.8,
+     "opad_suma": 39.7,
+     "dni_deszcz": 7.1
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 22.1,
+     "temp_max": 27.8,
+     "temp_min": 16.8,
+     "opad_suma": 47.9,
+     "dni_deszcz": 8.1
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 19.2,
+     "temp_max": 24.5,
+     "temp_min": 14.4,
+     "opad_suma": 60.2,
+     "dni_deszcz": 9.9
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 15.3,
+     "temp_max": 20.2,
+     "temp_min": 11.3,
+     "opad_suma": 87.4,
+     "dni_deszcz": 11.2
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 10.6,
+     "temp_max": 14.5,
+     "temp_min": 7.2,
+     "opad_suma": 90.7,
+     "dni_deszcz": 12.8
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 8.3,
+     "temp_max": 11.9,
+     "temp_min": 5.1,
+     "opad_suma": 92.5,
+     "dni_deszcz": 12.5
+    }
+   ]
+  },
+  {
+   "id": "zagrzeb",
+   "nazwa": "Zagrzeb",
+   "kraj": "Chorwacja",
+   "kod_iso": "HR",
+   "kod_eurostat": "HR",
+   "lat": 45.81444,
+   "lon": 15.97798,
+   "odleglosc_km": 802,
+   "czas_lotu_h": 1.5,
+   "ceny_ogol": 77.4,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 95.4,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 78.7,
+   "bezp_kradziez_ankieta": 15.8,
+   "bezp_napasc_ankieta": 3.4,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 1.01,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 19.6,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 300.9,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 1.4,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 0,
+   "aquaparki": 14,
+   "parki_znane": 0,
+   "parki_znane_nazwy": [],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 1.7,
+     "temp_max": 5.6,
+     "temp_min": -1.8,
+     "opad_suma": 62.7,
+     "dni_deszcz": 10
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 4.5,
+     "temp_max": 9.3,
+     "temp_min": 0.3,
+     "opad_suma": 63.6,
+     "dni_deszcz": 8.3
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 7.4,
+     "temp_max": 12.8,
+     "temp_min": 2.3,
+     "opad_suma": 55.9,
+     "dni_deszcz": 8.9
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 11.8,
+     "temp_max": 17.2,
+     "temp_min": 6.3,
+     "opad_suma": 61.9,
+     "dni_deszcz": 9.3
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 16.1,
+     "temp_max": 20.9,
+     "temp_min": 11.3,
+     "opad_suma": 116.6,
+     "dni_deszcz": 14.9
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 21.5,
+     "temp_max": 26.5,
+     "temp_min": 16.2,
+     "opad_suma": 82.1,
+     "dni_deszcz": 10.7
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 23.6,
+     "temp_max": 28.7,
+     "temp_min": 18.3,
+     "opad_suma": 80.9,
+     "dni_deszcz": 9.4
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 23.2,
+     "temp_max": 28.3,
+     "temp_min": 18,
+     "opad_suma": 76.3,
+     "dni_deszcz": 9.2
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 17.9,
+     "temp_max": 22.8,
+     "temp_min": 13.4,
+     "opad_suma": 95.2,
+     "dni_deszcz": 9.5
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 12.9,
+     "temp_max": 17.4,
+     "temp_min": 8.8,
+     "opad_suma": 87.3,
+     "dni_deszcz": 8.9
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 7.2,
+     "temp_max": 10.8,
+     "temp_min": 3.9,
+     "opad_suma": 87,
+     "dni_deszcz": 9.1
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 3.1,
+     "temp_max": 6.6,
+     "temp_min": 0.1,
+     "opad_suma": 62.4,
+     "dni_deszcz": 9.1
+    }
+   ]
+  },
+  {
+   "id": "lublana",
+   "nazwa": "Lublana",
+   "kraj": "Słowenia",
+   "kod_iso": "SI",
+   "kod_eurostat": "SI",
+   "lat": 46.05108,
+   "lon": 14.50513,
+   "odleglosc_km": 834,
+   "czas_lotu_h": 1.5,
+   "ceny_ogol": 90.2,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 90.1,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 85.2,
+   "bezp_kradziez_ankieta": 16.1,
+   "bezp_napasc_ankieta": 6.3,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.71,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 14.1,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1226.8,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 6.8,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 1,
+   "aquaparki": 9,
+   "parki_znane": 0,
+   "parki_znane_nazwy": [],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 0.5,
+     "temp_max": 5.3,
+     "temp_min": -3.4,
+     "opad_suma": 81.2,
+     "dni_deszcz": 8.6
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 2.9,
+     "temp_max": 8.2,
+     "temp_min": -1.6,
+     "opad_suma": 87,
+     "dni_deszcz": 9.1
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 6,
+     "temp_max": 12,
+     "temp_min": 0.7,
+     "opad_suma": 72.3,
+     "dni_deszcz": 10.3
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 10.2,
+     "temp_max": 16.2,
+     "temp_min": 4.4,
+     "opad_suma": 82,
+     "dni_deszcz": 8.8
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 14.5,
+     "temp_max": 19.6,
+     "temp_min": 9.3,
+     "opad_suma": 142.5,
+     "dni_deszcz": 16.1
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 19.8,
+     "temp_max": 25.4,
+     "temp_min": 14.1,
+     "opad_suma": 89,
+     "dni_deszcz": 12.2
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 22,
+     "temp_max": 27.8,
+     "temp_min": 16.2,
+     "opad_suma": 91,
+     "dni_deszcz": 11.3
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 21.5,
+     "temp_max": 27.4,
+     "temp_min": 15.9,
+     "opad_suma": 92.1,
+     "dni_deszcz": 9.5
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 16.4,
+     "temp_max": 21.6,
+     "temp_min": 11.5,
+     "opad_suma": 144.5,
+     "dni_deszcz": 11.7
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 11.7,
+     "temp_max": 16.8,
+     "temp_min": 7.2,
+     "opad_suma": 119.5,
+     "dni_deszcz": 10.5
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 6.2,
+     "temp_max": 10.3,
+     "temp_min": 2.7,
+     "opad_suma": 130.7,
+     "dni_deszcz": 10.5
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 1.8,
+     "temp_max": 6,
+     "temp_min": -1.6,
+     "opad_suma": 96.2,
+     "dni_deszcz": 8.7
+    }
+   ]
+  },
+  {
+   "id": "wieden",
+   "nazwa": "Wiedeń",
+   "kraj": "Austria",
+   "kod_iso": "AT",
+   "kod_eurostat": "AT",
+   "lat": 48.20849,
+   "lon": 16.37208,
+   "odleglosc_km": 556,
+   "czas_lotu_h": 1.2,
+   "ceny_ogol": 112.8,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 110,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 76.8,
+   "bezp_kradziez_ankieta": 17.3,
+   "bezp_napasc_ankieta": 11.5,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.85,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 32.6,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1180,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": 9,
+   "aquaparki": 86,
+   "parki_znane": 4,
+   "parki_znane_nazwy": [
+    "Familypark",
+    "Wurstelprater",
+    "Fossilienwelt Weinviertel",
+    "Böhmischer Prater"
+   ],
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 1.3,
+     "temp_max": 4.3,
+     "temp_min": -1.7,
+     "opad_suma": 40.6,
+     "dni_deszcz": 10.1
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 3.9,
+     "temp_max": 7.9,
+     "temp_min": 0.4,
+     "opad_suma": 36.2,
+     "dni_deszcz": 8.6
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 6.6,
+     "temp_max": 11.4,
+     "temp_min": 1.9,
+     "opad_suma": 31.6,
+     "dni_deszcz": 6.8
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 10.9,
+     "temp_max": 15.8,
+     "temp_min": 5.8,
+     "opad_suma": 50.3,
+     "dni_deszcz": 9.5
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 15.3,
+     "temp_max": 19.8,
+     "temp_min": 10.5,
+     "opad_suma": 77.8,
+     "dni_deszcz": 13.1
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 20.7,
+     "temp_max": 25.6,
+     "temp_min": 15.5,
+     "opad_suma": 69.4,
+     "dni_deszcz": 11.3
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 22.6,
+     "temp_max": 27.5,
+     "temp_min": 17.4,
+     "opad_suma": 60.2,
+     "dni_deszcz": 9.6
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 22.3,
+     "temp_max": 27.3,
+     "temp_min": 17.2,
+     "opad_suma": 61.3,
+     "dni_deszcz": 9.2
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 17.1,
+     "temp_max": 21.8,
+     "temp_min": 12.7,
+     "opad_suma": 84.3,
+     "dni_deszcz": 9.3
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 11.9,
+     "temp_max": 16,
+     "temp_min": 8.2,
+     "opad_suma": 56.2,
+     "dni_deszcz": 9.7
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 6.3,
+     "temp_max": 9.5,
+     "temp_min": 3.2,
+     "opad_suma": 44.3,
+     "dni_deszcz": 8.3
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 2.7,
+     "temp_max": 5.6,
+     "temp_min": -0.1,
+     "opad_suma": 45.9,
+     "dni_deszcz": 9.8
+    }
+   ]
+  },
+  {
+   "id": "praga",
+   "nazwa": "Praga",
+   "kraj": "Czechy",
+   "kod_iso": "CZ",
+   "kod_eurostat": "CZ",
+   "lat": 50.08804,
+   "lon": 14.42076,
+   "odleglosc_km": 517,
+   "czas_lotu_h": 1.1,
+   "ceny_ogol": 89.8,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 74.1,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 60.7,
+   "bezp_kradziez_ankieta": 20.5,
+   "bezp_napasc_ankieta": 8.3,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.63,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 12.7,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 296,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 6.6,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 1.3,
+     "temp_max": 4.2,
+     "temp_min": -1.5,
+     "opad_suma": 40.4,
+     "dni_deszcz": 11.5
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 2.9,
+     "temp_max": 6.9,
+     "temp_min": -0.7,
+     "opad_suma": 40.6,
+     "dni_deszcz": 10
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 5.7,
+     "temp_max": 10.5,
+     "temp_min": 1.2,
+     "opad_suma": 37.2,
+     "dni_deszcz": 10.1
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 9.9,
+     "temp_max": 15.1,
+     "temp_min": 4.5,
+     "opad_suma": 39.8,
+     "dni_deszcz": 9.4
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 14.8,
+     "temp_max": 19.8,
+     "temp_min": 9.4,
+     "opad_suma": 66.5,
+     "dni_deszcz": 11.7
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 19.9,
+     "temp_max": 25,
+     "temp_min": 14.4,
+     "opad_suma": 75.1,
+     "dni_deszcz": 11.5
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 21.3,
+     "temp_max": 26.5,
+     "temp_min": 15.9,
+     "opad_suma": 60.8,
+     "dni_deszcz": 11.1
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 21.2,
+     "temp_max": 26.3,
+     "temp_min": 15.9,
+     "opad_suma": 81,
+     "dni_deszcz": 10.5
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 16.4,
+     "temp_max": 21.4,
+     "temp_min": 11.6,
+     "opad_suma": 56.4,
+     "dni_deszcz": 8.3
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 11.3,
+     "temp_max": 15.6,
+     "temp_min": 7.4,
+     "opad_suma": 52.6,
+     "dni_deszcz": 10.6
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 5.5,
+     "temp_max": 8.8,
+     "temp_min": 2.6,
+     "opad_suma": 44.1,
+     "dni_deszcz": 9.7
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 3,
+     "temp_max": 5.6,
+     "temp_min": 0.3,
+     "opad_suma": 45.5,
+     "dni_deszcz": 10.4
+    }
+   ]
+  },
+  {
+   "id": "budapeszt",
+   "nazwa": "Budapeszt",
+   "kraj": "Węgry",
+   "kod_iso": "HU",
+   "kod_eurostat": "HU",
+   "lat": 47.49835,
+   "lon": 19.04045,
+   "odleglosc_km": 545,
+   "czas_lotu_h": 1.2,
+   "ceny_ogol": 78.5,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 71.8,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 58.1,
+   "bezp_kradziez_ankieta": 15.9,
+   "bezp_napasc_ankieta": 4.6,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.69,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 6.9,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 629.6,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 6.1,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 0.7,
+     "temp_max": 4.2,
+     "temp_min": -2.3,
+     "opad_suma": 42,
+     "dni_deszcz": 9.4
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 3.8,
+     "temp_max": 8.1,
+     "temp_min": 0,
+     "opad_suma": 41.9,
+     "dni_deszcz": 8.8
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 6.8,
+     "temp_max": 12.1,
+     "temp_min": 1.9,
+     "opad_suma": 41.1,
+     "dni_deszcz": 7.6
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 11.7,
+     "temp_max": 17,
+     "temp_min": 6.2,
+     "opad_suma": 45.2,
+     "dni_deszcz": 8.5
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 16.4,
+     "temp_max": 21.3,
+     "temp_min": 11.3,
+     "opad_suma": 79.3,
+     "dni_deszcz": 12.3
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 21.6,
+     "temp_max": 26.4,
+     "temp_min": 16.3,
+     "opad_suma": 72.3,
+     "dni_deszcz": 11.4
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 23.5,
+     "temp_max": 28.5,
+     "temp_min": 18,
+     "opad_suma": 65.9,
+     "dni_deszcz": 8.9
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 23.3,
+     "temp_max": 28.5,
+     "temp_min": 17.9,
+     "opad_suma": 56.5,
+     "dni_deszcz": 8
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 17.8,
+     "temp_max": 22.8,
+     "temp_min": 13.1,
+     "opad_suma": 67.6,
+     "dni_deszcz": 7.9
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 12,
+     "temp_max": 16.7,
+     "temp_min": 7.9,
+     "opad_suma": 57.2,
+     "dni_deszcz": 8
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 6.2,
+     "temp_max": 9.7,
+     "temp_min": 3,
+     "opad_suma": 56.5,
+     "dni_deszcz": 9.3
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 2.2,
+     "temp_max": 5.2,
+     "temp_min": -0.5,
+     "opad_suma": 51,
+     "dni_deszcz": 8.6
+    }
+   ]
+  },
+  {
+   "id": "krakow",
+   "nazwa": "Kraków",
+   "kraj": "Polska",
+   "kod_iso": "PL",
+   "kod_eurostat": "PL",
+   "lat": 50.06143,
+   "lon": 19.93658,
+   "odleglosc_km": 252,
+   "czas_lotu_h": 0.8,
+   "ceny_ogol": 74.5,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 91.7,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 77.1,
+   "bezp_kradziez_ankieta": 11.1,
+   "bezp_napasc_ankieta": 3.9,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.69,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 11.6,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 249.2,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 2.8,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": -0.2,
+     "temp_max": 2.7,
+     "temp_min": -3.3,
+     "opad_suma": 51,
+     "dni_deszcz": 12.1
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 2.1,
+     "temp_max": 5.9,
+     "temp_min": -1.5,
+     "opad_suma": 58.6,
+     "dni_deszcz": 12.6
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 4.8,
+     "temp_max": 9.7,
+     "temp_min": 0.1,
+     "opad_suma": 44.1,
+     "dni_deszcz": 11.7
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 9.3,
+     "temp_max": 14.3,
+     "temp_min": 4,
+     "opad_suma": 64.8,
+     "dni_deszcz": 12.5
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 14.1,
+     "temp_max": 18.9,
+     "temp_min": 8.8,
+     "opad_suma": 89,
+     "dni_deszcz": 13.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 19.1,
+     "temp_max": 23.8,
+     "temp_min": 13.9,
+     "opad_suma": 68.1,
+     "dni_deszcz": 11.1
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 20.4,
+     "temp_max": 25,
+     "temp_min": 15.4,
+     "opad_suma": 107.5,
+     "dni_deszcz": 14.3
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 20.5,
+     "temp_max": 25.4,
+     "temp_min": 15.5,
+     "opad_suma": 99.8,
+     "dni_deszcz": 11.9
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 15.7,
+     "temp_max": 20.3,
+     "temp_min": 11.2,
+     "opad_suma": 107.3,
+     "dni_deszcz": 11.4
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 10.4,
+     "temp_max": 14.8,
+     "temp_min": 6.3,
+     "opad_suma": 69,
+     "dni_deszcz": 10.3
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 5.1,
+     "temp_max": 8.5,
+     "temp_min": 2,
+     "opad_suma": 49.5,
+     "dni_deszcz": 10.5
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 1.8,
+     "temp_max": 4.4,
+     "temp_min": -1.1,
+     "opad_suma": 53.2,
+     "dni_deszcz": 12.6
+    }
+   ]
+  },
+  {
+   "id": "gdansk",
+   "nazwa": "Gdańsk",
+   "kraj": "Polska",
+   "kod_iso": "PL",
+   "kod_eurostat": "PL",
+   "lat": 54.35227,
+   "lon": 18.64912,
+   "odleglosc_km": 283,
+   "czas_lotu_h": 0.9,
+   "ceny_ogol": 74.5,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 91.7,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 79,
+   "bezp_kradziez_ankieta": 13.4,
+   "bezp_napasc_ankieta": 7.9,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.69,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 11.6,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 249.2,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 2.8,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 0.9,
+     "temp_max": 2.8,
+     "temp_min": -1.2,
+     "opad_suma": 49.4,
+     "dni_deszcz": 13.5
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 1.8,
+     "temp_max": 4.4,
+     "temp_min": -0.8,
+     "opad_suma": 42,
+     "dni_deszcz": 10.7
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 4,
+     "temp_max": 7.6,
+     "temp_min": 0.5,
+     "opad_suma": 36.8,
+     "dni_deszcz": 10.4
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 7.7,
+     "temp_max": 11.6,
+     "temp_min": 3.6,
+     "opad_suma": 34.5,
+     "dni_deszcz": 9.3
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 12.8,
+     "temp_max": 16.8,
+     "temp_min": 8.3,
+     "opad_suma": 47.9,
+     "dni_deszcz": 10.9
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 17.6,
+     "temp_max": 21.6,
+     "temp_min": 13,
+     "opad_suma": 64.4,
+     "dni_deszcz": 11.7
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 18.8,
+     "temp_max": 22.4,
+     "temp_min": 14.8,
+     "opad_suma": 97.2,
+     "dni_deszcz": 13.9
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 19.4,
+     "temp_max": 23.4,
+     "temp_min": 15.3,
+     "opad_suma": 65.6,
+     "dni_deszcz": 10.6
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 15.6,
+     "temp_max": 19.3,
+     "temp_min": 12.1,
+     "opad_suma": 51,
+     "dni_deszcz": 9.9
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 10.5,
+     "temp_max": 13.6,
+     "temp_min": 7.6,
+     "opad_suma": 53.5,
+     "dni_deszcz": 10.8
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 5.7,
+     "temp_max": 7.7,
+     "temp_min": 3.6,
+     "opad_suma": 50.2,
+     "dni_deszcz": 11.2
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 2.7,
+     "temp_max": 4.5,
+     "temp_min": 0.8,
+     "opad_suma": 53.1,
+     "dni_deszcz": 12.7
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "nazwa": "Berlin",
+   "kraj": "Niemcy",
+   "kod_iso": "DE",
+   "kod_eurostat": "DE",
+   "lat": 52.52437,
+   "lon": 13.41053,
+   "odleglosc_km": 517,
+   "czas_lotu_h": 1.1,
+   "ceny_ogol": 106.9,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 112.1,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 58.8,
+   "bezp_kradziez_ankieta": 25.3,
+   "bezp_napasc_ankieta": 9.5,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.83,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 51.8,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1376.7,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 10.7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 1.8,
+     "temp_max": 4.2,
+     "temp_min": -0.7,
+     "opad_suma": 56.6,
+     "dni_deszcz": 13.5
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 2.9,
+     "temp_max": 6.3,
+     "temp_min": -0.3,
+     "opad_suma": 48.3,
+     "dni_deszcz": 10.8
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 5.2,
+     "temp_max": 9.5,
+     "temp_min": 1.1,
+     "opad_suma": 45.3,
+     "dni_deszcz": 11.3
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 9.2,
+     "temp_max": 14,
+     "temp_min": 4.2,
+     "opad_suma": 32.8,
+     "dni_deszcz": 8.3
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 14.4,
+     "temp_max": 19.2,
+     "temp_min": 9.1,
+     "opad_suma": 42.2,
+     "dni_deszcz": 8.3
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 19.4,
+     "temp_max": 24.2,
+     "temp_min": 13.9,
+     "opad_suma": 70.8,
+     "dni_deszcz": 10
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 20,
+     "temp_max": 24.6,
+     "temp_min": 15,
+     "opad_suma": 64.6,
+     "dni_deszcz": 11.1
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 20.6,
+     "temp_max": 25.5,
+     "temp_min": 15.6,
+     "opad_suma": 46.8,
+     "dni_deszcz": 8.4
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 16.2,
+     "temp_max": 20.9,
+     "temp_min": 11.7,
+     "opad_suma": 39.6,
+     "dni_deszcz": 7.7
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 11.1,
+     "temp_max": 14.6,
+     "temp_min": 7.8,
+     "opad_suma": 56.2,
+     "dni_deszcz": 11
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 5.8,
+     "temp_max": 8.5,
+     "temp_min": 3.2,
+     "opad_suma": 49.2,
+     "dni_deszcz": 10.8
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 3.5,
+     "temp_max": 5.5,
+     "temp_min": 1.2,
+     "opad_suma": 51.1,
+     "dni_deszcz": 12.7
+    }
+   ]
+  },
+  {
+   "id": "monachium",
+   "nazwa": "Monachium",
+   "kraj": "Niemcy",
+   "kod_iso": "DE",
+   "kod_eurostat": "DE",
+   "lat": 48.13743,
+   "lon": 11.57549,
+   "odleglosc_km": 810,
+   "czas_lotu_h": 1.5,
+   "ceny_ogol": 106.9,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 112.1,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 76.6,
+   "bezp_kradziez_ankieta": 10.9,
+   "bezp_napasc_ankieta": 4.5,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.83,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 51.8,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1376.7,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 10.7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 0.5,
+     "temp_max": 4.2,
+     "temp_min": -3,
+     "opad_suma": 82.1,
+     "dni_deszcz": 14.6
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 2.5,
+     "temp_max": 7.1,
+     "temp_min": -1.5,
+     "opad_suma": 62.6,
+     "dni_deszcz": 12.2
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 5.2,
+     "temp_max": 10.3,
+     "temp_min": 0.4,
+     "opad_suma": 61.3,
+     "dni_deszcz": 12.3
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 8.8,
+     "temp_max": 14.1,
+     "temp_min": 3.4,
+     "opad_suma": 68.4,
+     "dni_deszcz": 12.9
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 12.9,
+     "temp_max": 17.6,
+     "temp_min": 8.1,
+     "opad_suma": 130.5,
+     "dni_deszcz": 16.3
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 17.8,
+     "temp_max": 22.7,
+     "temp_min": 12.8,
+     "opad_suma": 128.4,
+     "dni_deszcz": 15.2
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 19.5,
+     "temp_max": 24.4,
+     "temp_min": 14.3,
+     "opad_suma": 106.2,
+     "dni_deszcz": 13.7
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 19.3,
+     "temp_max": 24.4,
+     "temp_min": 14.3,
+     "opad_suma": 120.9,
+     "dni_deszcz": 13.9
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 14.6,
+     "temp_max": 19.4,
+     "temp_min": 10.2,
+     "opad_suma": 93.1,
+     "dni_deszcz": 11.9
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 10.5,
+     "temp_max": 15.2,
+     "temp_min": 6.5,
+     "opad_suma": 69.8,
+     "dni_deszcz": 11.5
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 4.8,
+     "temp_max": 8.6,
+     "temp_min": 1.4,
+     "opad_suma": 69.4,
+     "dni_deszcz": 12.2
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 2.1,
+     "temp_max": 5.6,
+     "temp_min": -1.1,
+     "opad_suma": 71.2,
+     "dni_deszcz": 12.8
+    }
+   ]
+  },
+  {
+   "id": "amsterdam",
+   "nazwa": "Amsterdam",
+   "kraj": "Holandia",
+   "kod_iso": "NL",
+   "kod_eurostat": "NL",
+   "lat": 52.37403,
+   "lon": 4.88969,
+   "odleglosc_km": 1094,
+   "czas_lotu_h": 1.9,
+   "ceny_ogol": 116.2,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 124.6,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 77,
+   "bezp_kradziez_ankieta": 24.2,
+   "bezp_napasc_ankieta": 10.8,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.67,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 35.3,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1330.5,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 16.7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 4.4,
+     "temp_max": 6.6,
+     "temp_min": 2,
+     "opad_suma": 80.2,
+     "dni_deszcz": 14.5
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 5,
+     "temp_max": 7.9,
+     "temp_min": 2.3,
+     "opad_suma": 77.2,
+     "dni_deszcz": 13.3
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 6.5,
+     "temp_max": 10,
+     "temp_min": 3.1,
+     "opad_suma": 65.6,
+     "dni_deszcz": 13.2
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 9,
+     "temp_max": 12.8,
+     "temp_min": 5,
+     "opad_suma": 59.4,
+     "dni_deszcz": 11.6
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 13,
+     "temp_max": 17,
+     "temp_min": 8.8,
+     "opad_suma": 65.8,
+     "dni_deszcz": 11.2
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 16.6,
+     "temp_max": 20.4,
+     "temp_min": 12.5,
+     "opad_suma": 73.9,
+     "dni_deszcz": 11.9
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 17.8,
+     "temp_max": 21.4,
+     "temp_min": 13.9,
+     "opad_suma": 83.2,
+     "dni_deszcz": 14.7
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 18.2,
+     "temp_max": 21.9,
+     "temp_min": 14.4,
+     "opad_suma": 78.1,
+     "dni_deszcz": 13.6
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 15.5,
+     "temp_max": 19.2,
+     "temp_min": 11.9,
+     "opad_suma": 79.3,
+     "dni_deszcz": 12.6
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 12,
+     "temp_max": 15,
+     "temp_min": 9.2,
+     "opad_suma": 92,
+     "dni_deszcz": 14.6
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 7.7,
+     "temp_max": 10.1,
+     "temp_min": 5.1,
+     "opad_suma": 80.2,
+     "dni_deszcz": 15.4
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 5.9,
+     "temp_max": 7.9,
+     "temp_min": 3.7,
+     "opad_suma": 81,
+     "dni_deszcz": 15
+    }
+   ]
+  },
+  {
+   "id": "kopenhaga",
+   "nazwa": "Kopenhaga",
+   "kraj": "Dania",
+   "kod_iso": "DK",
+   "kod_eurostat": "DK",
+   "lat": 55.67594,
+   "lon": 12.56553,
+   "odleglosc_km": 672,
+   "czas_lotu_h": 1.3,
+   "ceny_ogol": 141.8,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 147.6,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 86.5,
+   "bezp_kradziez_ankieta": 12.3,
+   "bezp_napasc_ankieta": 5.3,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.87,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 24.4,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 2623.3,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 6.3,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 2.4,
+     "temp_max": 4,
+     "temp_min": 0.6,
+     "opad_suma": 57.8,
+     "dni_deszcz": 13
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 2.7,
+     "temp_max": 4.6,
+     "temp_min": 0.7,
+     "opad_suma": 51.9,
+     "dni_deszcz": 10.9
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 4,
+     "temp_max": 6.6,
+     "temp_min": 1.3,
+     "opad_suma": 49.6,
+     "dni_deszcz": 11.1
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 7,
+     "temp_max": 10.3,
+     "temp_min": 3.7,
+     "opad_suma": 43.5,
+     "dni_deszcz": 9.3
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 11.9,
+     "temp_max": 15.2,
+     "temp_min": 8.5,
+     "opad_suma": 41.5,
+     "dni_deszcz": 9.9
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 16.3,
+     "temp_max": 19.4,
+     "temp_min": 12.8,
+     "opad_suma": 51.2,
+     "dni_deszcz": 9.8
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 17.5,
+     "temp_max": 20.4,
+     "temp_min": 14.3,
+     "opad_suma": 70.9,
+     "dni_deszcz": 12.9
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 17.8,
+     "temp_max": 20.6,
+     "temp_min": 14.8,
+     "opad_suma": 67.6,
+     "dni_deszcz": 12.3
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 15.2,
+     "temp_max": 17.7,
+     "temp_min": 12.7,
+     "opad_suma": 57.3,
+     "dni_deszcz": 11.5
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 10.9,
+     "temp_max": 12.8,
+     "temp_min": 9,
+     "opad_suma": 68.6,
+     "dni_deszcz": 12.5
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 6.8,
+     "temp_max": 8.3,
+     "temp_min": 5.1,
+     "opad_suma": 55.6,
+     "dni_deszcz": 12.1
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 4.2,
+     "temp_max": 5.7,
+     "temp_min": 2.6,
+     "opad_suma": 61.1,
+     "dni_deszcz": 13.1
+    }
+   ]
+  },
+  {
+   "id": "sztokholm",
+   "nazwa": "Sztokholm",
+   "kraj": "Szwecja",
+   "kod_iso": "SE",
+   "kod_eurostat": "SE",
+   "lat": 59.32938,
+   "lon": 18.06871,
+   "odleglosc_km": 810,
+   "czas_lotu_h": 1.5,
+   "ceny_ogol": 122.4,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 116.7,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 81.3,
+   "bezp_kradziez_ankieta": 10.3,
+   "bezp_napasc_ankieta": 4.3,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.87,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 45.1,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 2510.2,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 9.4,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": -1.1,
+     "temp_max": 1,
+     "temp_min": -3.6,
+     "opad_suma": 50.3,
+     "dni_deszcz": 10.6
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": -0.5,
+     "temp_max": 2.1,
+     "temp_min": -3.3,
+     "opad_suma": 36.7,
+     "dni_deszcz": 8.9
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 1.6,
+     "temp_max": 5.2,
+     "temp_min": -2,
+     "opad_suma": 41.1,
+     "dni_deszcz": 8.8
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 5.1,
+     "temp_max": 9.7,
+     "temp_min": 0.6,
+     "opad_suma": 30.1,
+     "dni_deszcz": 8
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 10.9,
+     "temp_max": 15.7,
+     "temp_min": 5.7,
+     "opad_suma": 52.9,
+     "dni_deszcz": 9.2
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 16.4,
+     "temp_max": 20.8,
+     "temp_min": 11.3,
+     "opad_suma": 62.2,
+     "dni_deszcz": 10.1
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 17.7,
+     "temp_max": 21.8,
+     "temp_min": 13.2,
+     "opad_suma": 67.6,
+     "dni_deszcz": 12.2
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 17.1,
+     "temp_max": 21.1,
+     "temp_min": 13,
+     "opad_suma": 71.4,
+     "dni_deszcz": 11.4
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 13.1,
+     "temp_max": 16.7,
+     "temp_min": 9.7,
+     "opad_suma": 51.7,
+     "dni_deszcz": 8.6
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 7.8,
+     "temp_max": 10.5,
+     "temp_min": 5.2,
+     "opad_suma": 59,
+     "dni_deszcz": 10
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 3.4,
+     "temp_max": 5.4,
+     "temp_min": 1.3,
+     "opad_suma": 50.9,
+     "dni_deszcz": 10.4
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 0.4,
+     "temp_max": 2.3,
+     "temp_min": -1.9,
+     "opad_suma": 45.2,
+     "dni_deszcz": 11.3
+    }
+   ]
+  },
+  {
+   "id": "tallinn",
+   "nazwa": "Tallinn",
+   "kraj": "Estonia",
+   "kod_iso": "EE",
+   "kod_eurostat": "EE",
+   "lat": 59.43696,
+   "lon": 24.75353,
+   "odleglosc_km": 834,
+   "czas_lotu_h": 1.5,
+   "ceny_ogol": 98.6,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 98.3,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 77.5,
+   "bezp_kradziez_ankieta": 10.5,
+   "bezp_napasc_ankieta": 4.4,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 1.82,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 7.4,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 731,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 4.3,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": -2.6,
+     "temp_max": -0.7,
+     "temp_min": -4.8,
+     "opad_suma": 55.1,
+     "dni_deszcz": 13.9
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": -1.6,
+     "temp_max": 0.4,
+     "temp_min": -3.9,
+     "opad_suma": 48.8,
+     "dni_deszcz": 11.8
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 0.5,
+     "temp_max": 3.6,
+     "temp_min": -2.6,
+     "opad_suma": 36.8,
+     "dni_deszcz": 10.5
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 4.7,
+     "temp_max": 8.6,
+     "temp_min": 0.8,
+     "opad_suma": 44.8,
+     "dni_deszcz": 10.1
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 10.9,
+     "temp_max": 15.3,
+     "temp_min": 5.9,
+     "opad_suma": 46,
+     "dni_deszcz": 8.2
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 16.2,
+     "temp_max": 20.2,
+     "temp_min": 11.5,
+     "opad_suma": 63,
+     "dni_deszcz": 10.4
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 17.8,
+     "temp_max": 21.3,
+     "temp_min": 13.9,
+     "opad_suma": 88.2,
+     "dni_deszcz": 14.9
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 17.3,
+     "temp_max": 20.9,
+     "temp_min": 13.7,
+     "opad_suma": 94.1,
+     "dni_deszcz": 14.7
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 13.1,
+     "temp_max": 16.3,
+     "temp_min": 10.1,
+     "opad_suma": 65.1,
+     "dni_deszcz": 12.2
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 7.3,
+     "temp_max": 9.7,
+     "temp_min": 5,
+     "opad_suma": 69.4,
+     "dni_deszcz": 13.2
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 3,
+     "temp_max": 4.7,
+     "temp_min": 1.2,
+     "opad_suma": 64.4,
+     "dni_deszcz": 14.3
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": -0.3,
+     "temp_max": 1.4,
+     "temp_min": -2.3,
+     "opad_suma": 55.9,
+     "dni_deszcz": 14.3
+    }
+   ]
+  },
+  {
+   "id": "dublin",
+   "nazwa": "Dublin",
+   "kraj": "Irlandia",
+   "kod_iso": "IE",
+   "kod_eurostat": "IE",
+   "lat": 53.33306,
+   "lon": -6.24889,
+   "odleglosc_km": 1826,
+   "czas_lotu_h": 2.8,
+   "ceny_ogol": 137.9,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 129.3,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 68.9,
+   "bezp_kradziez_ankieta": 25,
+   "bezp_napasc_ankieta": 9,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 0.69,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 28.7,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 1334.7,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 9.6,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 6.1,
+     "temp_max": 8.3,
+     "temp_min": 3.7,
+     "opad_suma": 62.8,
+     "dni_deszcz": 12.8
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 6.6,
+     "temp_max": 9.1,
+     "temp_min": 4,
+     "opad_suma": 66.4,
+     "dni_deszcz": 12.9
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 7.3,
+     "temp_max": 10.1,
+     "temp_min": 4.4,
+     "opad_suma": 80.3,
+     "dni_deszcz": 14.5
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 8.7,
+     "temp_max": 11.5,
+     "temp_min": 5.5,
+     "opad_suma": 62.5,
+     "dni_deszcz": 12.1
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 11.9,
+     "temp_max": 14.8,
+     "temp_min": 8.6,
+     "opad_suma": 64.5,
+     "dni_deszcz": 12.7
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 14.6,
+     "temp_max": 17.5,
+     "temp_min": 11.3,
+     "opad_suma": 72.5,
+     "dni_deszcz": 13.3
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 16.1,
+     "temp_max": 19.1,
+     "temp_min": 12.9,
+     "opad_suma": 78.9,
+     "dni_deszcz": 15.1
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 15.9,
+     "temp_max": 18.9,
+     "temp_min": 12.8,
+     "opad_suma": 82.4,
+     "dni_deszcz": 13.2
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 14.1,
+     "temp_max": 16.9,
+     "temp_min": 11.1,
+     "opad_suma": 82.6,
+     "dni_deszcz": 12.7
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 11.8,
+     "temp_max": 14.1,
+     "temp_min": 9.2,
+     "opad_suma": 87.6,
+     "dni_deszcz": 14
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 8.6,
+     "temp_max": 10.8,
+     "temp_min": 6.3,
+     "opad_suma": 87.3,
+     "dni_deszcz": 12.7
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 7.4,
+     "temp_max": 9.5,
+     "temp_min": 5.1,
+     "opad_suma": 94.7,
+     "dni_deszcz": 15
+    }
+   ]
+  },
+  {
+   "id": "stambul",
+   "nazwa": "Stambuł",
+   "kraj": "Turcja",
+   "kod_iso": "TR",
+   "kod_eurostat": "TR",
+   "lat": 41.01384,
+   "lon": 28.94966,
+   "odleglosc_km": 1385,
+   "czas_lotu_h": 2.2,
+   "ceny_ogol": 59.3,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 68.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 43.7,
+   "bezp_kradziez_ankieta": 19.9,
+   "bezp_napasc_ankieta": 15.8,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 2.27,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 14,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 100.7,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 10.7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 6.6,
+     "temp_max": 9.2,
+     "temp_min": 4,
+     "opad_suma": 107.4,
+     "dni_deszcz": 13.7
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 7.6,
+     "temp_max": 10.5,
+     "temp_min": 4.8,
+     "opad_suma": 75.9,
+     "dni_deszcz": 10.1
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 8.7,
+     "temp_max": 12.1,
+     "temp_min": 5.6,
+     "opad_suma": 74,
+     "dni_deszcz": 11
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 12.4,
+     "temp_max": 16.5,
+     "temp_min": 8.7,
+     "opad_suma": 56.3,
+     "dni_deszcz": 9.2
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 17,
+     "temp_max": 20.9,
+     "temp_min": 13.4,
+     "opad_suma": 53,
+     "dni_deszcz": 8.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 22.1,
+     "temp_max": 26,
+     "temp_min": 18.5,
+     "opad_suma": 42.3,
+     "dni_deszcz": 7.3
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 24.9,
+     "temp_max": 29,
+     "temp_min": 21.2,
+     "opad_suma": 21.5,
+     "dni_deszcz": 3.7
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 25.4,
+     "temp_max": 29.4,
+     "temp_min": 22.1,
+     "opad_suma": 15.2,
+     "dni_deszcz": 2.6
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 22,
+     "temp_max": 25.7,
+     "temp_min": 18.8,
+     "opad_suma": 49.3,
+     "dni_deszcz": 7.1
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 17,
+     "temp_max": 20.2,
+     "temp_min": 14.3,
+     "opad_suma": 53.8,
+     "dni_deszcz": 6.5
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 13.2,
+     "temp_max": 16.1,
+     "temp_min": 10.6,
+     "opad_suma": 84.3,
+     "dni_deszcz": 8.8
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 9.2,
+     "temp_max": 11.5,
+     "temp_min": 6.8,
+     "opad_suma": 90.8,
+     "dni_deszcz": 12.5
+    }
+   ]
+  },
+  {
+   "id": "antalya",
+   "nazwa": "Antalya",
+   "kraj": "Turcja",
+   "kod_iso": "TR",
+   "kod_eurostat": "TR",
+   "lat": 36.90812,
+   "lon": 30.69556,
+   "odleglosc_km": 1865,
+   "czas_lotu_h": 2.8,
+   "ceny_ogol": 59.3,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 68.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 79.4,
+   "bezp_kradziez_ankieta": 19.3,
+   "bezp_napasc_ankieta": 10.2,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 2.27,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 14,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 100.7,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 10.7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 9.4,
+     "temp_max": 13.9,
+     "temp_min": 5.8,
+     "opad_suma": 226.4,
+     "dni_deszcz": 11.3
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 10.7,
+     "temp_max": 15.7,
+     "temp_min": 6.5,
+     "opad_suma": 116.5,
+     "dni_deszcz": 9.2
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 12.5,
+     "temp_max": 17.8,
+     "temp_min": 7.8,
+     "opad_suma": 108.2,
+     "dni_deszcz": 9.4
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 16.4,
+     "temp_max": 22.2,
+     "temp_min": 10.8,
+     "opad_suma": 45.4,
+     "dni_deszcz": 5.9
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 20.8,
+     "temp_max": 26.6,
+     "temp_min": 15.2,
+     "opad_suma": 62.7,
+     "dni_deszcz": 7.5
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 25.3,
+     "temp_max": 31,
+     "temp_min": 19.6,
+     "opad_suma": 25.5,
+     "dni_deszcz": 4.9
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 29.9,
+     "temp_max": 36.4,
+     "temp_min": 23.9,
+     "opad_suma": 8.2,
+     "dni_deszcz": 1.7
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 29.2,
+     "temp_max": 35,
+     "temp_min": 24,
+     "opad_suma": 8.5,
+     "dni_deszcz": 2.2
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 26.1,
+     "temp_max": 32.3,
+     "temp_min": 20.7,
+     "opad_suma": 26.4,
+     "dni_deszcz": 2.9
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 21,
+     "temp_max": 27.2,
+     "temp_min": 16,
+     "opad_suma": 72.4,
+     "dni_deszcz": 5.1
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 15.6,
+     "temp_max": 21.2,
+     "temp_min": 11.3,
+     "opad_suma": 103.8,
+     "dni_deszcz": 7.8
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 11.4,
+     "temp_max": 16.1,
+     "temp_min": 7.7,
+     "opad_suma": 191.4,
+     "dni_deszcz": 11.6
+    }
+   ]
+  },
+  {
+   "id": "ankara",
+   "nazwa": "Ankara",
+   "kraj": "Turcja",
+   "kod_iso": "TR",
+   "kod_eurostat": "TR",
+   "lat": 39.91987,
+   "lon": 32.85427,
+   "odleglosc_km": 1641,
+   "czas_lotu_h": 2.6,
+   "ceny_ogol": 59.3,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": 68.9,
+   "ceny_rest_hot_rok": 2024,
+   "bezp_noc": 71.2,
+   "bezp_kradziez_ankieta": 13.5,
+   "bezp_napasc_ankieta": 10.2,
+   "bezp_ankieta_rok": 2023,
+   "bezp_zabojstwa": 2.27,
+   "bezp_zabojstwa_rok": 2024,
+   "bezp_rozboje": 14,
+   "bezp_rozboje_rok": 2024,
+   "bezp_kradzieze": 100.7,
+   "bezp_kradzieze_rok": 2024,
+   "bezp_okolica": 10.7,
+   "bezp_okolica_rok": 2023,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 0.9,
+     "temp_max": 5.5,
+     "temp_min": -3.1,
+     "opad_suma": 59.5,
+     "dni_deszcz": 10.3
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 3.7,
+     "temp_max": 9.1,
+     "temp_min": -0.9,
+     "opad_suma": 37.4,
+     "dni_deszcz": 7.3
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 6.6,
+     "temp_max": 12.2,
+     "temp_min": 1.3,
+     "opad_suma": 59.1,
+     "dni_deszcz": 10.4
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 11.9,
+     "temp_max": 18.1,
+     "temp_min": 5.8,
+     "opad_suma": 36.9,
+     "dni_deszcz": 8.4
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 16.3,
+     "temp_max": 22.4,
+     "temp_min": 10.1,
+     "opad_suma": 57.1,
+     "dni_deszcz": 11.4
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 20.5,
+     "temp_max": 26.5,
+     "temp_min": 14.3,
+     "opad_suma": 52.8,
+     "dni_deszcz": 10
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 24.2,
+     "temp_max": 31,
+     "temp_min": 16.9,
+     "opad_suma": 8.1,
+     "dni_deszcz": 2.1
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 25.1,
+     "temp_max": 31.9,
+     "temp_min": 18,
+     "opad_suma": 9.4,
+     "dni_deszcz": 2.6
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 20.8,
+     "temp_max": 27.4,
+     "temp_min": 14.2,
+     "opad_suma": 13.3,
+     "dni_deszcz": 2.2
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 14.4,
+     "temp_max": 20.6,
+     "temp_min": 8.8,
+     "opad_suma": 17.4,
+     "dni_deszcz": 3.4
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 8,
+     "temp_max": 13.9,
+     "temp_min": 3.2,
+     "opad_suma": 39.1,
+     "dni_deszcz": 5.3
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 3.2,
+     "temp_max": 7.9,
+     "temp_min": -0.4,
+     "opad_suma": 46.1,
+     "dni_deszcz": 8.4
+    }
+   ]
+  },
+  {
+   "id": "dubaj",
+   "nazwa": "Dubaj",
+   "kraj": "Zjednoczone Emiraty Arabskie",
+   "kod_iso": "AE",
+   "kod_eurostat": "AE",
+   "lat": 25.07725,
+   "lon": 55.30927,
+   "odleglosc_km": 4170,
+   "czas_lotu_h": 5.7,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 19.1,
+     "temp_max": 24.5,
+     "temp_min": 13.8,
+     "opad_suma": 28,
+     "dni_deszcz": 2
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 20.3,
+     "temp_max": 26,
+     "temp_min": 15.1,
+     "opad_suma": 13.4,
+     "dni_deszcz": 1.8
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 23.3,
+     "temp_max": 29.6,
+     "temp_min": 17.7,
+     "opad_suma": 17,
+     "dni_deszcz": 2
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 27.2,
+     "temp_max": 34.3,
+     "temp_min": 20.9,
+     "opad_suma": 14.7,
+     "dni_deszcz": 0.8
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 31.3,
+     "temp_max": 38.9,
+     "temp_min": 24.5,
+     "opad_suma": 2,
+     "dni_deszcz": 0.2
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 34.2,
+     "temp_max": 41.8,
+     "temp_min": 27.6,
+     "opad_suma": 0,
+     "dni_deszcz": 0
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 36,
+     "temp_max": 42.8,
+     "temp_min": 30.2,
+     "opad_suma": 2.3,
+     "dni_deszcz": 0.5
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 35.7,
+     "temp_max": 42.8,
+     "temp_min": 29.7,
+     "opad_suma": 0.2,
+     "dni_deszcz": 0.1
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 33.2,
+     "temp_max": 40.7,
+     "temp_min": 27,
+     "opad_suma": 0.5,
+     "dni_deszcz": 0.3
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 29.8,
+     "temp_max": 36.4,
+     "temp_min": 23.7,
+     "opad_suma": 2.1,
+     "dni_deszcz": 0.6
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 25.4,
+     "temp_max": 31.1,
+     "temp_min": 19.8,
+     "opad_suma": 4.4,
+     "dni_deszcz": 1
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 21.2,
+     "temp_max": 26.7,
+     "temp_min": 15.8,
+     "opad_suma": 7.9,
+     "dni_deszcz": 1.2
+    }
+   ]
+  },
+  {
+   "id": "hurghada",
+   "nazwa": "Hurghada",
+   "kraj": "Egipt",
+   "kod_iso": "EG",
+   "kod_eurostat": "EG",
+   "lat": 27.25738,
+   "lon": 33.81291,
+   "odleglosc_km": 2974,
+   "czas_lotu_h": 4.2,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 16.9,
+     "temp_max": 20.7,
+     "temp_min": 13.4,
+     "opad_suma": 1.4,
+     "dni_deszcz": 0.4
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 18.1,
+     "temp_max": 21.8,
+     "temp_min": 14.3,
+     "opad_suma": 1.2,
+     "dni_deszcz": 0.5
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 20.7,
+     "temp_max": 24.4,
+     "temp_min": 16.6,
+     "opad_suma": 1.8,
+     "dni_deszcz": 0.4
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 24.1,
+     "temp_max": 27.5,
+     "temp_min": 20,
+     "opad_suma": 0.4,
+     "dni_deszcz": 0.1
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 27.8,
+     "temp_max": 31,
+     "temp_min": 23.6,
+     "opad_suma": 0.2,
+     "dni_deszcz": 0.1
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 30.7,
+     "temp_max": 33.7,
+     "temp_min": 26.6,
+     "opad_suma": 0,
+     "dni_deszcz": 0
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 32,
+     "temp_max": 34.8,
+     "temp_min": 28.3,
+     "opad_suma": 0,
+     "dni_deszcz": 0
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 32.3,
+     "temp_max": 35.3,
+     "temp_min": 28.6,
+     "opad_suma": 0,
+     "dni_deszcz": 0
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 30.3,
+     "temp_max": 33.4,
+     "temp_min": 26.7,
+     "opad_suma": 0.1,
+     "dni_deszcz": 0
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 26.9,
+     "temp_max": 30,
+     "temp_min": 23.5,
+     "opad_suma": 4.5,
+     "dni_deszcz": 0.2
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 22.9,
+     "temp_max": 26.3,
+     "temp_min": 19.6,
+     "opad_suma": 0.3,
+     "dni_deszcz": 0.1
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 19,
+     "temp_max": 22.6,
+     "temp_min": 15.6,
+     "opad_suma": 0.3,
+     "dni_deszcz": 0.1
+    }
+   ]
+  },
+  {
+   "id": "marrakesz",
+   "nazwa": "Marrakesz",
+   "kraj": "Maroko",
+   "kod_iso": "MA",
+   "kod_eurostat": "MA",
+   "lat": 31.63416,
+   "lon": -7.99994,
+   "odleglosc_km": 3276,
+   "czas_lotu_h": 4.6,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 11.7,
+     "temp_max": 19.6,
+     "temp_min": 5.1,
+     "opad_suma": 19.4,
+     "dni_deszcz": 3.7
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 13.5,
+     "temp_max": 21.2,
+     "temp_min": 6.7,
+     "opad_suma": 32.8,
+     "dni_deszcz": 4.9
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 15.5,
+     "temp_max": 23,
+     "temp_min": 8.7,
+     "opad_suma": 39.4,
+     "dni_deszcz": 5.4
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 18.7,
+     "temp_max": 26.2,
+     "temp_min": 11.8,
+     "opad_suma": 23.4,
+     "dni_deszcz": 4.2
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 22.5,
+     "temp_max": 30.5,
+     "temp_min": 14.8,
+     "opad_suma": 14.8,
+     "dni_deszcz": 3.7
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 24.9,
+     "temp_max": 33.2,
+     "temp_min": 17.2,
+     "opad_suma": 2.6,
+     "dni_deszcz": 0.8
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 29.4,
+     "temp_max": 38.6,
+     "temp_min": 20.7,
+     "opad_suma": 2.2,
+     "dni_deszcz": 0.8
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 29.4,
+     "temp_max": 38.1,
+     "temp_min": 21.2,
+     "opad_suma": 4.3,
+     "dni_deszcz": 1.8
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 25.3,
+     "temp_max": 33.2,
+     "temp_min": 18.2,
+     "opad_suma": 6.5,
+     "dni_deszcz": 1.3
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 22,
+     "temp_max": 29.6,
+     "temp_min": 15.1,
+     "opad_suma": 16.7,
+     "dni_deszcz": 3.1
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 16.5,
+     "temp_max": 24.1,
+     "temp_min": 9.9,
+     "opad_suma": 20,
+     "dni_deszcz": 3.6
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 13,
+     "temp_max": 21,
+     "temp_min": 6.7,
+     "opad_suma": 20.2,
+     "dni_deszcz": 3.8
+    }
+   ]
+  },
+  {
+   "id": "zanzibar",
+   "nazwa": "Zanzibar",
+   "kraj": "Tanzania",
+   "kod_iso": "TZ",
+   "kod_eurostat": "TZ",
+   "lat": -6.16394,
+   "lon": 39.19793,
+   "odleglosc_km": 6718,
+   "czas_lotu_h": 8.9,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 28,
+     "temp_max": 31.4,
+     "temp_min": 25.7,
+     "opad_suma": 61.8,
+     "dni_deszcz": 12.2
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 28.4,
+     "temp_max": 32.2,
+     "temp_min": 25.7,
+     "opad_suma": 39.3,
+     "dni_deszcz": 10.7
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 28.1,
+     "temp_max": 31.7,
+     "temp_min": 25.5,
+     "opad_suma": 109.8,
+     "dni_deszcz": 17.9
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 26.4,
+     "temp_max": 28.9,
+     "temp_min": 24.7,
+     "opad_suma": 340.7,
+     "dni_deszcz": 26.7
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 25.8,
+     "temp_max": 28,
+     "temp_min": 24.2,
+     "opad_suma": 178.5,
+     "dni_deszcz": 19.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 25.2,
+     "temp_max": 27.8,
+     "temp_min": 23.3,
+     "opad_suma": 49.8,
+     "dni_deszcz": 14.4
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 24.6,
+     "temp_max": 27.5,
+     "temp_min": 22.5,
+     "opad_suma": 42,
+     "dni_deszcz": 15.1
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 24.8,
+     "temp_max": 28.3,
+     "temp_min": 22,
+     "opad_suma": 37.1,
+     "dni_deszcz": 14.6
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 25.4,
+     "temp_max": 29.4,
+     "temp_min": 22.2,
+     "opad_suma": 39.7,
+     "dni_deszcz": 14
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 26.3,
+     "temp_max": 30.2,
+     "temp_min": 23.1,
+     "opad_suma": 92,
+     "dni_deszcz": 16.4
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 26.7,
+     "temp_max": 30,
+     "temp_min": 24.1,
+     "opad_suma": 136.7,
+     "dni_deszcz": 22.6
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 27.5,
+     "temp_max": 30.6,
+     "temp_min": 25,
+     "opad_suma": 100,
+     "dni_deszcz": 19.9
+    }
+   ]
+  },
+  {
+   "id": "bangkok",
+   "nazwa": "Bangkok",
+   "kraj": "Tajlandia",
+   "kod_iso": "TH",
+   "kod_eurostat": "TH",
+   "lat": 13.75398,
+   "lon": 100.50144,
+   "odleglosc_km": 8090,
+   "czas_lotu_h": 10.6,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 26.5,
+     "temp_max": 31.2,
+     "temp_min": 22.2,
+     "opad_suma": 24,
+     "dni_deszcz": 4.1
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 27.5,
+     "temp_max": 32.2,
+     "temp_min": 23.4,
+     "opad_suma": 29.9,
+     "dni_deszcz": 5.3
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 29.1,
+     "temp_max": 33.4,
+     "temp_min": 25.8,
+     "opad_suma": 44.4,
+     "dni_deszcz": 7.9
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 30,
+     "temp_max": 34.3,
+     "temp_min": 26.8,
+     "opad_suma": 83.8,
+     "dni_deszcz": 11.1
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 29.7,
+     "temp_max": 33.7,
+     "temp_min": 26.7,
+     "opad_suma": 158.1,
+     "dni_deszcz": 19.7
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 28.9,
+     "temp_max": 32.7,
+     "temp_min": 26.1,
+     "opad_suma": 144.6,
+     "dni_deszcz": 22.9
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 28.2,
+     "temp_max": 31.7,
+     "temp_min": 25.6,
+     "opad_suma": 195.3,
+     "dni_deszcz": 24.7
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 28,
+     "temp_max": 31.6,
+     "temp_min": 25.5,
+     "opad_suma": 187,
+     "dni_deszcz": 26
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 27.6,
+     "temp_max": 31.1,
+     "temp_min": 25.1,
+     "opad_suma": 293.3,
+     "dni_deszcz": 26.3
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 27.2,
+     "temp_max": 30.8,
+     "temp_min": 24.4,
+     "opad_suma": 241,
+     "dni_deszcz": 22.2
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 27.3,
+     "temp_max": 31.3,
+     "temp_min": 23.8,
+     "opad_suma": 71.7,
+     "dni_deszcz": 10.9
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 26.6,
+     "temp_max": 31,
+     "temp_min": 22.4,
+     "opad_suma": 19.4,
+     "dni_deszcz": 4.2
+    }
+   ]
+  },
+  {
+   "id": "phuket",
+   "nazwa": "Phuket",
+   "kraj": "Tajlandia",
+   "kod_iso": "TH",
+   "kod_eurostat": "TH",
+   "lat": 7.89059,
+   "lon": 98.3981,
+   "odleglosc_km": 8457,
+   "czas_lotu_h": 11.1,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 26.8,
+     "temp_max": 29.8,
+     "temp_min": 24.7,
+     "opad_suma": 75.4,
+     "dni_deszcz": 10
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 27.6,
+     "temp_max": 31.3,
+     "temp_min": 25,
+     "opad_suma": 29.5,
+     "dni_deszcz": 6.4
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 28.4,
+     "temp_max": 32.2,
+     "temp_min": 25.8,
+     "opad_suma": 50.9,
+     "dni_deszcz": 8.9
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 28.5,
+     "temp_max": 31.7,
+     "temp_min": 26.1,
+     "opad_suma": 104.7,
+     "dni_deszcz": 17.9
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 28.1,
+     "temp_max": 30.5,
+     "temp_min": 26,
+     "opad_suma": 214.6,
+     "dni_deszcz": 26.2
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 27.7,
+     "temp_max": 29.8,
+     "temp_min": 25.7,
+     "opad_suma": 194.2,
+     "dni_deszcz": 21.5
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 27.5,
+     "temp_max": 29.6,
+     "temp_min": 25.6,
+     "opad_suma": 196.3,
+     "dni_deszcz": 22.2
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 27.2,
+     "temp_max": 29.3,
+     "temp_min": 25.4,
+     "opad_suma": 215.7,
+     "dni_deszcz": 23.5
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 26.8,
+     "temp_max": 29,
+     "temp_min": 25,
+     "opad_suma": 252.8,
+     "dni_deszcz": 24.5
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 26.6,
+     "temp_max": 29,
+     "temp_min": 24.7,
+     "opad_suma": 269.2,
+     "dni_deszcz": 27.8
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 26.6,
+     "temp_max": 28.9,
+     "temp_min": 24.7,
+     "opad_suma": 236.7,
+     "dni_deszcz": 26.3
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 26.6,
+     "temp_max": 29.1,
+     "temp_min": 24.7,
+     "opad_suma": 136.7,
+     "dni_deszcz": 16.6
+    }
+   ]
+  },
+  {
+   "id": "bali",
+   "nazwa": "Denpasar (Bali)",
+   "kraj": "Indonezja",
+   "kod_iso": "ID",
+   "kod_eurostat": "ID",
+   "lat": -8.65,
+   "lon": 115.21667,
+   "odleglosc_km": 11053,
+   "czas_lotu_h": 14.3,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 26.5,
+     "temp_max": 29.1,
+     "temp_min": 24.6,
+     "opad_suma": 308.7,
+     "dni_deszcz": 27.3
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 26.4,
+     "temp_max": 29,
+     "temp_min": 24.3,
+     "opad_suma": 338.9,
+     "dni_deszcz": 26.3
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 26.6,
+     "temp_max": 29.4,
+     "temp_min": 24.4,
+     "opad_suma": 238.7,
+     "dni_deszcz": 26.9
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 26.7,
+     "temp_max": 29.3,
+     "temp_min": 24.4,
+     "opad_suma": 181.1,
+     "dni_deszcz": 23.3
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 26.7,
+     "temp_max": 28.9,
+     "temp_min": 24.6,
+     "opad_suma": 106.2,
+     "dni_deszcz": 20
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 25.9,
+     "temp_max": 28.1,
+     "temp_min": 24,
+     "opad_suma": 94.3,
+     "dni_deszcz": 18.1
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 25.2,
+     "temp_max": 27.2,
+     "temp_min": 23.4,
+     "opad_suma": 82.4,
+     "dni_deszcz": 16.9
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 24.9,
+     "temp_max": 27.2,
+     "temp_min": 22.8,
+     "opad_suma": 56.8,
+     "dni_deszcz": 18.5
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 25.4,
+     "temp_max": 28.1,
+     "temp_min": 23.1,
+     "opad_suma": 72.8,
+     "dni_deszcz": 17.9
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 26.2,
+     "temp_max": 29.1,
+     "temp_min": 23.6,
+     "opad_suma": 104.1,
+     "dni_deszcz": 18.3
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 26.7,
+     "temp_max": 29.6,
+     "temp_min": 24.2,
+     "opad_suma": 204.4,
+     "dni_deszcz": 24.2
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 26.6,
+     "temp_max": 29.2,
+     "temp_min": 24.5,
+     "opad_suma": 297.3,
+     "dni_deszcz": 27.5
+    }
+   ]
+  },
+  {
+   "id": "male",
+   "nazwa": "Male",
+   "kraj": "Malediwy",
+   "kod_iso": "MV",
+   "kod_eurostat": "MV",
+   "lat": 4.17521,
+   "lon": 73.50916,
+   "odleglosc_km": 7180,
+   "czas_lotu_h": 9.5,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 27.3,
+     "temp_max": 27.8,
+     "temp_min": 26.5,
+     "opad_suma": 75.4,
+     "dni_deszcz": 10.1
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 27.5,
+     "temp_max": 28.1,
+     "temp_min": 26.7,
+     "opad_suma": 44.6,
+     "dni_deszcz": 8.4
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 28,
+     "temp_max": 28.6,
+     "temp_min": 27.1,
+     "opad_suma": 70.9,
+     "dni_deszcz": 11
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 28.4,
+     "temp_max": 29.2,
+     "temp_min": 27.3,
+     "opad_suma": 119,
+     "dni_deszcz": 16.6
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 28.2,
+     "temp_max": 29.1,
+     "temp_min": 27,
+     "opad_suma": 272.4,
+     "dni_deszcz": 24.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 28.2,
+     "temp_max": 28.8,
+     "temp_min": 27.1,
+     "opad_suma": 93.9,
+     "dni_deszcz": 14.6
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 27.9,
+     "temp_max": 28.6,
+     "temp_min": 26.7,
+     "opad_suma": 161.6,
+     "dni_deszcz": 17.7
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 27.7,
+     "temp_max": 28.4,
+     "temp_min": 26.7,
+     "opad_suma": 183.4,
+     "dni_deszcz": 17.4
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 27.4,
+     "temp_max": 28.2,
+     "temp_min": 26.3,
+     "opad_suma": 205.5,
+     "dni_deszcz": 19.5
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 27.4,
+     "temp_max": 28.2,
+     "temp_min": 26.3,
+     "opad_suma": 218.9,
+     "dni_deszcz": 21
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 27.1,
+     "temp_max": 28,
+     "temp_min": 26.1,
+     "opad_suma": 261.3,
+     "dni_deszcz": 21.9
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 27.3,
+     "temp_max": 28.1,
+     "temp_min": 26.3,
+     "opad_suma": 219.2,
+     "dni_deszcz": 19.2
+    }
+   ]
+  },
+  {
+   "id": "tokio",
+   "nazwa": "Tokio",
+   "kraj": "Japonia",
+   "kod_iso": "JP",
+   "kod_eurostat": "JP",
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "odleglosc_km": 8579,
+   "czas_lotu_h": 11.2,
+   "ceny_ogol": 92.1,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 3.9,
+     "temp_max": 8.9,
+     "temp_min": -0.4,
+     "opad_suma": 57,
+     "dni_deszcz": 5.3
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 5.2,
+     "temp_max": 10.2,
+     "temp_min": 0.6,
+     "opad_suma": 56.5,
+     "dni_deszcz": 7.4
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 9.3,
+     "temp_max": 14.2,
+     "temp_min": 4.4,
+     "opad_suma": 138.6,
+     "dni_deszcz": 11.8
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 13.9,
+     "temp_max": 18.5,
+     "temp_min": 9.3,
+     "opad_suma": 131.4,
+     "dni_deszcz": 11.5
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 18.6,
+     "temp_max": 23.1,
+     "temp_min": 14.3,
+     "opad_suma": 135.9,
+     "dni_deszcz": 11.2
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 21.8,
+     "temp_max": 25.8,
+     "temp_min": 18.3,
+     "opad_suma": 191.7,
+     "dni_deszcz": 14.9
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 26,
+     "temp_max": 29.8,
+     "temp_min": 22.8,
+     "opad_suma": 194.2,
+     "dni_deszcz": 16.2
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 27.2,
+     "temp_max": 31.1,
+     "temp_min": 24,
+     "opad_suma": 144.6,
+     "dni_deszcz": 14.4
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 23.5,
+     "temp_max": 27.2,
+     "temp_min": 20.5,
+     "opad_suma": 214.8,
+     "dni_deszcz": 15.2
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 17.5,
+     "temp_max": 21.4,
+     "temp_min": 14,
+     "opad_suma": 192.7,
+     "dni_deszcz": 12.4
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 12.1,
+     "temp_max": 16.6,
+     "temp_min": 8.1,
+     "opad_suma": 96.9,
+     "dni_deszcz": 9.7
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 6.5,
+     "temp_max": 11.3,
+     "temp_min": 2.3,
+     "opad_suma": 61,
+     "dni_deszcz": 6.6
+    }
+   ]
+  },
+  {
+   "id": "nowy_jork",
+   "nazwa": "Nowy Jork",
+   "kraj": "Stany Zjednoczone",
+   "kod_iso": "US",
+   "kod_eurostat": "US",
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "odleglosc_km": 6854,
+   "czas_lotu_h": 9.1,
+   "ceny_ogol": 133.3,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 0.2,
+     "temp_max": 4.2,
+     "temp_min": -3.8,
+     "opad_suma": 99.1,
+     "dni_deszcz": 9.9
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 1,
+     "temp_max": 5.7,
+     "temp_min": -3.7,
+     "opad_suma": 91,
+     "dni_deszcz": 9.6
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 4.7,
+     "temp_max": 9.5,
+     "temp_min": -0.2,
+     "opad_suma": 116,
+     "dni_deszcz": 10.5
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 10.2,
+     "temp_max": 15.3,
+     "temp_min": 5.3,
+     "opad_suma": 107.5,
+     "dni_deszcz": 12.2
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 15.9,
+     "temp_max": 20.9,
+     "temp_min": 11.2,
+     "opad_suma": 94.2,
+     "dni_deszcz": 11.6
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 21.1,
+     "temp_max": 26,
+     "temp_min": 16.4,
+     "opad_suma": 99.5,
+     "dni_deszcz": 10.8
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 24.7,
+     "temp_max": 29.3,
+     "temp_min": 20.4,
+     "opad_suma": 139.3,
+     "dni_deszcz": 13.2
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 23.8,
+     "temp_max": 28.2,
+     "temp_min": 19.7,
+     "opad_suma": 115.4,
+     "dni_deszcz": 12.4
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 20.2,
+     "temp_max": 24.6,
+     "temp_min": 16.1,
+     "opad_suma": 120,
+     "dni_deszcz": 10
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 14.3,
+     "temp_max": 18.7,
+     "temp_min": 10.2,
+     "opad_suma": 125.5,
+     "dni_deszcz": 9
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 7.8,
+     "temp_max": 12.1,
+     "temp_min": 3.5,
+     "opad_suma": 76.2,
+     "dni_deszcz": 8.5
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 3.2,
+     "temp_max": 7,
+     "temp_min": -0.5,
+     "opad_suma": 115.2,
+     "dni_deszcz": 10.5
+    }
+   ]
+  },
+  {
+   "id": "orlando",
+   "nazwa": "Orlando",
+   "kraj": "Stany Zjednoczone",
+   "kod_iso": "US",
+   "kod_eurostat": "US",
+   "lat": 28.53834,
+   "lon": -81.37924,
+   "odleglosc_km": 8317,
+   "czas_lotu_h": 10.9,
+   "ceny_ogol": 133.3,
+   "ceny_ogol_rok": 2025,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 15.6,
+     "temp_max": 20.8,
+     "temp_min": 10.8,
+     "opad_suma": 68.2,
+     "dni_deszcz": 7.5
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 18,
+     "temp_max": 23.6,
+     "temp_min": 13,
+     "opad_suma": 58.8,
+     "dni_deszcz": 7.9
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 20.5,
+     "temp_max": 26.5,
+     "temp_min": 15.1,
+     "opad_suma": 60.3,
+     "dni_deszcz": 7
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 22.5,
+     "temp_max": 28.4,
+     "temp_min": 17.4,
+     "opad_suma": 80.8,
+     "dni_deszcz": 10
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 24.9,
+     "temp_max": 30.6,
+     "temp_min": 20,
+     "opad_suma": 118.6,
+     "dni_deszcz": 13.2
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 26.3,
+     "temp_max": 31.2,
+     "temp_min": 22.8,
+     "opad_suma": 235.8,
+     "dni_deszcz": 22.2
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 27,
+     "temp_max": 31.4,
+     "temp_min": 23.8,
+     "opad_suma": 236.2,
+     "dni_deszcz": 25.8
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 26.9,
+     "temp_max": 31.2,
+     "temp_min": 23.9,
+     "opad_suma": 269.3,
+     "dni_deszcz": 26.1
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 25.8,
+     "temp_max": 29.9,
+     "temp_min": 22.9,
+     "opad_suma": 268.4,
+     "dni_deszcz": 21.6
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 23.4,
+     "temp_max": 27.7,
+     "temp_min": 20,
+     "opad_suma": 115.8,
+     "dni_deszcz": 12.5
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 20.2,
+     "temp_max": 24.8,
+     "temp_min": 16.3,
+     "opad_suma": 75,
+     "dni_deszcz": 8.1
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 17.7,
+     "temp_max": 22.6,
+     "temp_min": 13.5,
+     "opad_suma": 66.8,
+     "dni_deszcz": 6.7
+    }
+   ]
+  },
+  {
+   "id": "cancun",
+   "nazwa": "Cancún",
+   "kraj": "Meksyk",
+   "kod_iso": "MX",
+   "kod_eurostat": "MX",
+   "lat": 21.17429,
+   "lon": -86.84656,
+   "odleglosc_km": 9303,
+   "czas_lotu_h": 12.1,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 23.7,
+     "temp_max": 26,
+     "temp_min": 21.6,
+     "opad_suma": 74.6,
+     "dni_deszcz": 13.1
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 24.3,
+     "temp_max": 26.7,
+     "temp_min": 22.3,
+     "opad_suma": 45.7,
+     "dni_deszcz": 10.3
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 25.4,
+     "temp_max": 27.9,
+     "temp_min": 23.3,
+     "opad_suma": 36.7,
+     "dni_deszcz": 9.1
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 26.5,
+     "temp_max": 29.2,
+     "temp_min": 24.2,
+     "opad_suma": 38.7,
+     "dni_deszcz": 7.3
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 27.3,
+     "temp_max": 30.1,
+     "temp_min": 25,
+     "opad_suma": 82.8,
+     "dni_deszcz": 13.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 27.5,
+     "temp_max": 29.9,
+     "temp_min": 25.4,
+     "opad_suma": 197.8,
+     "dni_deszcz": 18.3
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 28.3,
+     "temp_max": 30.9,
+     "temp_min": 25.9,
+     "opad_suma": 86.7,
+     "dni_deszcz": 15.2
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 28.2,
+     "temp_max": 31,
+     "temp_min": 25.9,
+     "opad_suma": 130.9,
+     "dni_deszcz": 19.6
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 27.6,
+     "temp_max": 30.4,
+     "temp_min": 25.4,
+     "opad_suma": 182.3,
+     "dni_deszcz": 22.4
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 26.7,
+     "temp_max": 29.3,
+     "temp_min": 24.5,
+     "opad_suma": 180.9,
+     "dni_deszcz": 21.5
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 25.4,
+     "temp_max": 27.9,
+     "temp_min": 23.3,
+     "opad_suma": 111.5,
+     "dni_deszcz": 15.3
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 24.6,
+     "temp_max": 26.9,
+     "temp_min": 22.5,
+     "opad_suma": 83.2,
+     "dni_deszcz": 14.2
+    }
+   ]
+  },
+  {
+   "id": "punta_cana",
+   "nazwa": "Punta Cana",
+   "kraj": "Dominikana",
+   "kod_iso": "DO",
+   "kod_eurostat": "DO",
+   "lat": 18.58182,
+   "lon": -68.40431,
+   "odleglosc_km": 8346,
+   "czas_lotu_h": 10.9,
+   "ceny_ogol": null,
+   "ceny_ogol_rok": null,
+   "ceny_rest_hot": null,
+   "ceny_rest_hot_rok": null,
+   "bezp_noc": null,
+   "bezp_kradziez_ankieta": null,
+   "bezp_napasc_ankieta": null,
+   "bezp_ankieta_rok": null,
+   "bezp_zabojstwa": null,
+   "bezp_zabojstwa_rok": null,
+   "bezp_rozboje": null,
+   "bezp_rozboje_rok": null,
+   "bezp_kradzieze": null,
+   "bezp_kradzieze_rok": null,
+   "bezp_okolica": null,
+   "bezp_okolica_rok": null,
+   "swiat_zabojstwa": null,
+   "swiat_zabojstwa_rok": null,
+   "parki_rozrywki": null,
+   "aquaparki": null,
+   "parki_znane": null,
+   "parki_znane_nazwy": null,
+   "miesiace": [
+    {
+     "miesiac": 1,
+     "temp_sr": 24.9,
+     "temp_max": 26.7,
+     "temp_min": 23.4,
+     "opad_suma": 62.9,
+     "dni_deszcz": 17
+    },
+    {
+     "miesiac": 2,
+     "temp_sr": 24.8,
+     "temp_max": 26.7,
+     "temp_min": 23.2,
+     "opad_suma": 64.2,
+     "dni_deszcz": 17.5
+    },
+    {
+     "miesiac": 3,
+     "temp_sr": 24.9,
+     "temp_max": 27,
+     "temp_min": 23.1,
+     "opad_suma": 56.6,
+     "dni_deszcz": 15.5
+    },
+    {
+     "miesiac": 4,
+     "temp_sr": 25.5,
+     "temp_max": 27.7,
+     "temp_min": 23.7,
+     "opad_suma": 81.3,
+     "dni_deszcz": 17.6
+    },
+    {
+     "miesiac": 5,
+     "temp_sr": 26.4,
+     "temp_max": 28.5,
+     "temp_min": 24.6,
+     "opad_suma": 111.1,
+     "dni_deszcz": 19.8
+    },
+    {
+     "miesiac": 6,
+     "temp_sr": 27.2,
+     "temp_max": 29.3,
+     "temp_min": 25.4,
+     "opad_suma": 92.5,
+     "dni_deszcz": 19.3
+    },
+    {
+     "miesiac": 7,
+     "temp_sr": 27.4,
+     "temp_max": 29.3,
+     "temp_min": 25.7,
+     "opad_suma": 119.5,
+     "dni_deszcz": 23.1
+    },
+    {
+     "miesiac": 8,
+     "temp_sr": 27.6,
+     "temp_max": 29.6,
+     "temp_min": 25.8,
+     "opad_suma": 141.7,
+     "dni_deszcz": 23.3
+    },
+    {
+     "miesiac": 9,
+     "temp_sr": 27.6,
+     "temp_max": 29.8,
+     "temp_min": 25.6,
+     "opad_suma": 150.7,
+     "dni_deszcz": 18.8
+    },
+    {
+     "miesiac": 10,
+     "temp_sr": 27.2,
+     "temp_max": 29.3,
+     "temp_min": 25.3,
+     "opad_suma": 142,
+     "dni_deszcz": 21.6
+    },
+    {
+     "miesiac": 11,
+     "temp_sr": 26.1,
+     "temp_max": 28.1,
+     "temp_min": 24.4,
+     "opad_suma": 190.2,
+     "dni_deszcz": 22.4
+    },
+    {
+     "miesiac": 12,
+     "temp_sr": 25.6,
+     "temp_max": 27.3,
+     "temp_min": 24,
+     "opad_suma": 74.5,
+     "dni_deszcz": 19.9
+    }
+   ]
+  }
+ ]
+}
