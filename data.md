@@ -106,6 +106,7 @@ Pełne adresy zapytań do API (z filtrami) są w `ZRODLA.md` i w skryptach.
 
 | Plik | Co zawiera |
 |---|---|
+| `README.md` | opis projektu dla zespołu: po co to jest, co mamy, jak zacząć, co zostało |
 | `wymagania.md` | wytyczne prowadzącego |
 | `data.md` | ten plik: wskaźniki, źródła, stan, ograniczenia |
 | `ZRODLA.md` | pełny wpis dla każdego wskaźnika według wzoru prowadzącego |
