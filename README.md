@@ -1,6 +1,12 @@
 # Gdzie pojechać na wakacje? Dane do interaktywnego doradcy podróży
 
-Projekt zaliczeniowy z przedmiotu Metody wizualizacji danych (UŁ), temat 1. To repozytorium zawiera **przygotowane dane i ich dokumentację**. Samej aplikacji tu jeszcze nie ma.
+Projekt zaliczeniowy z przedmiotu Metody wizualizacji danych (UŁ), temat 1. To repozytorium zawiera **przygotowane dane i ich dokumentację**. Jest tu też aplikacja dla wszystkich 46 miast, patrz niżej.
+
+## Repozytorium
+
+Kod i dane: https://github.com/piotr-sobieraj/wakacje
+
+Pobranie: `git clone https://github.com/piotr-sobieraj/wakacje.git`, potem otwórz folder w VS Code i uruchom `index.html` przez Live Server (szczegóły w części "Aplikacja" niżej).
 
 ## Po co to jest
 
@@ -10,10 +16,11 @@ Aplikacja ma być systemem wspomagania decyzji: użytkownik ustawia warunki (np.
 
 ## Dla kogo jest aplikacja
 
-Dwie persony, obie wyjeżdżają z Polski:
+Trzy persony, wszystkie wyjeżdżają z Polski:
 
 1. Rodzina 4-osobowa: rodzice ok. 50 lat, dzieci 12 i 15 lat.
 2. Para ok. 25 lat.
+3. Emeryt-rencista 67 lat.
 
 Decyzja, w której pomagamy: do którego miasta i w którym miesiącu pojechać.
 
@@ -178,3 +185,31 @@ Szczegóły są w `data.md` i `ZRODLA.md`.
 - Dane statystyczne: Eurostat, ponowne wykorzystanie dozwolone z podaniem źródła.
 - Badanie jakości życia w miastach: Komisja Europejska, DG REGIO.
 - Parki rozrywki: © autorzy OpenStreetMap, licencja ODbL.
+
+## Aplikacja (MVP)
+
+Otwórz folder w VS Code i uruchom `index.html` przez Live Server. Potrzebny jest internet, bo D3 wczytuje się z CDN.
+
+Obejmuje wszystkie 46 miast, bez atrakcji. Dalekie kierunki nie mają danych o bezpieczeństwie, a większość także o cenach. Warunku bez danych nie da się sprawdzić, więc takie miasto ma status "brak danych" (żółty kwadrat na mapie, ? w kalendarzu), a nie jest odrzucane po cichu. Po zaznaczeniu "Dopuść miasta z brakami danych" wchodzą do rankingu z oceną z dostępnych kryteriów, oznaczone ⚠ i ustawione za miastami z pełną oceną, bo takie oceny nie są porównywalne. Jedna strona w trzech krokach: 1. kto jedzie (trzy osoby z gotowymi ustawieniami), 2. warunki (miesiące, progi, ważność kryteriów), 3. porównanie. W środku jest rada (najlepsze miasto i miesiąc z oceną), ranking, mapa, odrzucone z powodami i kalendarz miasto x miesiąc. Po odświeżeniu strony ustawienia wracają do domyślnych (persona Rodzina 2+2), żeby każdy pokaz zaczynał się tak samo. Przyciski w nagłówku włączają ciemny motyw i duży tekst (z myślą o personie emeryta); tylko ten wybór wyglądu przeglądarka pamięta.
+
+Kod: `index.html`, `style.css`, `js/filtry.js` (osoby i warunki), `js/rekomendacja.js` (ocena i rada), `js/mapa.js`, `js/wykresy.js`, `js/dane.js` (stan i odświeżanie).
+
+### Interfejs a zasady z książki
+
+Układ oparto na wzorcach z: J. Tidwell, C. Brewer, A. Valencia, *Projektowanie interfejsów. Sprawdzone wzorce projektowe*, wyd. III, Helion 2021.
+
+| Wzorzec (rozdział) | Jak go użyliśmy |
+|---|---|
+| Wskazane Punkty Startowe (3) | Trzy karty osób na górze strony jako pierwszy krok |
+| Poprawne Wartości Domyślne (10) | Każda osoba ustawia miesiące, progi i wagi; na start porównujemy trzy najlepsze miasta |
+| Pragnienie Natychmiastowej Satysfakcji (1) | Rada jest widoczna od razu, bez klikania i bez okna modalnego |
+| Obszar Centralny, Hierarchia wizualna (4) | Karta rady jest największa i jedyna z mocną ramką; numerowane kroki 1-2-3 prowadzą wzrok |
+| Dynamiczne Kwerendy (9) | Suwaki i miesiące po lewej, każda zmiana od razu przelicza wszystkie widoki |
+| Odwlekanie Decyzji (1), Zwijane Panele (4) | Wagi kryteriów i lista odrzuconych są schowane, dopóki ktoś ich nie otworzy |
+| Bezpieczna Eksploracja (1) | Przycisk „Przywróć ustawienia” po każdej zmianie; nic nie da się zepsuć |
+| Podświetlanie Danych, Rozrysowywanie Danych (9) | Najechanie na miasto w tabeli podświetla je na mapie i wykresach, reszta blednie |
+| Chmurki Informacyjne (9) | Dymki z wartościami na mapie, wykresach i w kalendarzu |
+| Wykres Panelowy (9) | Kalendarz miasto x miesiąc pokazuje sezonowość wszystkich miast naraz |
+| Wskazówki (10), Satisficing (1) | Krótki opis pod każdym suwakiem, np. co znaczy 100 w indeksie cen |
+| Kolor (5) | Jeden mocny kolor akcentu; zieleń i czerwień zawsze z numerem, ✓ albo ✕, bo część osób nie rozróżnia tych barw |
+| Zakładki (4) | Zrezygnowaliśmy z nich: mapę, ranking i porównanie trzeba oglądać razem, a zakładki ukrywały jedno przed drugim |

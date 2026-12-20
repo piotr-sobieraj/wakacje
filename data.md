@@ -4,10 +4,11 @@ Stan na 2026-12-19. Wartości są w `data.json`, a tabele do szybkiego obejrzeni
 
 ## Odbiorcy i ich decyzje
 
-Dwie persony, obie to mieszkańcy UE, wyjeżdżający z Polski:
+Trzy persony, obie to mieszkańcy UE, wyjeżdżający z Polski:
 
 1. **Rodzina 4-osobowa**: rodzice ok. 50 lat, dzieci 12 i 15 lat.
 2. **Para ok. 25 lat** (chłopak i dziewczyna).
+3. **Emeryt-rencista** (mężczyzna).
 
 Decyzja: do którego miasta i w którym miesiącu pojechać. Aplikacja ma pozwolić ustawić progi MIN/MAX (temperatura w dzień, liczba dni deszczowych, poziom cen, poczucie bezpieczeństwa, czas podróży, parki rozrywki), odrzucić miasta, które ich nie spełniają, i porównać pozostałe.
 

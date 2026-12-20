@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gdzie pojechać na wakacje?</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="naglowek">
+    <div>
+      <h1>Gdzie pojechać na wakacje?</h1>
+      <p>Doradca wyjazdu z Warszawy do 46 miast na całym świecie. Wybierz, kto jedzie, a podpowiemy miasto i miesiąc. Każde ustawienie możesz zmienić.</p>
+    </div>
+    <div class="wyglad" role="group" aria-label="Wygląd strony">
+      <button type="button" id="przelacz-tekst" aria-pressed="false"><span aria-hidden="true">A+</span> Duży tekst</button>
+      <button type="button" id="przelacz-motyw" aria-pressed="false"><span aria-hidden="true">◐</span> Ciemny motyw</button>
+    </div>
+  </header>
+
+  <!-- Krok 1: wskazany punkt startowy -->
+  <section id="krok-osoba" aria-labelledby="t-osoba">
+    <h2 id="t-osoba"><span class="krok">1</span> Kto jedzie?</h2>
+    <div id="persony"></div>
+  </section>
+
+  <div id="uklad">
+    <!-- Krok 2: dynamiczne kwerendy -->
+    <aside id="filtry" aria-labelledby="t-warunki">
+      <h2 id="t-warunki"><span class="krok">2</span> Twoje warunki</h2>
+      <p id="stan-osoby"></p>
+      <button type="button" id="przywroc" class="link" hidden></button>
+
+      <fieldset>
+        <legend>Kiedy możesz jechać?</legend>
+        <div id="miesiace"></div>
+        <div class="szybkie">
+          <button type="button" id="m-wakacje">Wakacje</button>
+          <button type="button" id="m-rok">Cały rok</button>
+          <button type="button" id="m-zadne">Wyczyść</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Temperatura w dzień</legend>
+        <div class="para-suwakow">
+          <label>od <output id="w-tMin"></output>
+            <input type="range" id="tMin" min="-5" max="40" step="1">
+          </label>
+          <label>do <output id="w-tMax"></output>
+            <input type="range" id="tMax" min="-5" max="40" step="1">
+          </label>
+        </div>
+        <p class="wskazowka">Średnia najwyższa temperatura dnia w miesiącu, lata 2015-2024.</p>
+      </fieldset>
+
+      <label>Dni z deszczem, najwyżej <output id="w-deszcz"></output>
+        <input type="range" id="deszcz" min="0" max="20" step="1">
+      </label>
+      <p class="wskazowka">Dni z opadem co najmniej 1 mm w miesiącu.</p>
+
+      <label>Lot z Warszawy, najwyżej <output id="w-lot"></output>
+        <input type="range" id="lot" min="0.5" max="15" step="0.5">
+      </label>
+      <p class="wskazowka">Szacunek z odległości, lot bezpośredni.</p>
+
+      <label>Ceny w kraju, najwyżej <output id="w-ceny"></output>
+        <input type="range" id="ceny" min="55" max="145" step="1">
+      </label>
+      <p class="wskazowka">100 = średnia Unii Europejskiej. Polska ma 74,5, Dania 141,8. Spoza Europy dane mają tylko Japonia i USA.</p>
+
+      <label>Bezpiecznie nocą, co najmniej <output id="w-noc"></output>
+        <input type="range" id="noc" min="0" max="90" step="1">
+      </label>
+      <p class="wskazowka">Odsetek mieszkańców, ankieta 2023, tylko miasta w Europie i Turcji. 0% oznacza: nie sprawdzaj.</p>
+
+      <label class="pole-wyboru"><input type="checkbox" id="dopusc-braki"> Dopuść miasta z brakami danych</label>
+      <p class="wskazowka">Warunku bez danych nie da się sprawdzić. Po zaznaczeniu takie miasta wchodzą do rankingu z oceną z dostępnych kryteriów (oznaczone ⚠).</p>
+
+      <details id="panel-wag">
+        <summary>Co jest dla mnie najważniejsze?</summary>
+        <p class="wskazowka">Wpływa tylko na kolejność miast, nie odrzuca żadnego.</p>
+        <div id="wagi"></div>
+      </details>
+    </aside>
+
+    <main>
+      <p id="komunikat" role="status">Wczytuję dane...</p>
+
+      <!-- Obszar centralny: odpowiedź na pytanie użytkownika -->
+      <section id="rada" class="karta-rady" aria-live="polite"></section>
+
+      <div class="dwie-kolumny">
+        <section aria-labelledby="t-ranking">
+          <h2 id="t-ranking">Pasujące miasta</h2>
+          <p class="wskazowka">Najedź na wiersz, żeby zobaczyć miasto na mapie. Zaznacz, żeby porównać (najwyżej 4).</p>
+          <table id="ranking"></table>
+          <details id="panel-odrzuconych">
+            <summary id="t-odrzucone"></summary>
+            <table id="odrzucone"></table>
+          </details>
+        </section>
+
+        <section aria-labelledby="t-mapa">
+          <h2 id="t-mapa">Mapa</h2>
+          <p class="legenda">
+            <span><i class="znak pasuje">1</i> pasuje (miejsce w rankingu)</span>
+            <span><i class="znak odpada">✕</i> odpada</span>
+            <span><i class="znak brak"></i> brak danych</span>
+          </p>
+          <svg id="mapa" viewBox="0 0 520 430" role="img" aria-label="Mapa miast"></svg>
+          <p class="zakres wskazowka">Pokaż:
+            <label><input type="radio" name="zakres" value="pasujace" checked> pasujące</label>
+            <label><input type="radio" name="zakres" value="europa"> Europę</label>
+            <label><input type="radio" name="zakres" value="swiat"> cały świat</label>
+          </p>
+        </section>
+      </div>
+
+      <!-- Krok 3: porównanie -->
+      <section id="porownanie" aria-labelledby="t-porownanie">
+        <h2 id="t-porownanie"><span class="krok">3</span> Porównaj</h2>
+        <p id="brak-wyboru" class="wskazowka">Zaznacz miasta w rankingu albo kliknij je na mapie.</p>
+        <div id="tresc-porownania">
+          <div id="legenda-porownania" class="legenda"></div>
+          <div class="dwie-kolumny">
+            <div>
+              <h3>Profil miast</h3>
+              <p class="wskazowka">Ocena kryterium od 0 do 100, im dalej od środka, tym lepiej. 0 to najsłabszy wynik wśród miast, a nie brak danych.</p>
+              <svg id="radar" class="radar"></svg>
+            </div>
+            <div>
+              <h3>Temperatura w dzień [°C]</h3>
+              <svg id="linie-temp" viewBox="0 0 460 220"></svg>
+              <h3>Dni z deszczem</h3>
+              <svg id="linie-deszcz" viewBox="0 0 460 220"></svg>
+              <p class="wskazowka">Niebieskie pasy to zaznaczone miesiące, linie przerywane to Twoje progi, kropka to najlepszy miesiąc miasta.</p>
+            </div>
+          </div>
+          <table id="tabela-porownania"></table>
+        </div>
+      </section>
+
+      <section aria-labelledby="t-kalendarz">
+        <h2 id="t-kalendarz">Kiedy jechać?</h2>
+        <p class="wskazowka">✓ oznacza, że miasto w tym miesiącu spełnia Twoje warunki, ? że części warunków nie da się sprawdzić z braku danych. Kliknij miesiąc, żeby go zaznaczyć albo odznaczyć.</p>
+        <svg id="kalendarz"></svg>
+        <p id="nigdy" class="wskazowka"></p>
+      </section>
+
+      <footer>
+        Pogoda: Open-Meteo.com (CC BY 4.0), średnie z lat 2015-2024, to nie prognoza.
+        Ceny i zabójstwa: Eurostat, dane dla całego kraju, poza Europą prawie brak.
+        Bezpieczeństwo nocą: Komisja Europejska, DG REGIO, ankieta mieszkańców 2023.
+        Granice państw: Natural Earth. Czas lotu to szacunek z odległości.
+        Progi i wagi osób to założenia zespołu.
+      </footer>
+    </main>
+  </div>
+
+  <div id="dymek" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="js/filtry.js"></script>
+  <script src="js/rekomendacja.js"></script>
+  <script src="js/mapa.js"></script>
+  <script src="js/wykresy.js"></script>
+  <script src="js/dane.js"></script>
+</body>
+</html>

@@ -147,3 +147,25 @@ Plik `miasta.json` zawiera wybór 46 miast oraz ich polskie nazwy, nazwy krajów
 ## Kontrola
 
 Po zbudowaniu `data.json` wybrane wartości zostały policzone drugi raz, niezależnie, wprost z plików `raw/` (klimat dla 4 miast w 3 miesiącach, wskaźniki Eurostatu dla 4 krajów, ankieta dla 5 miast). Wszystkie się zgodziły. Pliki pogodowe nie zawierają pustych wartości. Odległości dla trzech miast zostały policzone drugi raz innym zapisem wzoru i też się zgodziły.
+
+## Mapa: granice państw (podkład)
+
+| Pole | Wpis |
+|---|---|
+| Wskaźnik | Granice państw, tylko tło mapy w aplikacji |
+| Instytucja / dostawca | Natural Earth, plik GeoJSON z repozytorium `nvkelso/natural-earth-vector` |
+| Dane i okres | Admin 0 Countries, skala 1:50 mln, pobrane 2026-12-20 |
+| Adres źródła | https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson |
+| Plik źródłowy | `raw/mapa/ne_50m_admin_0_countries.geojson` |
+| Metodologia | Bez przeliczeń, rysowane w odwzorowaniu Merkatora |
+| Metadane i ograniczenia | Domena publiczna. Granice uproszczone, służą tylko orientacji. |
+
+## Ocena w oknie rekomendacji (obliczenie własne)
+
+| Pole | Wpis |
+|---|---|
+| Wskaźnik | Ocena miasta w miesiącu, 0-100 |
+| Dane wejściowe | temp_max, dni_deszcz, ceny_ogol, ceny_rest_hot, bezp_noc, bezp_kradziez_ankieta, bezp_napasc_ankieta, bezp_zabojstwa, czas_lotu_h |
+| Metodologia | Tylko miasta i miesiące spełniające progi użytkownika. Ocena = 100 * suma(waga * ocena cząstkowa) / suma wag. Temperatura: 1 w środku przedziału użytkownika, 0 na jego brzegach. Deszcz: 1 - dni / najwięcej dni w danych. Pozostałe: skala min-max po wszystkich porównywanych miastach (1 = najlepiej); ceny to średnia 2 wskaźników, bezpieczeństwo średnia 4. Dla miasta bierzemy najlepszy miesiąc z wybranego terminu. |
+| Założenia zespołu | Wagi 0-5 (rodzina: temperatura 3, deszcz 3, ceny 3, bezpieczeństwo 5, lot 3; para: 4, 3, 5, 2, 1; emeryt: 4, 2, 5, 5, 3). Rodzina domyślnie szuka w lipcu i sierpniu. |
+| Ograniczenia | Ocena jest względna w tym zbiorze miast. Zależy od wag i progów. Skala min-max powiększa małe różnice. Ceny i zabójstwa dotyczą kraju. Brak którejś wartości wyklucza miasto z rankingu. |
